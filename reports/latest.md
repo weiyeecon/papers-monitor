@@ -1,229 +1,197 @@
-# 数字货币与金融稳定 · 每周论文简报 2026-W49
+# 数字货币与金融稳定 · 每周论文简报 2026-W50
 
-生成时间：2026-12-01 00:04 UTC　·　本周新增主题相关 **27** 篇　·　库内累计 **2514** 篇
+生成时间：2026-12-08 00:28 UTC　·　本周新增主题相关 **23** 篇　·　库内累计 **2549** 篇
 
-## 核心四家（21 篇）
+## 核心四家（19 篇）
 
-### [Easy to Collect, Costly to Bear: Mobile Money Taxation and Network Spillovers in Tanzania](https://www.nber.org/papers/w36065)
+### [Sudden stops, steady remittances: Migrant transfers as crisis insurance](https://cepr.org/voxeu/columns/sudden-stops-steady-remittances-migrant-transfers-crisis-insurance)
 
-`NBER` 美国国民经济研究局 · Working Paper · 2026-11-01 · 相关度 30 · 加密资产、金融稳定
+`VoxEU` CEPR 政策评论 · Column · 2026-12-06 · 相关度 25 · 加密资产、支付与跨境
 
-- **作者**：Youssef Benzarti , Santiago Garriga , Darío Tortarolo
-- **要点（规则提取）**：美国国民经济研究局「Working Paper」，主题为加密资产 × 金融稳定，切入支付清算、系统性风险传染、违法风险与操作风险。
+- **作者**：Jafet Baca, Justin S. Eloriaga
+- **要点（规则提取）**：CEPR 政策评论「Column」，主题为加密资产 × 支付与跨境，切入支付清算。
+- **原文结论句**：Remittances appear most valuable when market financing disappears, and the stability of remittance channels merits study alongside conventional external buffers.
 
-### [Central bank retail deposits in the past: Lessons for the central bank digital currency debate](https://cepr.org/voxeu/columns/central-bank-retail-deposits-past-lessons-central-bank-digital-currency-debate)
+### [DP22239 The Limits of Capital: Grant and Loan Experiments with an Anti-Poverty Program in Uganda](https://cepr.org/publications/dp22239)
 
-`VoxEU` CEPR 政策评论 · Column · 2026-11-25 · 相关度 25 · 央行数字货币
+`CEPR` 欧洲经济政策研究中心 · Discussion Paper · 2026-12-03 · 相关度 21 · 加密资产
 
-- **作者**：Pamfili Antipa, Anna Grodecka-Messi, Marius Hafke, Clemens Jobst, Enrique Jorge-Sotelo, Daniel Kaufmann, Eva Mulder, Kilian Rieder, Stefano Ugolini
-- **要点（规则提取）**：CEPR 政策评论「Column」，主题为央行数字货币，切入货币政策传导、用户采纳与普惠。
-- **原文结论句**：Furthermore, the accounts were likely not neutral for monetary policy, they provided a conditional safe haven in panics, and the effect of deposit flight from commercial banks depended on how central banks recycled the inflows.
+- **作者**：Lasse Brune, Kim Cramer, Dean Karlan, Natalia Seimel, Christopher Udry
+- **一句话**：随机改变乌干达反贫困项目赠款规模，比较个人赠款与社区贷款基金。
+- **问题**：资本回报如何随一次性赠款规模变化，个人赠款、社区贷款基金与市场开发干预有何差异？
+- **数据**：摘要未说明
+- **方法**：随机分配不同规模的一次性赠款，交叉随机化市场开发干预，并比较个人赠款与社区贷款基金的贷款配置。
+- **发现**：小赠款显著提高消费、生产性资产和福祉，但三倍大赠款除温和资产积累外增量很小；团体将贷款分配给项目回报更高而非资本边际回报更高的成员，市场开发干预提高项目回报。
+- **含义**：反贫困政策应重视互补投入而非单纯扩大资本规模，因为边际约束更可能是互补投入而非资本。
 
-### [DP22233 Oligopsony and Minimum Wage in Frictional Labor Markets](https://cepr.org/publications/dp22233)
+### [Foreign demand for stablecoins and the US dollar](https://www.bis.org/publications/bulletin-141-foreign-demand-stablecoins-and-us-dollar)
 
-`CEPR` 欧洲经济政策研究中心 · Discussion Paper · 2026-11-30 · 相关度 21 · 加密资产
+`BIS/FSI` BIS 与金融稳定学院 · Publication · 2026-12-03 · 相关度 21 · 稳定币
 
-- **作者**：Pierre Cahuc, Sara Signorelli, Antonin Bergeaud, Clément Malgouyres
-- **要点（规则提取）**：欧洲经济政策研究中心「Discussion Paper」，主题为加密资产，方法上采用理论建模。
-- **原文结论句**：Estimating the model on 64,270 French local labor markets, defined by occupation and commuting zone, we find that workers' bargaining power is low in every occupational group.
+- **作者**：Iñaki Aldasoro
+- **一句话**：研究美元稳定币海外持有使用及其对美元需求的影响。
+- **问题**：美元稳定币的海外需求规模、地域分布及对美元国际使用意味着什么？
+- **数据**：摘要未提供
+- **方法**：摘要未提供
+- **发现**：美元稳定币主要在美国境外持有和使用，估计三分之二至四分之三的持有量在海外，主要集中于新兴市场和发展中经济体。
+- **含义**：需关注美元稳定币在新兴市场的货币替代、跨境溢出与金融稳定风险。
 
-### [DP22210 The Effect of Market Power on the Risk-free Rate](https://cepr.org/publications/dp22210)
+### [Who Benefits from Better Tax Administration? Evidence from Firm Performance and Perceptions](https://doi.org/10.5089/9798229066242.001)
 
-`CEPR` 欧洲经济政策研究中心 · Discussion Paper · 2026-11-25 · 相关度 21 · 加密资产
+`IMF` 国际货币基金组织 · IMF Working Papers · 2026-12-04 · 相关度 21 · 加密资产
 
-- **作者**：Shubhdeep Deb, Jan Eeckhout, Jose Lores-Diz
-- **要点（规则提取）**：欧洲经济政策研究中心「Discussion Paper」，主题为加密资产，切入用户采纳与普惠、储备资产与抵押品。
-- **原文结论句**：Our results show that the riskiness of capitalized profits is central to whether market power raises or lowers the risk-free rate and how large the welfare costs of markups are.
+- **作者**：Jean-Marc Atsebi, Era Dabla-Norris, Modeste Fatoing Mopa
+- **要点（规则提取）**：国际货币基金组织「IMF Working Papers」，主题为加密资产，切入监管与合规、违法风险与操作风险、能源与气候影响，方法上采用面板/回归分析。
+- **原文结论句**：We find that better tax administration is associated with narrower gaps in labor productivity, productivity growth, sales growth and total factor productivity between small and large firms, and between young and older firms.
 
-### [DP22215 Uncertainty Shocks and Macroeconomic Effects: Insights from Volatility Term Structures](https://cepr.org/publications/dp22215)
+### [Address - launch of State of Inclusive Instant Payment Systems in Africa (SIIPS) 2026 Report](https://www.bis.org/speeches/20261203-address-launch-state-inclusive-instant-payment-systems-africa-siips-2026-report)
 
-`CEPR` 欧洲经济政策研究中心 · Discussion Paper · 2026-11-25 · 相关度 21 · 加密资产
+`BIS` 央行行长演讲库 · Speech · 2026-12-03 · 相关度 20 · 支付与跨境
 
-- **作者**：Seongjin Kim, Tatevik Sekhposyan, Dakyung Seong, Melissa Song
-- **要点（规则提取）**：欧洲经济政策研究中心「Discussion Paper」，主题为加密资产，切入市场微观结构与定价。
-- **原文结论句**：We also find that the relationship between the Economic Policy Uncertainty index and VIX futures varies across maturities and over time, which may help explain the divergence between the two documented in the literature.
+- **作者**：Dr Priscilla Muthoora Thakoor
+- **要点（规则提取）**：央行行长演讲库「Speech」，主题为支付与跨境，切入支付清算。
 
-### [DP22219 Exposure to Inequality, Human Capital Investment, and Labor Market Outcomes](https://cepr.org/publications/dp22219)
+### [Central Clearing for FX Derivatives](https://doi.org/10.5089/9798229067867.001)
 
-`CEPR` 欧洲经济政策研究中心 · Discussion Paper · 2026-11-25 · 相关度 21 · 加密资产
+`IMF` 国际货币基金组织 · IMF Working Papers · 2026-12-04 · 相关度 19 · 金融稳定、支付与跨境
 
-- **作者**：Jan Bietenbeck, Matthew Collins, Petter Lundborg, Kaveh Majlesi, Adrián Nieto
-- **一句话**：估计瑞典和美国学校同伴经济不平等对长期教育与劳动力市场结果的影响。
-- **问题**：学校同伴经济不平等暴露是否影响学生的长期教育投资和劳动力市场表现？
-- **数据**：瑞典登记数据覆盖1989—2013年完成义务教育的全部学生；美国数据来源与时间跨度摘要未说明。
-- **方法**：利用同校不同队列间变异识别因果，美国采用类似设计；具体模型摘要未说明。
-- **发现**：瑞典未发现同伴不平等影响GPA、高中毕业、大学入学与完成及35岁前收入，零结果精确且稳健；美国上层同伴收入不平等对大学入学和成年收入有正效应，尤其惠及低社会经济背景学生。
-- **含义**：学校混合不同社会经济背景学生未因同伴不平等暴露而产生隐藏的长期教育投资成本。
+- **作者**：Ismael Boudiaf
+- **要点（规则提取）**：国际货币基金组织「IMF Working Papers」，主题为金融稳定 × 支付与跨境，切入跨境与国际维度、监管与合规、支付清算，方法上采用定量校准与反事实模拟，数据来自模型模拟/校准（非实证数据）。
+- **原文结论句**：Taken together, these elements can facilitate greater participation in central clearing and contribute to enhanced financial resilience.
 
-### [DP22217 When Discoveries Count More: Incentives and the Credibility of Experimental Evidence](https://cepr.org/publications/dp22217)
+### [The asymmetric and prolonged cost of uncertainty on investment and employment: Evidence from Greece](https://cepr.org/voxeu/columns/asymmetric-and-prolonged-cost-uncertainty-investment-and-employment-evidence-greece)
 
-`CEPR` 欧洲经济政策研究中心 · Discussion Paper · 2026-11-25 · 相关度 21 · 加密资产
+`VoxEU` CEPR 政策评论 · Column · 2026-12-08 · 相关度 18 · 加密资产
 
-- **作者**：Isabelle Brocas
-- **要点（规则提取）**：欧洲经济政策研究中心「Discussion Paper」，主题为加密资产，切入储备资产与抵押品，数据来自模型模拟/校准（非实证数据）。
-- **原文结论句**：These results motivate versioned research records, citable reports of pilots and null findings, and review procedures that examine whether inference follows from experimental design rather than relying on registration or statistical significance.
+- **作者**：Georgios Gatopoulos, Alexandros Louka, Arsenios-Georgios Prelorentzos, Evangelia Valavanioti, Nikolaos Vettas
+- **要点（规则提取）**：CEPR 政策评论「Column」，主题为加密资产，切入用户采纳与普惠，数据来自住户/消费者调查数据、微观交易/账户级数据。
+- **原文结论句**：The findings demonstrate the value of business-survey data for systematically measuring and monitoring uncertainty and assessing its implications for real economic activity.
 
-### [When the unthinkable happens: perceptions of monetary policy in tail events](https://www.bis.org/publications/working-paper-1398-when-unthinkable-happens-perceptions-monetary-policy-tail-events)
+### [Attracting skilled migrants: The roles of income redistribution, quality of institutions, and public services](https://cepr.org/voxeu/columns/attracting-skilled-migrants-roles-income-redistribution-quality-institutions-and)
 
-`BIS/FSI` BIS 与金融稳定学院 · Publication · 2026-11-24 · 相关度 20 · 加密资产
+`VoxEU` CEPR 政策评论 · Column · 2026-12-08 · 相关度 18 · 加密资产
 
-- **作者**：Jasmine Xiao
-- **要点（规则提取）**：BIS 与金融稳定学院「Publication」，主题为加密资产，切入货币政策传导、用户采纳与普惠，方法上采用向量自回归 VAR + 一般均衡 / DSGE。
-- **原文结论句**：Findings We find that large adverse supply shocks lead private agents to underestimate how strongly the central bank responds to inflation.
+- **作者**：Leoluca Villa, Giacomo Corneo, Guido Neidhofer
+- **要点（规则提取）**：CEPR 政策评论「Column」，主题为加密资产，切入违法风险与操作风险，数据来自行政管理与信贷登记数据。
+- **原文结论句**：Rather than joining in a race to the bottom in redistributive taxation, welfare states can improve the skill composition of their inflow of migrants by fostering the quality of their institutions and public services.
 
-### [Considerations at the intersection of payments and tokenized markets](https://www.bis.org/speeches/20261126-considerations-intersection-payments-and-tokenized-markets)
+### [When rates rise, debt structure matters: The floating rate channel in the euro area](https://cepr.org/voxeu/columns/when-rates-rise-debt-structure-matters-floating-rate-channel-euro-area)
 
-`BIS` 央行行长演讲库 · Speech · 2026-11-26 · 相关度 19 · 资产代币化
+`VoxEU` CEPR 政策评论 · Column · 2026-12-07 · 相关度 18 · 加密资产
 
-- **作者**：Christopher J Waller
-- **要点（规则提取）**：央行行长演讲库「Speech」，主题为资产代币化，切入储备资产与抵押品、支付清算。
+- **作者**：Eeva Kerola, Olli-Matti Laine, Aleksi Paavola
+- **要点（规则提取）**：CEPR 政策评论「Column」，主题为加密资产，切入货币政策传导，数据来自微观交易/账户级数据。
+- **原文结论句**：They also find substantial differences across euro area countries, suggesting that national lending structures play an important role in determining how monetary policy is transmitted to firms.
 
-### [The chokepoints Europe cannot see](https://cepr.org/voxeu/columns/chokepoints-europe-cannot-see)
+### [DP22236 Beyond the Wisdom of the Crowd: Concentrated Informed Trading in Earnings Prediction Markets](https://cepr.org/publications/dp22236)
 
-`VoxEU` CEPR 政策评论 · Column · 2026-11-27 · 相关度 18 · 稳定币
+`CEPR` 欧洲经济政策研究中心 · Discussion Paper · 2026-12-01 · 相关度 17 · 加密资产
 
-- **作者**：Marco Perugini
-- **要点（规则提取）**：CEPR 政策评论「Column」，主题为稳定币，切入跨境与国际维度、监管与合规，方法上采用定量校准与反事实模拟，数据来自模型模拟/校准（非实证数据）。
-- **原文结论句**：And the EU Blocking Statute should be modernised so it can operate on code-based restrictions, not only administrative orders.
+- **作者**：Wan Chu Cheong, Ane Tamayo
+- **要点（规则提取）**：欧洲经济政策研究中心「Discussion Paper」，主题为加密资产。
+- **原文结论句**：Using trade-level data, we show that prediction accuracy is concentrated among a small number of large traders, or whales, who substantially outperform other participants.
 
-### [Immigration and native welfare: The effect through wages and taxes](https://cepr.org/voxeu/columns/immigration-and-native-welfare-effect-through-wages-and-taxes)
+### [DP22243 Too Big to Bind? China’s Rise and the Fragility of Trade Cooperation](https://cepr.org/publications/dp22243)
 
-`VoxEU` CEPR 政策评论 · Column · 2026-11-25 · 相关度 18 · 加密资产
+`CEPR` 欧洲经济政策研究中心 · Discussion Paper · 2026-12-04 · 相关度 15 · 金融稳定
 
-- **作者**：Michele Battisti, Giovanni Peri, Eleonora Romano
-- **要点（规则提取）**：CEPR 政策评论「Column」，主题为加密资产，切入违法风险与操作风险，方法上采用定量校准与反事实模拟，数据来自模型模拟/校准（非实证数据）。
-- **原文结论句**：The sources of gains differ: non-college-educated natives gain mainly through higher earnings, college-educated natives mainly through lower labour taxes.
+- **作者**：Ahmad Lashkaripour
+- **要点（规则提取）**：欧洲经济政策研究中心「Discussion Paper」，主题为金融稳定，切入跨境与国际维度、系统性风险传染。
+- **原文结论句**：Applying this framework to 84 economies from 1995 to 2024, we find that trade cooperation becomes substantially more fragile.
 
-### [Emerging Europe’s defence industrial base: Between legacy firms and new entrants](https://cepr.org/voxeu/columns/emerging-europes-defence-industrial-base-between-legacy-firms-and-new-entrants)
+### [Reference Points as Information](https://www.nber.org/papers/w36110)
 
-`VoxEU` CEPR 政策评论 · Column · 2026-11-24 · 相关度 18 · 加密资产
+`NBER` 美国国民经济研究局 · Working Paper · 2026-12-01 · 相关度 15 · 加密资产
 
-- **作者**：Federica Coelli, Catalina Cozariuc, Anton Grahed
+- **作者**：Mark Dean , Benjamin Enke , Thomas Graeber , Pietro Ortoleva
+- **要点（规则提取）**：美国国民经济研究局「Working Paper」，主题为加密资产，方法上采用理论建模。
+- **原文结论句**：When people are uncertain how much they value an option, they may still be able to tell whether it is better or worse than a reference point on each dimension, thus obtaining ordinal
+
+### [Banking Across Borders](https://doi.org/10.5089/9798229068062.001)
+
+`IMF` 国际货币基金组织 · IMF Working Papers · 2026-12-04 · 相关度 15 · 金融稳定
+
+- **作者**：Catherine Casanova, Eugenio Cerutti, Swapan-Kumar Pradhan
+- **要点（规则提取）**：国际货币基金组织「IMF Working Papers」，主题为金融稳定，切入银行存款与信贷中介、跨境与国际维度，方法上采用描述性/政策梳理。
+- **原文结论句**：We document the rapid growth of bank lending to NBFIs, mostly in advanced economies and financial centers, consistent with the increasingly important role of NBFIs in global financial intermediation.
+
+### [Crossing the Threshold](https://doi.org/10.5089/9798229066631.001)
+
+`IMF` 国际货币基金组织 · IMF Working Papers · 2026-12-04 · 相关度 15 · 金融稳定
+
+- **作者**：Nina Biljanovska, Jorge Galan, Raquel Vegas Sánchez, Gabriel Jiménez Zambrano
+- **要点（规则提取）**：国际货币基金组织「IMF Working Papers」，主题为金融稳定，切入监管与合规，数据来自微观交易/账户级数据。
+- **原文结论句**：We find significantly higher delinquency beyond certain thresholds, with each ratio capturing a distinct, complementary dimension of borrower risk.
+
+### [To Act or Not to Act](https://doi.org/10.5089/9798229069182.001)
+
+`IMF` 国际货币基金组织 · IMF Working Papers · 2026-12-04 · 相关度 15 · 金融稳定
+
+- **作者**：Allan Dizioli, Richard Varghese
+- **要点（规则提取）**：国际货币基金组织「IMF Working Papers」，主题为金融稳定，切入监管与合规、系统性风险传染，方法上采用理论建模。
+- **原文结论句**：Our results suggest that intervention is most valuable when inputs are central, hard to substitute, and shocks are large.
+
+### [Scientific evidence can inform policy debate across political divides](https://cepr.org/voxeu/columns/scientific-evidence-can-inform-policy-debate-across-political-divides)
+
+`VoxEU` CEPR 政策评论 · Column · 2026-12-01 · 相关度 14 · 加密资产
+
+- **作者**：Marco Bertoni, Paolo Falco, Luigi Guiso, Tullio Jappelli, Roberto Nisticò
 - **要点（规则提取）**：CEPR 政策评论「Column」，主题为加密资产。
-- **原文结论句**：Drones offer an opportunity, but the market for military drones is smaller than the one for commercial drones and supply chains depend heavily on China.
+- **原文结论句**：They nonetheless suggest that explaining credible findings clearly can improve the factual basis of debate across political divides.
 
-### [How Europe Can Improve its Innovative Capacity](https://doi.org/10.5089/9798229062459.087)
+### [Purpose-driven talent, unlocking opportunities in Islamic finance](https://www.bis.org/speeches/20261202-purpose-driven-talent-unlocking-opportunities-islamic-finance)
 
-`IMF` 国际货币基金组织 · Departmental Papers · 2026-11-25 · 相关度 18 · 加密资产
+`BIS` 央行行长演讲库 · Speech · 2026-12-03 · 相关度 14 · 加密资产
 
-- **作者**：Stephen Ayerst, Diego Cerdeiro, Chan Kim, Jiaxiong Yao
-- **要点（规则提取）**：国际货币基金组织「Departmental Papers」，主题为加密资产，切入违法风险与操作风险。
-- **原文结论句**：The paper illustrates the importance of these channels through a model that formalizes these mechanisms and can be used to simulate policy interventions.
+- **作者**：Adnan Zaylani Mohamad Zahid
+- **要点（规则提取）**：央行行长演讲库「Speech」，主题为加密资产。
 
-### [DP22230 The Technological Roots of Economic Dependence](https://cepr.org/publications/dp22230)
+### [Modernizing banking supervision - a shared agenda for the Americas](https://www.bis.org/speeches/20261203-modernizing-banking-supervision-shared-agenda-americas)
 
-`CEPR` 欧洲经济政策研究中心 · Discussion Paper · 2026-11-29 · 相关度 15 · 金融稳定
+`BIS` 央行行长演讲库 · Speech · 2026-12-03 · 相关度 10 · 金融稳定
 
-- **作者**：Peter Egger, Gianluca Santoni, Farid Toubal
-- **要点（规则提取）**：欧洲经济政策研究中心「Discussion Paper」，主题为金融稳定，方法上采用理论建模。
-- **原文结论句**：The rise of Japan between 1975 and 1990, which lowered European control in the technologies in which Japan advanced, raised European imports of the exposed products from origins other than Japan.
+- **作者**：Michelle W Bowman
+- **要点（规则提取）**：央行行长演讲库「Speech」，主题为金融稳定，切入监管与合规、储备资产与抵押品。
 
-### [DP22226 AI and Cybersecurity: an Equilibrium Approach](https://cepr.org/publications/dp22226)
+### [Monetary policy in a world of high debt: the role of the central bank’s balance sheet](https://www.bis.org/publications/working-paper-1403-monetary-policy-world-high-debt-role-central-banks-balance-sheet)
 
-`CEPR` 欧洲经济政策研究中心 · Discussion Paper · 2026-11-27 · 相关度 15 · 金融稳定
+`BIS/FSI` BIS 与金融稳定学院 · Publication · 2026-12-02 · 相关度 10 · 金融稳定
 
-- **作者**：Alexandre de Cornière, Doh-Shin Jeon
-- **要点（规则提取）**：欧洲经济政策研究中心「Discussion Paper」，主题为金融稳定，切入违法风险与操作风险。
-- **原文结论句**：The cybersecurity effects of AI thus depend on equilibrium incentives, target heterogeneity, and the joint governance of capability and access.
+- **作者**：Giovanni Lombardo
+- **要点（规则提取）**：BIS 与金融稳定学院「Publication」，主题为金融稳定，切入货币政策传导。
+- **原文结论句**：Its default risk is low, but its duration risk tightens intermediaries’ leverage constraints.
 
-### [DP22214 Growth Effects of Changes in Social Security Contribution Rates in Germany](https://cepr.org/publications/dp22214)
+## 主要央行（1 篇）
 
-`CEPR` 欧洲经济政策研究中心 · Discussion Paper · 2026-11-25 · 相关度 15 · 金融稳定
+### [More Data, Better Core Inflation? Evidence from CPI Disaggregation Using Microdata](https://www.bankofcanada.ca/2026/12/staff-working-paper-2026-45/)
 
-- **作者**：Balint Tatar, Volker Wieland
-- **要点（规则提取）**：欧洲经济政策研究中心「Discussion Paper」，主题为金融稳定，切入系统性风险传染，方法上采用定量校准与反事实模拟，数据来自模型模拟/校准（非实证数据）。
-- **原文结论句**：According to our analysis using a large-scale structural macro model, the increase in contribution rates raises the cost of labour and may reduce GDP all else equal by approximately 0.6 percent in the medium term.
+`BoC` 加拿大央行 · Staff Working Paper · 2026-12-01 · 相关度 19 · 加密资产
 
-### [Who Wants Carbon Offsets? And Why It Matters](https://www.nber.org/papers/w36071)
+- **要点（规则提取）**：加拿大央行「Staff Working Paper」，主题为加密资产，切入货币政策传导，数据来自微观交易/账户级数据。
+- **原文结论句**：Using Canadian CPI microdata, we construct core inflation measures at increasingly granular levels using several model-based approaches alongside a sticky-price index.
 
-`NBER` 美国国民经济研究局 · Working Paper · 2026-11-01 · 相关度 15 · 加密资产
+## 国际组织与监管（3 篇）
 
-- **作者**：Matthew J. Kotchen , Andrew J. Vogt
-- **要点（规则提取）**：美国国民经济研究局「Working Paper」，主题为加密资产，切入能源与气候影响，方法上采用理论建模。
-- **原文结论句**：We develop a model with asymmetric information about
+### [The shrinking perimeter: does the countercyclical capital buffer push credit to non-banks?](https://www.esrb.europa.eu//pub/pdf/wp/esrb.wp156.en.pdf)
 
-### [All the President's Congressmen: Partisan Bias in Congressional Economic Speeches](https://www.nber.org/papers/w36085)
+`ESRB` 欧洲系统性风险委员会 · Report · 2026-12-01 · 相关度 32 · 加密资产、金融稳定
 
-`NBER` 美国国民经济研究局 · Working Paper · 2026-11-01 · 相关度 15 · 加密资产
+- **要点（规则提取）**：欧洲系统性风险委员会「Report」，主题为加密资产 × 金融稳定，切入系统性风险传染，方法上采用局部投影 LP + 定量校准与反事实模拟，数据来自行政管理与信贷登记数据、模型模拟/校准（非实证数据）。
+- **原文结论句**：For the euro area, where increases since 2018 arrived outside booms and the aggregate estimate is a null, securities and credit registers find no shift at any margin on which the buffer could have changed lending, and show that the corporate bond stock has been held mainly outside the buffer’s scope throughout. [...]
 
-- **作者**：Martin H. Saavedra
-- **要点（规则提取）**：美国国民经济研究局「Working Paper」，主题为加密资产。
-- **原文结论句**：Using over 150 years of data, I show that partisan bias in congressional speeches about the economy has existed
+### [FSB Regional Consultative Group for the Middle East and North Africa meets in Cairo](https://www.fsb.org/2026/12/fsb-regional-consultative-group-for-the-middle-east-and-north-africa-meets-in-cairo/)
 
-### [Guidelines on counterparty credit risk management – Executive Summary](https://www.bis.org/publications/fsi-insight-guidelines-counterparty-credit-risk-management-executive-summary)
+`FSB` 金融稳定理事会 · Publication · 2026-12-03 · 相关度 26 · 加密资产、金融稳定
 
-`BIS/FSI` BIS 与金融稳定学院 · Publication · 2026-11-26 · 相关度 15 · 金融稳定
+- **要点（规则提取）**：金融稳定理事会「Publication」，主题为加密资产 × 金融稳定，切入监管与合规。
+- **原文结论句**：The meeting was co-chaired by Hassan… Source
 
-- **要点（规则提取）**：BIS 与金融稳定学院「Publication」，主题为金融稳定，切入支付清算。
+### [ESMA and national authorities to examine the use of AI in investment services](https://www.esma.europa.eu/press-news/esma-news/esma-and-national-authorities-examine-use-ai-investment-services)
 
-### [EU economic outlook: Weathering the shock but eroding fiscal buffers](https://cepr.org/voxeu/columns/eu-economic-outlook-weathering-shock-eroding-fiscal-buffers)
+`ESMA` 欧洲证券与市场管理局 · Publication ·  · 相关度 10 · 加密资产
 
-`VoxEU` CEPR 政策评论 · Column · 2026-11-25 · 相关度 12 · 金融稳定
-
-- **作者**：Maarten Verwey, Laura Bardone, Kristian Orsini
-- **要点（规则提取）**：CEPR 政策评论「Column」，主题为金融稳定，切入系统性风险传染、能源与气候影响。
-- **原文结论句**：Where debt is high and rising, governments need to exercise fiscal prudence.
-
-### [Lost in Transition: Financial Barriers to New Technologies](https://www.nber.org/papers/w36061)
-
-`NBER` 美国国民经济研究局 · Working Paper · 2026-11-01 · 相关度 9 · 金融稳定
-
-- **作者**：Philippe Aghion , Antonin Bergeaud , Maarten De Ridder , John Van Reenen
-- **要点（规则提取）**：美国国民经济研究局「Working Paper」，主题为金融稳定。
-- **原文结论句**：Using a Schumpeterian endogenous
-
-## 主要央行（4 篇）
-
-### [2026-11-26 - Wholesale CBDC on public permissionless blockchains: Challenges, trade-offs, and design choices](https://www.snb.ch/en/publications/research/economic-studies/2026/economic_studies_2026_15)
-
-`SNB` 瑞士央行 · Working Paper · 2026-11-25 · 相关度 38 · 央行数字货币、加密资产
-
-- **一句话**：梳理批发型CBDC在公有无需许可区块链上的挑战、权衡与设计选择
-- **问题**：批发型CBDC在公有无需许可区块链上面临哪些挑战、权衡与设计选择
-- **数据**：摘要未提供
-- **方法**：摘要未提供
-- **发现**：研究系统梳理相关挑战、权衡与设计选择，形成面向批发型CBDC的设计分析框架
-- **含义**：为央行在开放区块链上推进批发型CBDC时平衡创新、风险与金融稳定提供政策参考
-
-### [As Corporate Bond Markets Grow, Is Bank Lending Shrinking?](https://libertystreeteconomics.newyorkfed.org/2026/11/as-corporate-bond-markets-grow-is-bank-lending-shrinking/)
-
-`NY Fed` 纽约联储 · Liberty Street · 2026-11-24 · 相关度 30 · 加密资产、金融稳定
-
-- **要点（规则提取）**：纽约联储「Liberty Street」，主题为加密资产 × 金融稳定，切入银行存款与信贷中介、跨境与国际维度、储备资产与抵押品，方法上采用描述性/政策梳理，数据来自商业行情数据库。
-- **原文结论句**：In this post, we document growth in bonds to GDP for both the U.S. and other advanced economies, and argue that the sources of that growth are different across countries and have changed over time.
-
-### [FEDS Paper: Collateral Mobility and the Lender of Last Resort](https://www.federalreserve.gov/econres/feds/collateral-mobility-and-the-lender-of-last-resort.htm)
-
-`Fed Board` 美联储理事会 · FEDS / IFDP · 2026-11-24 · 相关度 17 · 金融稳定
-
-- **要点（规则提取）**：美联储理事会「FEDS / IFDP」，主题为金融稳定，切入储备资产与抵押品。
-- **原文结论句**：In fast runs, what matters is not only where collateral sleeps, but how fast it can move when it needs to wake up.
-
-### [2026-09-16 - Cash saves the day: How cash infrastructure enhances resilience during a card payment system outage](https://www.snb.ch/en/publications/research/working-papers/2026/working_paper_2026_12)
-
-`SNB` 瑞士央行 · Working Paper · 2026-09-15 · 相关度 11 · 支付与跨境
-
-- **要点（规则提取）**：瑞士央行「Working Paper」，主题为支付与跨境，切入支付清算。
-
-## 国际组织与监管（2 篇）
-
-### [FSB Regional Consultative Group for Asia meets in Sydney](https://www.fsb.org/2026/11/fsb-regional-consultative-group-for-asia-meets-in-sydney-2/)
-
-`FSB` 金融稳定理事会 · Publication · 2026-11-24 · 相关度 28 · 加密资产、金融稳定
-
-- **一句话**：FSB亚洲区域咨询组在悉尼开会讨论区域金融稳定议题。
-- **问题**：本次会议聚焦哪些区域金融稳定问题及监管协调议题。
-- **数据**：摘要未提供
-- **方法**：摘要未提供
-- **发现**：会议于2026年11月23至24日在悉尼举行，由澳大利亚储备银行主办，区域央行和监管机构高级官员参会讨论金融稳定问题。
-- **含义**：有助于加强亚洲区域金融监管协调与金融稳定政策沟通。
-
-### [FSB publishes 2026 G-SIB list](https://www.fsb.org/2026/11/fsb-publishes-2026-g-sib-list/)
-
-`FSB` 金融稳定理事会 · Publication · 2026-11-25 · 相关度 10 · 金融稳定
-
-- **要点（规则提取）**：金融稳定理事会「Publication」，主题为金融稳定，切入跨境与国际维度、监管与合规、系统性风险传染。
-- **原文结论句**：The 29 banks identified as G-SIBs by the FSB in 2026 remain the same as in 2025.
+- **要点（规则提取）**：欧洲证券与市场管理局「Publication」，主题为加密资产，切入监管与合规。
+- **原文结论句**：Further information: Iris Hude Communications Officer press@esma.europa.eu
 
 ---
 
