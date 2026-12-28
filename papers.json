@@ -17731,30 +17731,6 @@
   "cn_model": "deepseek-v4-flash"
  },
  {
-  "title": "Why Europe needs Eurobonds",
-  "link": "https://cepr.org/voxeu/columns/why-europe-needs-eurobonds",
-  "abstract": "The 2024 reform of the EU fiscal framework makes fiscal adjustment more country-specific and less procyclical. However, it does not eliminate two fundamental tail risks: following a large recession, too little fiscal flexibility can generate deflationary stagnation, while too much can undermine confidence in national debt stabilisation and generate stagflation. This column shows that a Eurobond-financed common fiscal capacity can mitigate both tail risks. Under this proposal, stabilisation of exceptional common shocks is shifted to the euro-area level while responsibility for national debt remains firmly national.",
-  "authors": "Francesco Bianchi, Qingyuan Fang, Leonardo Melosi, Anna Rogantini Picco",
-  "date": "2026-08-23T23:00:00+00:00",
-  "ptype": "Column",
-  "src_id": "cepr-vox",
-  "org": "VoxEU",
-  "org_cn": "CEPR 政策评论",
-  "group": "core",
-  "key": "whyeuropeneedseurobonds",
-  "first_seen": "2026-08-24T11:32:39.202755+00:00",
-  "meta": {
-   "topics": [],
-   "score": 10,
-   "data": [],
-   "method": [],
-   "ctx": [],
-   "question": "The 2024 reform of the EU fiscal framework makes fiscal adjustment more country-specific and less procyclical.",
-   "finding": "Under this proposal, stabilisation of exceptional common shocks is shifted to the euro-area level while responsibility for national debt remains firmly national.",
-   "lead": "CEPR 政策评论「Column」。"
-  }
- },
- {
   "title": "Digitalisation and credit markets: Evidence from eInvoicing",
   "link": "https://cepr.org/voxeu/columns/digitalisation-and-credit-markets-evidence-einvoicing",
   "abstract": "Governments around the world are increasingly mandating the digitalisation of business records, yet little is known about the effects of these policies beyond tax compliance. This column discusses how mandatory electronic invoicing reshapes credit markets by changing the information available to lenders. The evidence shows that eInvoicing reallocates credit toward firms that already rely on invoice-based financing and away from other firms, as banks become better at assessing the credit risk of the former relative to the latter.",
@@ -18351,81 +18327,6 @@
   }
  },
  {
-  "title": "Financial System Report Annex \"Use and Risk Management of Generative AI by Japanese Financial Institutions\"",
-  "link": "http://www.boj.or.jp/en/research/brp/fsr/fsrb260824.htm",
-  "abstract": "",
-  "authors": "",
-  "date": "2026-08-24T02:00:00+00:00",
-  "ptype": "Release",
-  "src_id": "boj",
-  "org": "BoJ",
-  "org_cn": "日本银行",
-  "group": "cb",
-  "key": "financialsystemreportannexuseandriskmanagementofgenerativeaibyjapanesefinancialinstitution",
-  "first_seen": "2026-08-24T11:32:39.202755+00:00",
-  "meta": {
-   "topics": [],
-   "score": 8,
-   "data": [],
-   "method": [],
-   "ctx": [],
-   "question": "",
-   "finding": "",
-   "lead": "日本银行「Release」。"
-  }
- },
- {
-  "title": "Bank of Japan Accounts (August 20)",
-  "link": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac260820.htm",
-  "abstract": "",
-  "authors": "",
-  "date": "2026-08-24T01:00:00+00:00",
-  "ptype": "Release",
-  "src_id": "boj",
-  "org": "BoJ",
-  "org_cn": "日本银行",
-  "group": "cb",
-  "key": "bankofjapanaccountsaugust20",
-  "first_seen": "2026-08-24T11:32:39.202755+00:00",
-  "meta": {
-   "topics": [],
-   "score": 8,
-   "data": [],
-   "method": [],
-   "ctx": [],
-   "question": "",
-   "finding": "",
-   "lead": "日本银行「Release」。"
-  }
- },
- {
-  "title": "ESMA consults on reporting framework for clearing activity at recognised third-country CCPs",
-  "link": "https://www.esma.europa.eu/press-news/esma-news/esma-consults-reporting-framework-clearing-activity-recognised-third-country",
-  "abstract": "ESMA consults on reporting framework for clearing activity at recognised third-country CCPs 18 August 2026 CCP Simplification and Burden Reduction The European Securities and Markets Authority (ESMA), the EU's financial markets regulator and supervisor, has launched a consultation on a proposed annual reporting framework under EMIR for clearing activity at recognised third-country central counterparties (CCPs), aimed at improving supervisory visibility of EU firms' exposures to such CCPs. The consultation paper sets out ESMA's proposed Regulatory Technical Standards (RTS) and Implementing Technical Standards (ITS) under European Market Infrastructure Regulation (EMIR). The reporting obligation will apply to clearing members and clients that clear transactions through recognised third country CCPs. The objective is to provide supervisory authorities with a structured and consistent overview of the scale, characteristics and risk profile of EU firms' exposures to recognised third-country CCPs, contributing to the broader monitoring framework established under EMIR 3. In line with ESMA’s simplification and burden reduction agenda, the proposal seeks to maximise the reuse of information already available through existing reporting channels and limits new requirements to the information that is not available to ESMA or competent authorities. Once implemented, the new requirements will establish a harmonised approach to reporting clearing activity at recognised third-country CCPs. Next steps ESMA invites stakeholders to provide feedback on the reporting framework, templates and format by 12 October 2026. Following the consultation, ESMA will assess the responses received and prepare a Final Report. Further information: Cristina Bonillo Senior Communications Officer press@esma.europa.eu 18/08/2026 ESMA12-2121844265-6008 Consultation paper on the reporting framework under EMIR for clearing activity at recognised third-country CCPs Consultation on the reporting framework under EMIR for clearing activity at recognised third-country CCPs",
-  "authors": "",
-  "date": null,
-  "ptype": "Publication",
-  "src_id": "esma",
-  "org": "ESMA",
-  "org_cn": "欧洲证券与市场管理局",
-  "group": "intl",
-  "key": "esmaconsultsonreportingframeworkforclearingactivityatrecognisedthirdcountryccps",
-  "first_seen": "2026-08-24T11:32:39.202755+00:00",
-  "meta": {
-   "topics": [],
-   "score": 2,
-   "data": [],
-   "method": [],
-   "ctx": [
-    "监管与合规",
-    "支付清算"
-   ],
-   "question": "ESMA consults on reporting framework for clearing activity at recognised third-country CCPs 18 August 2026 CCP Simplification and Burden Reduction The European Securities and Markets Authority (ESMA), the EU's financial markets regulator and supervisor, has launched a consultation on a proposed annual reporting framework under EMIR for clearing activity at recognised third-country central counterparties (CCPs), aimed at improving supervisory visibility of EU firms' exposures to such CCPs.",
-   "finding": "Further information: Cristina Bonillo Senior Communications Officer press@esma.europa.eu 18/08/2026 ESMA12-2121844265-6008 Consultation paper on the reporting framework under EMIR for clearing activity at recognised third-country CCPs Consultation on the reporting framework under EMIR for clearing activity at recognised third-country CCPs",
-   "lead": "欧洲证券与市场管理局「Publication」，切入监管与合规、支付清算。"
-  }
- },
- {
   "title": "How currency hedging moves exchange rates",
   "link": "https://cepr.org/voxeu/columns/how-currency-hedging-moves-exchange-rates",
   "abstract": "Foreign investors’ growing holdings of dollar-denominated bonds have created a large demand to hedge dollar risk. Using outstanding FX forward and swap positions for seven major dollar currency pairs, this column shows that changes in fund hedging are closely tied to exchange rate movements. Dealer banks transmit derivative demand to the spot market, while investors’ tendency to hedge less after the dollar appreciates can amplify currency movements.",
@@ -18491,236 +18392,6 @@
    "含义": ""
   },
   "cn_model": "deepseek-v4-flash"
- },
- {
-  "title": "Financial engineering is no substitute for interest rates: Lessons from Türkiye",
-  "link": "https://cepr.org/voxeu/columns/financial-engineering-no-substitute-interest-rates-lessons-turkiye",
-  "abstract": "The Turkish central bank cut interest rates over 2021-2023, on the politically driven view that higher rates cause inflation. This column analyses the policies used instead: foreign exchange interventions, a foreign-exchange-protected deposit scheme, and eventually financial repression and soft capital controls. These interventions did not remove currency risk but moved it onto the government, widened sovereign spreads, and converted a monetary problem into a fiscal one. After the 2023 elections, orthodox policy returned. However, the costs of this experiment are large and still being paid, making the eventual adjustment larger than the one avoided.",
-  "authors": "Hakan Kara, Alp Simsek",
-  "date": "2026-08-28T23:00:00+00:00",
-  "ptype": "Column",
-  "src_id": "cepr-vox",
-  "org": "VoxEU",
-  "org_cn": "CEPR 政策评论",
-  "group": "core",
-  "key": "financialengineeringisnosubstituteforinterestrateslessonsfromtrkiye",
-  "first_seen": "2026-08-31T12:11:17.183571+00:00",
-  "meta": {
-   "topics": [],
-   "score": 10,
-   "data": [],
-   "method": [],
-   "ctx": [],
-   "question": "The Turkish central bank cut interest rates over 2021-2023, on the politically driven view that higher rates cause inflation.",
-   "finding": "However, the costs of this experiment are large and still being paid, making the eventual adjustment larger than the one avoided.",
-   "lead": "CEPR 政策评论「Column」。"
-  }
- },
- {
-  "title": "Fiscal Populism and Monetary Policy",
-  "link": "https://cepr.org/multimedia/fiscal-populism-and-monetary-policy",
-  "abstract": "There is a saying in Spanish: get burned by hot milk, and the sight of a cow makes you cry. New research implies that, decades after a populist government leaves office, the central bank it once tried to control is still flinching. Martín Uribe (Columbia) and Nicolás Magud (IMF) have investigated the long-run effect of populist governments that leaned on their central banks to print money and feed inflation. They find that these central banks raise interest rates more aggressively than others when inflation drifts above target, even decades later. This is the second of four episodes drawn from papers commissioned for the second Economic Policy: Papers on European and Global Issues conference, organised by CEPR, CESifo and Sciences Po.",
-  "authors": "",
-  "date": "2026-08-27T23:00:00+00:00",
-  "ptype": "Column",
-  "src_id": "cepr-vox",
-  "org": "VoxEU",
-  "org_cn": "CEPR 政策评论",
-  "group": "core",
-  "key": "fiscalpopulismandmonetarypolicy",
-  "first_seen": "2026-08-31T12:11:17.183571+00:00",
-  "meta": {
-   "topics": [],
-   "score": 10,
-   "data": [],
-   "method": [],
-   "ctx": [
-    "货币政策传导",
-    "跨境与国际维度"
-   ],
-   "question": "There is a saying in Spanish: get burned by hot milk, and the sight of a cow makes you cry.",
-   "finding": "This is the second of four episodes drawn from papers commissioned for the second Economic Policy: Papers on European and Global Issues conference, organised by CEPR, CESifo and Sciences Po.",
-   "lead": "CEPR 政策评论「Column」，切入货币政策传导、跨境与国际维度。"
-  }
- },
- {
-  "title": "Closing the gap in borrowing costs for emerging market firms",
-  "link": "https://cepr.org/voxeu/columns/closing-gap-borrowing-costs-emerging-market-firms",
-  "abstract": "Firms in low- and middle-income countries persistently pay more to borrow than firms in high-income economies. Drawing on a new World Bank Group study of more than 330,000 bond issues, this column shows how stronger sovereign benchmarks, deeper domestic institutional investor bases, and carefully sequenced financial liberalisation can broaden market access and lower borrowing costs for firms in these countries.",
-  "authors": "Paolo Mauro, Césaire A. Meh",
-  "date": "2026-08-27T23:00:00+00:00",
-  "ptype": "Column",
-  "src_id": "cepr-vox",
-  "org": "VoxEU",
-  "org_cn": "CEPR 政策评论",
-  "group": "core",
-  "key": "closingthegapinborrowingcostsforemergingmarketfirms",
-  "first_seen": "2026-08-31T12:11:17.183571+00:00",
-  "meta": {
-   "topics": [],
-   "score": 10,
-   "data": [],
-   "method": [],
-   "ctx": [],
-   "question": "Firms in low- and middle-income countries persistently pay more to borrow than firms in high-income economies.",
-   "finding": "Drawing on a new World Bank Group study of more than 330,000 bond issues, this column shows how stronger sovereign benchmarks, deeper domestic institutional investor bases, and carefully sequenced financial liberalisation can broaden market access and lower borrowing costs for firms in these countries.",
-   "lead": "CEPR 政策评论「Column」。"
-  }
- },
- {
-  "title": "The Inflation Reduction Act’s regional incentives promoted green investment, but did not create jobs",
-  "link": "https://cepr.org/voxeu/columns/inflation-reduction-acts-regional-incentives-promoted-green-investment-did-not-create",
-  "abstract": "The US Inflation Reduction Act’s Energy Communities provisions aimed to increase clean-energy investment in areas vulnerable to the energy transition, create jobs, and build political support for decarbonisation. This column combines data on renewable energy investment, job vacancies, and elections with survey evidence on public opinion to argue that the provisions successfully promoted solar investment, but generated little employment and did not shift political attitudes.",
-  "authors": "Joep Keuzenkamp, Jacopo Mazza, Bob Rijkers, Katherine Stapleton",
-  "date": "2026-08-26T23:00:00+00:00",
-  "ptype": "Column",
-  "src_id": "cepr-vox",
-  "org": "VoxEU",
-  "org_cn": "CEPR 政策评论",
-  "group": "core",
-  "key": "theinflationreductionactsregionalincentivespromotedgreeninvestmentbutdidnotcreatejobs",
-  "first_seen": "2026-08-31T12:11:17.183571+00:00",
-  "meta": {
-   "topics": [],
-   "score": 10,
-   "data": [],
-   "method": [],
-   "ctx": [
-    "能源与气候影响"
-   ],
-   "question": "The US Inflation Reduction Act’s Energy Communities provisions aimed to increase clean-energy investment in areas vulnerable to the energy transition, create jobs, and build political support for decarbonisation.",
-   "finding": "This column combines data on renewable energy investment, job vacancies, and elections with survey evidence on public opinion to argue that the provisions successfully promoted solar investment, but generated little employment and did not shift political attitudes.",
-   "lead": "CEPR 政策评论「Column」，切入能源与气候影响。"
-  }
- },
- {
-  "title": "The inflation rate fell but many workers’ pay cheques did not keep up",
-  "link": "https://cepr.org/voxeu/columns/inflation-rate-fell-many-workers-pay-cheques-did-not-keep",
-  "abstract": "Inflation in the US has receded from its 2022 peak. This column uses payroll records from 2016 to 2025 to show that many workers have experienced a lasting reduction in their purchasing power, and argues that the lack of systematic wage indexation in the US is central to this story. When inflation surged, most firms continued to grant familiar raises of 2% to 4%, allowing purchasing power to fall. Once inflation slowed, those raises again produced modest real wage growth but did not compensate workers for what they had already lost.",
-  "authors": "Erik Hurst, Christina Patterson",
-  "date": "2026-08-26T23:00:00+00:00",
-  "ptype": "Column",
-  "src_id": "cepr-vox",
-  "org": "VoxEU",
-  "org_cn": "CEPR 政策评论",
-  "group": "core",
-  "key": "theinflationratefellbutmanyworkerspaychequesdidnotkeepup",
-  "first_seen": "2026-08-31T12:11:17.183571+00:00",
-  "meta": {
-   "topics": [],
-   "score": 10,
-   "data": [],
-   "method": [],
-   "ctx": [],
-   "question": "Inflation in the US has receded from its 2022 peak.",
-   "finding": "Once inflation slowed, those raises again produced modest real wage growth but did not compensate workers for what they had already lost.",
-   "lead": "CEPR 政策评论「Column」。"
-  }
- },
- {
-  "title": "Anatomy of a supervisory failure",
-  "link": "https://cepr.org/voxeu/columns/anatomy-supervisory-failure",
-  "abstract": "For its entire 15-year life as a regional bank until its collapse in 2023, Silicon Valley Bank held the same risky bet. This column argues that the risks were visible the whole time. The bank experienced rapid asset and stock price growth and maintained a high-risk profile with long-term securities funded by largely uninsured demand deposits. However, supervisors reacted only once unrecognised held-to-maturity losses materialised following the 2022-2023 interest rate increases. Thus, Silicon Valley Bank’s collapse is less a story of hidden danger than of a supervisory system that polices process rather than risk.",
-  "authors": "Eric S Rosengren, Niccolò Comati",
-  "date": "2026-08-25T23:00:00+00:00",
-  "ptype": "Column",
-  "src_id": "cepr-vox",
-  "org": "VoxEU",
-  "org_cn": "CEPR 政策评论",
-  "group": "core",
-  "key": "anatomyofasupervisoryfailure",
-  "first_seen": "2026-08-31T12:11:17.183571+00:00",
-  "meta": {
-   "topics": [],
-   "score": 10,
-   "data": [],
-   "method": [],
-   "ctx": [
-    "监管与合规"
-   ],
-   "question": "For its entire 15-year life as a regional bank until its collapse in 2023, Silicon Valley Bank held the same risky bet.",
-   "finding": "Thus, Silicon Valley Bank’s collapse is less a story of hidden danger than of a supervisory system that polices process rather than risk.",
-   "lead": "CEPR 政策评论「Column」，切入监管与合规。"
-  }
- },
- {
-  "title": "Tariffs, Uncertainty, and the Exchange Rate",
-  "link": "https://cepr.org/multimedia/tariffs-uncertainty-and-exchange-rate",
-  "abstract": "Textbook economics says a tariff should strengthen a country's currency. Since the start of 2025, as US tariffs rose ... and the dollar fell. In the first of four episodes of Voxtalks based on papers presented at the second Economic Policy: Papers on European and Global Issues conference, Alfonso Merendino (Bocconi University) and Tommaso Monacelli (Bocconi University, CEPR) tell Tim Phillips what they found when they looked for reasons. Their conclusion: for tariffs, it's not size, it is how permanent people expect it to be. They call this structural trade policy uncertainty. When that uncertainty is low, a tariff behaves exactly as the textbook says. When it's high, the same tariff can weaken the currency, shrink output and pull down inflation instead.",
-  "authors": "",
-  "date": "2026-08-25T23:00:00+00:00",
-  "ptype": "Column",
-  "src_id": "cepr-vox",
-  "org": "VoxEU",
-  "org_cn": "CEPR 政策评论",
-  "group": "core",
-  "key": "tariffsuncertaintyandtheexchangerate",
-  "first_seen": "2026-08-31T12:11:17.183571+00:00",
-  "meta": {
-   "topics": [],
-   "score": 10,
-   "data": [],
-   "method": [],
-   "ctx": [
-    "跨境与国际维度"
-   ],
-   "question": "Textbook economics says a tariff should strengthen a country's currency.",
-   "finding": "When it's high, the same tariff can weaken the currency, shrink output and pull down inflation instead.",
-   "lead": "CEPR 政策评论「Column」，切入跨境与国际维度。"
-  }
- },
- {
-  "title": "Competition or collusion: Entry decisions in the Swedish pharmaceutical market",
-  "link": "https://cepr.org/voxeu/columns/competition-or-collusion-entry-decisions-swedish-pharmaceutical-market",
-  "abstract": "Many countries have adopted different price regulations to contain pharmaceutical prices, even in markets exposed to generic competition. This column documents subtle pricing patterns in the Swedish pharmaceutical market, where consumers get full reimbursement only by buying the cheapest product (the “product of the month”) and can only purchase their prescribed medicine in the packet size specified in their prescription. While the product-of-the-month regime substantially decreased prices and expenditure per pill initially, prices per pill are 4-5 times higher in package sizes sold by monopoly producers. These firms appear to have learned to exploit quirks of the regulation to increase their market power.",
-  "authors": "Hung Le, Otto Toivanen",
-  "date": "2026-08-24T23:00:00+00:00",
-  "ptype": "Column",
-  "src_id": "cepr-vox",
-  "org": "VoxEU",
-  "org_cn": "CEPR 政策评论",
-  "group": "core",
-  "key": "competitionorcollusionentrydecisionsintheswedishpharmaceuticalmarket",
-  "first_seen": "2026-08-31T12:11:17.183571+00:00",
-  "meta": {
-   "topics": [],
-   "score": 10,
-   "data": [],
-   "method": [],
-   "ctx": [
-    "监管与合规",
-    "用户采纳与普惠"
-   ],
-   "question": "Many countries have adopted different price regulations to contain pharmaceutical prices, even in markets exposed to generic competition.",
-   "finding": "These firms appear to have learned to exploit quirks of the regulation to increase their market power.",
-   "lead": "CEPR 政策评论「Column」，切入监管与合规、用户采纳与普惠。"
-  }
- },
- {
-  "title": "When trade sanctions increase the target’s trade",
-  "link": "https://cepr.org/voxeu/columns/when-trade-sanctions-increase-targets-trade",
-  "abstract": "Data show that trade sanctions reduce commerce between the countries imposing them and their targets. But this bilateral success can conceal a wider failure if the sanctions induce the target to build stronger trade links elsewhere. This column uses sector-level trade data, including domestic sales, to estimate both the bilateral trade destruction and the third-country trade creation effects together. Across 22 sectors, complete sanctions usually promote trade between targets and third countries. Russia’s 2006 embargo on Georgia illustrates this fact: additional trade to third markets more than offset the estimated 57% decline in exports to Russia.",
-  "authors": "Gabriel Felbermayr, Ohyun Kwon, Constantinos Syropoulos, Yoto Yotov",
-  "date": "2026-08-24T23:00:00+00:00",
-  "ptype": "Column",
-  "src_id": "cepr-vox",
-  "org": "VoxEU",
-  "org_cn": "CEPR 政策评论",
-  "group": "core",
-  "key": "whentradesanctionsincreasethetargetstrade",
-  "first_seen": "2026-08-31T12:11:17.183571+00:00",
-  "meta": {
-   "topics": [],
-   "score": 10,
-   "data": [],
-   "method": [],
-   "ctx": [
-    "监管与合规"
-   ],
-   "question": "Data show that trade sanctions reduce commerce between the countries imposing them and their targets.",
-   "finding": "Russia’s 2006 embargo on Georgia illustrates this fact: additional trade to third markets more than offset the estimated 57% decline in exports to Russia.",
-   "lead": "CEPR 政策评论「Column」，切入监管与合规。"
-  }
  },
  {
   "title": "Spillover Effects of Transfer Programs",
@@ -19066,32 +18737,6 @@
   }
  },
  {
-  "title": "DP21888 When the Middle Class Undermines Progress: The Political Economy of AI Regulation",
-  "link": "https://cepr.org/publications/dp21888",
-  "abstract": "The classic literature argues that a large middle class is a prerequisite for economic development. Is this true when AI progress threatens to disrupt the labor market? On the one hand, uncertainty about the consequences can impede the passage of AI-friendly regulation: voters fear the prospect of losing when the uncertainty is resolved. On the other, granular information about reform consequences may reduce political support as well. In our model, a larger middle class hampers reform, compensatory redistribution is most politically effective when its welfare justification is weakest, and AI regulatory sandboxes encounter resistance because new information undermines reform coalitions.",
-  "authors": "Konstantin Sonin",
-  "date": "2026-08-28T23:00:00+00:00",
-  "ptype": "Discussion Paper",
-  "src_id": "cepr-dp",
-  "org": "CEPR",
-  "org_cn": "欧洲经济政策研究中心",
-  "group": "core",
-  "key": "dp21888whenthemiddleclassunderminesprogressthepoliticaleconomyofairegulation",
-  "first_seen": "2026-08-31T12:11:17.183571+00:00",
-  "meta": {
-   "topics": [],
-   "score": 13,
-   "data": [],
-   "method": [],
-   "ctx": [
-    "监管与合规"
-   ],
-   "question": "The classic literature argues that a large middle class is a prerequisite for economic development.",
-   "finding": "In our model, a larger middle class hampers reform, compensatory redistribution is most politically effective when its welfare justification is weakest, and AI regulatory sandboxes encounter resistance because new information undermines reform coalitions.",
-   "lead": "欧洲经济政策研究中心「Discussion Paper」，切入监管与合规。"
-  }
- },
- {
   "title": "DP21887 Subjective Expectations of Husbands and Wives and Couples’ Decision-Making Under Uncertainty",
   "link": "https://cepr.org/publications/dp21887",
   "abstract": "Many decisions are taken jointly by multiple individuals. When outcomes are uncertain, decision-makers may have different subjective expectations (“beliefs”) about the consequences of different choices. We develop a tractable empirical framework for identifying the relative influence of joint decision-makers’ beliefs without assuming Pareto optimality when beliefs differ. We apply the framework to contraceptive choices in Nigeria, examining the relative weight couples place on wives’ versus husbands’ beliefs. We find that spouses have different subjective expectations, and that the weight placed on each spouse’s beliefs varies across domains. Therefore, the optimal targeting of information interventions to husbands or wives is domain-dependent.",
@@ -19175,86 +18820,6 @@
   "cn_model": "deepseek-v4-flash"
  },
  {
-  "title": "DP21885 Fluctuations in the Treasury General Account and their effect on the Fed’s balance sheet",
-  "link": "https://cepr.org/publications/dp21885",
-  "abstract": "The US government’s demand for bank deposits is large and volatile and takes the form of the Treasury General Account (TGA) at the Federal Reserve. I study drivers of TGA volatility and how the Federal Reserve should adjust its balance sheet in response to this volatility. Using interest rate control, control of the Fed’s overall policy stance, and communication as criteria, an approach of backing the TGA with Treasury bills (or other short-maturity assets) and adjusting bill holdings with TGA fluctuations outperforms the current ample reserves policy of letting reserves plus overnight reverse repo balances adjust passively to TGA changes.",
-  "authors": "Annette Vissing-Jørgensen",
-  "date": "2026-08-28T23:00:00+00:00",
-  "ptype": "Discussion Paper",
-  "src_id": "cepr-dp",
-  "org": "CEPR",
-  "org_cn": "欧洲经济政策研究中心",
-  "group": "core",
-  "key": "dp21885fluctuationsinthetreasurygeneralaccountandtheireffectonthefedsbalancesheet",
-  "first_seen": "2026-08-31T12:11:17.183571+00:00",
-  "meta": {
-   "topics": [],
-   "score": 13,
-   "data": [],
-   "method": [],
-   "ctx": [
-    "银行存款与信贷中介",
-    "市场微观结构与定价",
-    "储备资产与抵押品"
-   ],
-   "question": "The US government’s demand for bank deposits is large and volatile and takes the form of the Treasury General Account (TGA) at the Federal Reserve.",
-   "finding": "Using interest rate control, control of the Fed’s overall policy stance, and communication as criteria, an approach of backing the TGA with Treasury bills (or other short-maturity assets) and adjusting bill holdings with TGA fluctuations outperforms the current ample reserves policy of letting reserves plus overnight reverse repo balances adjust passively to TGA changes.",
-   "lead": "欧洲经济政策研究中心「Discussion Paper」，切入银行存款与信贷中介、市场微观结构与定价、储备资产与抵押品。"
-  }
- },
- {
-  "title": "DP21884 Downton Revisited: Income Shocks and Aristocratic Marriage Markets, 1840–1913",
-  "link": "https://cepr.org/publications/dp21884",
-  "abstract": "We develop a transferable-utility model in which the collapse of arable estate income reshaped the aristocratic marriage market. The model predicts two cash-for-prestige substitution channels: a durable senior shift toward American brides, especially liquid new-money fortunes, and a transitory junior shift toward British commercial commoners, whose wealth scaled only weakly with rank. Analyzing 6,018 aristocratic marriages over 1840–1913, we combine trend-adjusted time-series evidence with cross-sectional exposure gradients in estate value and family size. American marriages rise as real wheat prices fall, especially among senior, larger-estate, and larger-family peers; new-money brides rise from 20% to 60% of classified American matches.",
-  "authors": "Mark Taylor",
-  "date": "2026-08-27T23:00:00+00:00",
-  "ptype": "Discussion Paper",
-  "src_id": "cepr-dp",
-  "org": "CEPR",
-  "org_cn": "欧洲经济政策研究中心",
-  "group": "core",
-  "key": "dp21884downtonrevisitedincomeshocksandaristocraticmarriagemarkets18401913",
-  "first_seen": "2026-08-31T12:11:17.183571+00:00",
-  "meta": {
-   "topics": [],
-   "score": 13,
-   "data": [],
-   "method": [],
-   "ctx": [],
-   "question": "We develop a transferable-utility model in which the collapse of arable estate income reshaped the aristocratic marriage market.",
-   "finding": "American marriages rise as real wheat prices fall, especially among senior, larger-estate, and larger-family peers; new-money brides rise from 20% to 60% of classified American matches.",
-   "lead": "欧洲经济政策研究中心「Discussion Paper」。"
-  }
- },
- {
-  "title": "DP21883 Activation Costs, Fair Value, and Real Exchange Rate Adjustment",
-  "link": "https://cepr.org/publications/dp21883",
-  "abstract": "Models of real-exchange-rate adjustment are generally based on traded-goods arbitrage. We develop an integrated equilibrium model in which costly arbitrage operates through both goods and foreign-exchange markets. Goods arbitrage narrows traded-goods law-of-one-price gaps by changing the bilateral traded-goods price differential and hence the nominal fair-value benchmark. Financial convergence traders compare the quoted nominal rate with this common but uncertain benchmark, and progressively more capital is mobilised as the absolute fair-value gap grows. Because the real exchange rate’s deviation from its productivity-conditioned centre is identically the nominal fair-value gap, both channels act on the same state. Heterogeneous activation costs convert discrete individual decisions into smooth aggregate correction. Under transparent benchmark restrictions, aggregation and market clearing deliver the exponential smooth-transition autoregressive (ESTAR) law as an exact equilibrium outcome and impose identifying and testable restrictions on its location, outer response and shape. We take the model to nine sterling bilateral rates spanning up to two and a quarter centuries and estimate the seven stationary cases jointly by exact maximum likelihood. Five pairs support a productivity-conditioned equilibrium; three adjust towards it nonlinearly and two are adequately approximated as linear. Transition-selection tests support even adjustment where both tails are informative, and pairwise and joint Weibull tests retain the exponent-two benchmark. Across the productivity-anchored pairs, allowing the equilibrium centre to move reduces the average floating-regime half-life of a 1% shock from sixteen to seven years, while 20% shocks have half-lives of one to four years. The results recast real-exchange-rate persistence as the combination of a moving equilibrium and state-dependent corrective capacity.",
-  "authors": "Mark Taylor",
-  "date": "2026-08-27T23:00:00+00:00",
-  "ptype": "Discussion Paper",
-  "src_id": "cepr-dp",
-  "org": "CEPR",
-  "org_cn": "欧洲经济政策研究中心",
-  "group": "core",
-  "key": "dp21883activationcostsfairvalueandrealexchangerateadjustment",
-  "first_seen": "2026-08-31T12:11:17.183571+00:00",
-  "meta": {
-   "topics": [],
-   "score": 13,
-   "data": [],
-   "method": [],
-   "ctx": [
-    "跨境与国际维度",
-    "市场微观结构与定价",
-    "支付清算"
-   ],
-   "question": "Models of real-exchange-rate adjustment are generally based on traded-goods arbitrage.",
-   "finding": "The results recast real-exchange-rate persistence as the combination of a moving equilibrium and state-dependent corrective capacity.",
-   "lead": "欧洲经济政策研究中心「Discussion Paper」，切入跨境与国际维度、市场微观结构与定价、支付清算。"
-  }
- },
- {
   "title": "DP21882 Training Novices to Think, or Giving Them LLMs? Evidence from an RCT",
   "link": "https://cepr.org/publications/dp21882",
   "abstract": "We study whether LLMs and cognitive skills influence the evaluation of novices’ intellectual tasks, when these evaluations depend on standard and well-defined performance criteria. This is a common case (junior employees, students’ exams) making our question relevant. In a 2×2 randomized control trial, we assign 1,053 first-year undergraduates in economics, management and finance to one of four conditions: a training on causal reasoning (as a relevant cognitive skill for intellectual tasks), ChatGPT Edu access (GPT-4o), both, or neither. We provide a real-world merchandising business problem and ask experts to evaluate the participants’ solutions according to standard metrics in marketing. We find that causal reasoning changes how students think, leading to mechanism-based solutions and a greater diversity of ideas. However, causal reasoning does not improve evaluations, unlike ChatGPT. Greater textual coherence and a higher number of ideas explain about half of the ChatGPT effect, suggesting that, for novices facing well-defined problems, LLMs produce solutions that resemble expert recommendations not only in textual quality, but also in content. We also find that, when combined with causal training, ChatGPT increases the use of coherent logic, falsification logic, and the attempt to understand why (mechanisms). Overall, we find that human causal reasoning produces effects independently of LLMs, particularly on the diversity of ideas, and therefore it is worth cultivating causal reasoning in a world in which students use LLMs. Probably less appreciated is that the value of diverse ideas also requires an evaluation system that demands diversity rather than standard solutions.",
@@ -19297,65 +18862,6 @@
   "cn_model": "deepseek-v4-flash"
  },
  {
-  "title": "DP21880 A Deep Case for Shallow Integration",
-  "link": "https://cepr.org/publications/dp21880",
-  "abstract": "We study international cooperation in a general environment with pecuniary and non-pecuniary externalities across countries. We derive two main theorems, each demonstrating that market-access commitments, a form of shallow integration, are sufficient to implement globally efficient policies. When all cross-border externalities are pecuniary, the first theorem provides a new and unifying perspective on a series of results by Bagwell and Staiger. When some cross-border externalities are non-pecuniary, the second theorem shows that market-access commitments, properly extended, still sustain global efficiency. These extended market-access commitments reinterpret cross-border externalities as additional goods that are traded and priced at their social values. We discuss the implications for international cooperation on climate change and geopolitics.",
-  "authors": "John Becko, Arnaud Costinot",
-  "date": "2026-08-26T23:00:00+00:00",
-  "ptype": "Discussion Paper",
-  "src_id": "cepr-dp",
-  "org": "CEPR",
-  "org_cn": "欧洲经济政策研究中心",
-  "group": "core",
-  "key": "dp21880adeepcaseforshallowintegration",
-  "first_seen": "2026-08-31T12:11:17.183571+00:00",
-  "meta": {
-   "topics": [],
-   "score": 13,
-   "data": [],
-   "method": [],
-   "ctx": [
-    "跨境与国际维度",
-    "能源与气候影响"
-   ],
-   "question": "We study international cooperation in a general environment with pecuniary and non-pecuniary externalities across countries.",
-   "finding": "We discuss the implications for international cooperation on climate change and geopolitics.",
-   "lead": "欧洲经济政策研究中心「Discussion Paper」，切入跨境与国际维度、能源与气候影响。"
-  }
- },
- {
-  "title": "DP21881 Beyond the Smokestack: Supply Chains and the Industrial Incidence of Net Zero",
-  "link": "https://cepr.org/publications/dp21881",
-  "abstract": "We study the industrial incidence of net zero in DICE-IO, a 33-sector climate-economy model calibrated to global input--output data. The standard smokestack principle suggests that the largest direct emitters should bear the largest transition burden. We show that this incidence logic breaks down in a production network: carbon costs propagate downstream and can weigh most heavily on industries that use carbon-intensive inputs. We summarize this mechanism with a sufficient statistic for first-order price incidence, the Leontief-based embodied-emissions multiplier, which we call Downstream Emission Centrality (DEC). DEC equals the sectoral price response to a marginal Scope-1 carbon tax and explains nearly all cross-sectional price variation along the nonlinear net-zero transition. Achieving the Paris Agreement target requires a carbon tax rising to about $1,300 per ton of CO2 by 2050. The Scope-1 transition has a consumption-equivalent welfare cost of 0.7% relative to laissez-faire, while a Scope-3-style tax on embodied carbon in purchases yields a welfare gain of 1.1%.",
-  "authors": "Eric Jondeau, Côme Poirier, Gauthier Vermandel",
-  "date": "2026-08-26T23:00:00+00:00",
-  "ptype": "Discussion Paper",
-  "src_id": "cepr-dp",
-  "org": "CEPR",
-  "org_cn": "欧洲经济政策研究中心",
-  "group": "core",
-  "key": "dp21881beyondthesmokestacksupplychainsandtheindustrialincidenceofnetzero",
-  "first_seen": "2026-08-31T12:11:17.183571+00:00",
-  "meta": {
-   "topics": [],
-   "score": 13,
-   "data": [
-    "模型模拟/校准（非实证数据）"
-   ],
-   "method": [
-    "定量校准与反事实模拟"
-   ],
-   "ctx": [
-    "跨境与国际维度",
-    "系统性风险传染",
-    "违法风险与操作风险"
-   ],
-   "question": "We study the industrial incidence of net zero in DICE-IO, a 33-sector climate-economy model calibrated to global input--output data.",
-   "finding": "We show that this incidence logic breaks down in a production network: carbon costs propagate downstream and can weigh most heavily on industries that use carbon-intensive inputs.",
-   "lead": "欧洲经济政策研究中心「Discussion Paper」，切入跨境与国际维度、系统性风险传染、违法风险与操作风险，方法上采用定量校准与反事实模拟，数据来自模型模拟/校准（非实证数据）。"
-  }
- },
- {
   "title": "DP21876 Productivity and Inflation Dynamics",
   "link": "https://cepr.org/publications/dp21876",
   "abstract": "How does higher productivity affect inflation? Productivity shifts both supply and demand (through real incomes), and its effect on inflation depends on their relative magnitude and timing, and on how monetary policy responds. We distinguish between a one-off level shock that temporarily increases productivity above trend and a persistent increase in productivity growth. A one-off shock lowers marginal costs and lifts potential output, generating downward pressure on the price level. However, this is a level effect and once prices adjust, inflation returns to target. In contrast, higher productivity growth raises expected permanent income, which stimulates investment and consumption, pushing up on the natural real rate. Absent a tightening of monetary policy, this can generate inflationary pressures. Anticipation effects are central: if demand rises ahead of realised productivity gains, inflation can rise even as productive capacity expands. In an open economy, the impact on inflation also depends on whether productivity gains occur in the tradable or the non-tradable sector. In summary, the inflationary consequences of higher productivity are a priori ambiguous and depend on the balance and timing of demand and supply responses, the composition of consumption across tradables and non-tradables, and importantly, the monetary policy response.",
@@ -19395,92 +18901,6 @@
    "含义": "政策需区分生产率冲击类型并及时调整货币政策，否则持续增长可能引发通胀。"
   },
   "cn_model": "deepseek-v4-flash"
- },
- {
-  "title": "DP21875 To Tax or To Ax? Marginal Tax and Spending Multipliers in Consolidations",
-  "link": "https://cepr.org/publications/dp21875",
-  "abstract": "We introduce the notion of marginal cumulative multiplier — the effect of either government spending or taxation on output holding the other fiscal instrument constant - and apply it to a well known panel of consolidation episodes in 16 countries in the period 1978-2020. In our benchmark specification we estimate a marginal spending multiplier at two years of 1.5 and a marginal tax multiplier close to 0. We also estimate similar multipliers by applying the policy counterfactual method of McKay and Wolf (2023). In an extensive robustness analysis we never find spending multipliers below 1.3 or tax multipliers higher than -1. These findings are seemingly in contrast to those of much of the existing literature on fiscal multipliers, which typically finds higher tax than spending multipliers. We show that this contradiction disappears once the fiscal variables used in the literature are scaled by the proper factor.",
-  "authors": "Roberto Perotti, Luca Sala",
-  "date": "2026-08-24T23:00:00+00:00",
-  "ptype": "Discussion Paper",
-  "src_id": "cepr-dp",
-  "org": "CEPR",
-  "org_cn": "欧洲经济政策研究中心",
-  "group": "core",
-  "key": "dp21875totaxortoaxmarginaltaxandspendingmultipliersinconsolidations",
-  "first_seen": "2026-08-31T12:11:17.183571+00:00",
-  "meta": {
-   "topics": [],
-   "score": 13,
-   "data": [],
-   "method": [
-    "面板/回归分析"
-   ],
-   "ctx": [
-    "违法风险与操作风险"
-   ],
-   "question": "We introduce the notion of marginal cumulative multiplier — the effect of either government spending or taxation on output holding the other fiscal instrument constant - and apply it to a well known panel of consolidation episodes in 16 countries in the period 1978-2020.",
-   "finding": "We show that this contradiction disappears once the fiscal variables used in the literature are scaled by the proper factor.",
-   "lead": "欧洲经济政策研究中心「Discussion Paper」，切入违法风险与操作风险，方法上采用面板/回归分析。"
-  }
- },
- {
-  "title": "DP21879 Differing environmental preferences, fiscal competition, and taxation of goods and pollution",
-  "link": "https://cepr.org/publications/dp21879",
-  "abstract": "We develop a two-country model of trade and global pollution in which country A values environmental quality whereas country B does not. Governments choose emissions and commodity taxes non-cooperatively under autarky and free trade. Under autarky, the principle of targeting holds: country A levies a Pigouvian emissions tax, whereas neither country uses a commodity tax. Opening borders fundamentally changes the design of corrective taxation. Country A subsidizes the polluting good to shift production toward its cleaner firms. The optimal subsidy depends on the marginal social damage of emissions despite the presence of an emissions tax, implying a violation of the principle of targeting. Contrary to the conventional pollution-haven prediction, the environmentally unconcerned country need not be the exporter of the polluting good. As country A's valuation of environmental quality increases, or country B's production-cost advantage narrows, production shifts toward $A$, which eventually becomes the exporter. Beyond a critical threshold, trade reduces global emissions relative to autarky. Welfare effects are asymmetric: trade always benefits country B but may either increase or decrease welfare in country A.",
-  "authors": "Chiara Canta, Helmuth Cremer, Firouz Gahvari",
-  "date": "2026-08-24T23:00:00+00:00",
-  "ptype": "Discussion Paper",
-  "src_id": "cepr-dp",
-  "org": "CEPR",
-  "org_cn": "欧洲经济政策研究中心",
-  "group": "core",
-  "key": "dp21879differingenvironmentalpreferencesfiscalcompetitionandtaxationofgoodsandpollution",
-  "first_seen": "2026-08-31T12:11:17.183571+00:00",
-  "meta": {
-   "topics": [],
-   "score": 13,
-   "data": [],
-   "method": [
-    "理论建模"
-   ],
-   "ctx": [
-    "跨境与国际维度",
-    "违法风险与操作风险",
-    "能源与气候影响"
-   ],
-   "question": "We develop a two-country model of trade and global pollution in which country A values environmental quality whereas country B does not.",
-   "finding": "Welfare effects are asymmetric: trade always benefits country B but may either increase or decrease welfare in country A.",
-   "lead": "欧洲经济政策研究中心「Discussion Paper」，切入跨境与国际维度、违法风险与操作风险、能源与气候影响，方法上采用理论建模。"
-  }
- },
- {
-  "title": "DP21878 A Model of Global Firms and Capital Markets",
-  "link": "https://cepr.org/publications/dp21878",
-  "abstract": "We develop a general-equilibrium model of the global economy that integrates heterogeneous firms competing in product markets with countries that allocate capital around the world. Combining a hedonic demand system on the product side with a mean-variance portfolio system on the asset side, we obtain almost closed-form solutions for the equilibrium of the model. We use firm-level data on balance sheets, geographic breakdowns of revenue and employment, and business descriptions along with country-level data on bilateral equity holdings and trade costs to quantify the model to a cross section of roughly 23,000 listed firms in 48 countries. We use the model to evaluate the reallocation and welfare effects of globalization. Both financial and trade liberalization concentrate activity among the largest firms and raise welfare, with gains being larger in emerging and mid-sized open economies respectively. Product- and capital-market frictions amplify each other, meaning that liberalizing one market reduces the gains from liberalizing the other.",
-  "authors": "Loukas Karabarbounis, Bruno Pellegrino, Juliana Salomao",
-  "date": "2026-08-24T23:00:00+00:00",
-  "ptype": "Discussion Paper",
-  "src_id": "cepr-dp",
-  "org": "CEPR",
-  "org_cn": "欧洲经济政策研究中心",
-  "group": "core",
-  "key": "dp21878amodelofglobalfirmsandcapitalmarkets",
-  "first_seen": "2026-08-31T12:11:17.183571+00:00",
-  "meta": {
-   "topics": [],
-   "score": 13,
-   "data": [],
-   "method": [
-    "理论建模"
-   ],
-   "ctx": [
-    "跨境与国际维度"
-   ],
-   "question": "We develop a general-equilibrium model of the global economy that integrates heterogeneous firms competing in product markets with countries that allocate capital around the world.",
-   "finding": "Product- and capital-market frictions amplify each other, meaning that liberalizing one market reduces the gains from liberalizing the other.",
-   "lead": "欧洲经济政策研究中心「Discussion Paper」，切入跨境与国际维度，方法上采用理论建模。"
-  }
  },
  {
   "title": "DP21874 This Time Is (Mostly) Different: U.S. Tightening Cycles and Global Resilience in the 1980s vs 2020s",
@@ -19530,34 +18950,6 @@
    "含义": "财政空间决定外部紧缩冲击的传导强度，维护财政缓冲有助于增强金融与经济韧性。"
   },
   "cn_model": "deepseek-v4-flash"
- },
- {
-  "title": "DP21877 What the Iran War Teaches Us about the Price Elasticity of Oil Supply",
-  "link": "https://cepr.org/publications/dp21877",
-  "abstract": "We draw on evidence from the 2026 Iran War to assess the validity of estimates of the short-run price elasticity of oil supply reported in the literature. Our analysis confirms that the one-month and one-quarter U.S. oil supply elasticity is effectively zero, consistent with estimates in Newell and Prest (2019). The data strongly reject the much higher elasticity estimates reported by more recent studies. This finding is consistent with evidence from surveys of oil company executives and with industry data about how long it takes to complete a well and start pumping oil. It is also consistent with theoretical arguments that the short-run oil supply elasticity is zero if adjusting oil production is costly, as is the case in practice. Our results have important implications for the construction and credibility of structural VAR models of the global oil market.",
-  "authors": "Lutz Kilian, Kunal Patel",
-  "date": "2026-08-24T23:00:00+00:00",
-  "ptype": "Discussion Paper",
-  "src_id": "cepr-dp",
-  "org": "CEPR",
-  "org_cn": "欧洲经济政策研究中心",
-  "group": "core",
-  "key": "dp21877whattheiranwarteachesusaboutthepriceelasticityofoilsupply",
-  "first_seen": "2026-08-31T12:11:17.183571+00:00",
-  "meta": {
-   "topics": [],
-   "score": 13,
-   "data": [],
-   "method": [
-    "向量自回归 VAR"
-   ],
-   "ctx": [
-    "跨境与国际维度"
-   ],
-   "question": "We draw on evidence from the 2026 Iran War to assess the validity of estimates of the short-run price elasticity of oil supply reported in the literature.",
-   "finding": "Our analysis confirms that the one-month and one-quarter U.S. oil supply elasticity is effectively zero, consistent with estimates in Newell and Prest (2019).",
-   "lead": "欧洲经济政策研究中心「Discussion Paper」，切入跨境与国际维度，方法上采用向量自回归 VAR。"
-  }
  },
  {
   "title": "DP21873 Market Power, Growth, and Wealth Inequality",
@@ -19634,57 +19026,6 @@
    "含义": "表明美联储将跨境支付安全与效率作为维护金融稳定的重要抓手，其监管与运营协同有助于降低系统性风险。"
   },
   "cn_model": "deepseek-v4-flash"
- },
- {
-  "title": "FEDS Note: Repo Markets and the Fed’s Balance Sheet: Implications for Monetary Policy Implementation",
-  "link": "https://www.federalreserve.gov/econres/notes/feds-notes/repo-markets-and-the-feds-balance-sheet-implications-for-monetary-policy-implementation-20260826.html",
-  "abstract": "Sriya Anbil , Alyssa Anderson , Lucy Cordes , and Romina Ruprecht As the Federal Reserve (Fed) navigates periods of balance sheet expansion and reduction, it has become increasingly important to understand how changes in the size and composition of Fed assets affect short-term funding markets. The overnight Treasury repo market is central to this relationship since it is a transmission channel through which balance sheet policy can affect money market conditions and, ultimately, the Fed's policy rate, the effective federal funds rate (EFFR).",
-  "authors": "",
-  "date": "2026-08-26T18:30:00+00:00",
-  "ptype": "FEDS Note",
-  "src_id": "fed-notes",
-  "org": "Fed Board",
-  "org_cn": "美联储 FEDS Notes",
-  "group": "cb",
-  "key": "fedsnoterepomarketsandthefedsbalancesheetimplicationsformonetarypolicyimplementation",
-  "first_seen": "2026-08-31T12:11:17.183571+00:00",
-  "meta": {
-   "topics": [],
-   "score": 10,
-   "data": [],
-   "method": [],
-   "ctx": [
-    "货币政策传导",
-    "储备资产与抵押品"
-   ],
-   "question": "Sriya Anbil , Alyssa Anderson , Lucy Cordes , and Romina Ruprecht As the Federal Reserve (Fed) navigates periods of balance sheet expansion and reduction, it has become increasingly important to understand how changes in the size and composition of Fed assets affect short-term funding markets.",
-   "finding": "The overnight Treasury repo market is central to this relationship since it is a transmission channel through which balance sheet policy can affect money market conditions and, ultimately, the Fed's policy rate, the effective federal funds rate (EFFR).",
-   "lead": "美联储 FEDS Notes「FEDS Note」，切入货币政策传导、储备资产与抵押品。"
-  }
- },
- {
-  "title": "FEDS Paper: Characterizing the Conditional Pricing Kernel: A New Approach",
-  "link": "https://www.federalreserve.gov/econres/feds/characterizing-the-conditional-pricing-kernel-a-new-approach.htm",
-  "abstract": "Hyung Joo Kim I propose a novel method to reliably estimate the conditional pricing kernel by incorporating conditioning variables. The VIX and the term spread are most informative variables for identifying state prices. The conditional kernel estimate exhibits significant time variation: the more favorable market expectations, the higher state prices in negative return states. During bad times, the equity premium implied by the conditional kernel is fully attributable to compensation for left-tail scenarios, in contrast to findings from the unconditional kernel. Lastly, the conditional kernel estimate yields superior out-of-sample option pricing performance compared to the unconditional kernel estimate.",
-  "authors": "",
-  "date": "2026-08-24T17:00:00+00:00",
-  "ptype": "FEDS / IFDP",
-  "src_id": "fed-wp",
-  "org": "Fed Board",
-  "org_cn": "美联储理事会",
-  "group": "cb",
-  "key": "fedspapercharacterizingtheconditionalpricingkernelanewapproach",
-  "first_seen": "2026-08-31T12:11:17.183571+00:00",
-  "meta": {
-   "topics": [],
-   "score": 10,
-   "data": [],
-   "method": [],
-   "ctx": [],
-   "question": "Hyung Joo Kim I propose a novel method to reliably estimate the conditional pricing kernel by incorporating conditioning variables.",
-   "finding": "Lastly, the conditional kernel estimate yields superior out-of-sample option pricing performance compared to the unconditional kernel estimate.",
-   "lead": "美联储理事会「FEDS / IFDP」。"
-  }
  },
  {
   "title": "Effective resolution strategies and plans for insurers - Executive Summary",
@@ -19764,38 +19105,6 @@
    "含义": "监管需根据发行机构额外活动调整稳定币发行的保障要求，以维护金融稳定。"
   },
   "cn_model": "deepseek-v4-flash"
- },
- {
-  "title": "Supervisory screening with large language models: finding divergences",
-  "link": "https://www.bis.org/publications/bulletin-134-supervisory-screening-large-language-models--finding-divergences",
-  "abstract": "We develop a procedure based on large language models to help supervisors review prospectuses against capital rules. This procedure ranks potential divergences for their consideration. We apply it to Additional Tier 1 (AT1) prospectuses from European global systemically important banks. We validate the procedure on anonymised documents from Credit Suisse and Yes Bank, recovering rule-prospectus differences that later mattered in disputes over AT1 loss absorption. This procedure could support other supervisory comparisons, including reviews of national rules against the international standards they implement.",
-  "authors": "Ayush Uchil",
-  "date": "2026-08-26T00:00:00+00:00",
-  "ptype": "Publication",
-  "src_id": "bis-fsi",
-  "org": "BIS/FSI",
-  "org_cn": "BIS 与金融稳定学院",
-  "group": "core",
-  "key": "supervisoryscreeningwithlargelanguagemodelsfindingdivergences",
-  "first_seen": "2026-08-31T12:11:17.183571+00:00",
-  "meta": {
-   "topics": [],
-   "score": 10,
-   "data": [
-    "公开披露与备案文件"
-   ],
-   "method": [
-    "机器学习 / 文本分析"
-   ],
-   "ctx": [
-    "跨境与国际维度",
-    "监管与合规",
-    "系统性风险传染"
-   ],
-   "question": "We develop a procedure based on large language models to help supervisors review prospectuses against capital rules.",
-   "finding": "This procedure could support other supervisory comparisons, including reviews of national rules against the international standards they implement.",
-   "lead": "BIS 与金融稳定学院「Publication」，切入跨境与国际维度、监管与合规、系统性风险传染，方法上采用机器学习 / 文本分析，数据来自公开披露与备案文件。"
-  }
  },
  {
   "title": "Settlement liquidity in the Colombian large-value payment system: the role of reserve requirements",
@@ -20192,35 +19501,6 @@
   "cn_model": "deepseek-v4-flash"
  },
  {
-  "title": "Macroeconomic Impacts of China’s Energy Transition",
-  "link": "https://doi.org/10.5089/9798229060783.001",
-  "abstract": "Solar and wind power account for a growing share of electricity generation in China and now dominate new capacity additions. As the power system transitions toward renewable generation, greater flexibility will be required to maintain system stability. This paper uses a computable general equilibrium model to assess the macroeconomic implications of this transition. Model results indicate a modest increase in electricity prices in the near-term, followed by sustained declines as renewable shares rise, particularly when variability is managed through battery storage rather than coal-fired backup generation. While the transition requires substantial adjustments in electricity supply and investment, it raises GDP in the long run and strengthens energy security. Battery-based flexibility outperforms continued reliance on coal across multiple dimensions, even when accounting for rising electricity demand from emerging technologies such as artificial intelligence. However, this transition pathway also increases the risk of stranded assets in the coal power sector.",
-  "authors": "Hugo Rojas-Romagosa, Gregor Schwerhoff, Sneha Thube, Sha Yu",
-  "date": "2026-08-28T23:20:06Z",
-  "ptype": "IMF Working Papers",
-  "doi": "10.5089/9798229060783.001",
-  "src_id": "imf",
-  "org": "IMF",
-  "org_cn": "国际货币基金组织",
-  "group": "core",
-  "key": "macroeconomicimpactsofchinasenergytransition",
-  "first_seen": "2026-08-31T12:11:17.183571+00:00",
-  "meta": {
-   "topics": [],
-   "score": 13,
-   "data": [],
-   "method": [
-    "一般均衡 / DSGE"
-   ],
-   "ctx": [
-    "能源与气候影响"
-   ],
-   "question": "Solar and wind power account for a growing share of electricity generation in China and now dominate new capacity additions.",
-   "finding": "Model results indicate a modest increase in electricity prices in the near-term, followed by sustained declines as renewable shares rise, particularly when variability is managed through battery storage rather than coal-fired backup generation.",
-   "lead": "国际货币基金组织「IMF Working Papers」，切入能源与气候影响，方法上采用一般均衡 / DSGE。"
-  }
- },
- {
   "title": "Scalable Suppliers in Global Trade Networks",
   "link": "https://doi.org/10.5089/9798229060691.001",
   "abstract": "Whether exporters can take advantage of increases in foreign demand depends on the scalability of their input suppliers—that is, suppliers’ ability to expand production when demand rises. Using bilateral trade data linked to international input-output tables, I measure supplier scalability at the country-industry level and examine how it shapes downstream export growth. I find that supplier scalability varies sharply across industries within countries, that scalable suppliers tend to be connected to scalable suppliers themselves, and that downstream country-sectors exposed to more scalable suppliers respond more strongly to positive foreign demand shocks in sectors with relationship-sticky inputs. I rationalize these facts in a multicountry, multi-sector general-equilibrium trade model with input-output linkages, heterogeneous upward-sloping supplier supply curves, and gradually adjusting sourcing relationships. In the calibrated model, supplier bottlenecks substantially attenuate the export and welfare gains from a global demand expansion, while relationship stickiness determines where bottlenecks bind. Counterfactuals show that supplier upgrading and pre-arranged access to flexible sourcing networks are most valuable when targeted toward economically central, relationship-sticky, and bottleneck-exposed parts of the production network.",
@@ -20307,63 +19587,6 @@
   }
  },
  {
-  "title": "Market Power in Mexican Industries",
-  "link": "https://doi.org/10.5089/9798229060509.001",
-  "abstract": "This paper studies market power in Mexican industries over the period 2008-23 using establishment-level data from the Mexican Economic Census. We document a substantial increase in the average price markup over marginal costs, from 12 percent in 2008 to 27 percent in 2023. The sources of this increase vary across sectors and time: services, particularly wholesale and retail trade, account for most of the increase in markups until 2018, while manufacturing, led by transportation equipment and export-oriented industries, plays a larger role in more recent years. Rising markups in services are associated with greater local labor market concentration, suggestive of increasing monopsony power. In manufacturing, markup growth is linked to higher capital expenditure, consistent with firms sustaining larger markups to recover higher fixed costs. Moreover, rising markups in manufacturing are positively associated with total factor productivity, whereas in services they are uncorrelated with productivity. Overall, these findings suggest that while market power has increased over time, its underlying drivers have shifted from monopsonistic power in labor markets to higher fixed costs, with more favorable efficiency implications in recent years.",
-  "authors": "Francisco Arizala, Diana Ricciulli-Marín, Johanna Schauer",
-  "date": "2026-08-28T19:50:08Z",
-  "ptype": "IMF Working Papers",
-  "doi": "10.5089/9798229060509.001",
-  "src_id": "imf",
-  "org": "IMF",
-  "org_cn": "国际货币基金组织",
-  "group": "core",
-  "key": "marketpowerinmexicanindustries",
-  "first_seen": "2026-08-31T12:11:17.183571+00:00",
-  "meta": {
-   "topics": [],
-   "score": 13,
-   "data": [],
-   "method": [
-    "描述性/政策梳理"
-   ],
-   "ctx": [],
-   "question": "This paper studies market power in Mexican industries over the period 2008-23 using establishment-level data from the Mexican Economic Census.",
-   "finding": "We document a substantial increase in the average price markup over marginal costs, from 12 percent in 2008 to 27 percent in 2023.",
-   "lead": "国际货币基金组织「IMF Working Papers」，方法上采用描述性/政策梳理。"
-  }
- },
- {
-  "title": "Jurisdictional Capital and AI Regulation",
-  "link": "https://doi.org/10.5089/9798229060196.001",
-  "abstract": "We study how AI regulation affects firm valuation using the EU Artificial Intelligence Act, the world's first comprehensive AI framework. In an event study around the April 2021 proposal, we find firms combining deeper EU presence with faster AI hiring earned higher announcement returns, suggesting markets value “jurisdictional capital”—experience in the EU regulatory environment helps firms navigate the AI regulation. The effect is stronger for high-risk AI, for firms with stable and concentrated EU presence, or prior compliance experience, unexplained by size, foreign exposure, or lobbying. EU-embedded, AI-expanding firms increase within-firm EU revenue share when peers are less embedded.",
-  "authors": "Yi Chen, Zhe Wang, Jing Zhou",
-  "date": "2026-08-28T19:15:06Z",
-  "ptype": "IMF Working Papers",
-  "doi": "10.5089/9798229060196.001",
-  "src_id": "imf",
-  "org": "IMF",
-  "org_cn": "国际货币基金组织",
-  "group": "core",
-  "key": "jurisdictionalcapitalandairegulation",
-  "first_seen": "2026-08-31T12:11:17.183571+00:00",
-  "meta": {
-   "topics": [],
-   "score": 13,
-   "data": [],
-   "method": [
-    "事件研究"
-   ],
-   "ctx": [
-    "监管与合规",
-    "能源与气候影响"
-   ],
-   "question": "We study how AI regulation affects firm valuation using the EU Artificial Intelligence Act, the world's first comprehensive AI framework.",
-   "finding": "In an event study around the April 2021 proposal, we find firms combining deeper EU presence with faster AI hiring earned higher announcement returns, suggesting markets value “jurisdictional capital”—experience in the EU regulatory environment helps firms navigate the AI regulation.",
-   "lead": "国际货币基金组织「IMF Working Papers」，切入监管与合规、能源与气候影响，方法上采用事件研究。"
-  }
- },
- {
   "title": "Riding the Global Financial Cycle",
   "link": "https://doi.org/10.5089/9798229059572.001",
   "abstract": "As low-income countries (LICs) gain access to international capital markets, the scope for increased financing rises but so does the risk of shocks. Our empirical results suggest that, after the global financial crisis (GFC), the global financial cycle has been a significant driver of private capital flows to LICs. In particular, a stronger US dollar (against advanced economy currencies) was associated with weaker net inflows. We also find that external government borrowing in LICs had a statistically significant but relatively small counter-cyclical component, inversely related to global financial and economic cycles, complementing policy responses to shocks.",
@@ -20409,31 +19632,6 @@
    "含义": "低收入国家易受全球金融周期冲击，政策需重视逆周期缓冲与国际金融安全网。"
   },
   "cn_model": "deepseek-v4-flash"
- },
- {
-  "title": "Labor Productivity Growth in the Nordics",
-  "link": "https://doi.org/10.5089/9798229058605.001",
-  "abstract": "This paper investigates the drivers of labor productivity growth in the Nordic countries, using both sectoral and firm-level data over the period 2000–2024. The sectoral analysis documents a broad-based slowdown in labor productivity growth, driven primarily by within-industry developments rather than shifts in the sectoral composition of employment. Firm-level evidence shows that productivity growth is increasingly concentrated among frontier firms—the most productive firms within each industry—while the rest of the firm distribution (“laggards”) has experienced weak or stagnant productivity growth. A decomposition of frontier productivity growth reveals that gains among incumbent frontier firms account for most productivity growth at the frontier across countries. The contribution of net firm entry is highly heterogeneous, and is positive mainly in countries where young entering firms exhibit strong productivity momentum upon joining the frontier. The paper finds evidence of productivity diffusion from frontier to laggard firms but shows that the speed of diffusion has declined since the 2010s. The slower diffusion is closely associated with rising persistence at the productivity frontier: when the same firms remain at the frontier for longer periods, opportunities for laggards to catch up are reduced. Overall, the findings highlight that sustaining aggregate productivity growth hinges not only on innovation at the frontier but also on firm dynamism—particularly entry, exit, and turnover at the frontier—to ensure that productivity gains diffuse broadly across the economy.",
-  "authors": "Takuji Komatsuzaki, Théodore Renault",
-  "date": "2026-08-27T15:40:08Z",
-  "ptype": "IMF Working Papers",
-  "doi": "10.5089/9798229058605.001",
-  "src_id": "imf",
-  "org": "IMF",
-  "org_cn": "国际货币基金组织",
-  "group": "core",
-  "key": "laborproductivitygrowthinthenordics",
-  "first_seen": "2026-08-31T12:11:17.183571+00:00",
-  "meta": {
-   "topics": [],
-   "score": 13,
-   "data": [],
-   "method": [],
-   "ctx": [],
-   "question": "This paper investigates the drivers of labor productivity growth in the Nordic countries, using both sectoral and firm-level data over the period 2000–2024.",
-   "finding": "Firm-level evidence shows that productivity growth is increasingly concentrated among frontier firms—the most productive firms within each industry—while the rest of the firm distribution (“laggards”) has experienced weak or stagnant productivity growth.",
-   "lead": "国际货币基金组织「IMF Working Papers」。"
-  }
  },
  {
   "title": "Locked Out",
@@ -20514,30 +19712,6 @@
    "含义": "政策框架需加强可信度与协调性，以增强金融和经济稳定性。"
   },
   "cn_model": "deepseek-v4-flash"
- },
- {
-  "title": "ESG Disclosure and Green Investment in the EU",
-  "link": "/en/publications/research-publications/working-paper-2026/867-esg-disclosure-and-green-investment-in-the-eu/",
-  "abstract": "",
-  "authors": "",
-  "date": "2026-08-28T11:12:07+00:00",
-  "ptype": "Research Publication",
-  "src_id": "dnb",
-  "org": "DNB",
-  "org_cn": "荷兰央行",
-  "group": "cb",
-  "key": "esgdisclosureandgreeninvestmentintheeu",
-  "first_seen": "2026-08-31T12:11:17.183571+00:00",
-  "meta": {
-   "topics": [],
-   "score": 11,
-   "data": [],
-   "method": [],
-   "ctx": [],
-   "question": "",
-   "finding": "",
-   "lead": "荷兰央行「Research Publication」。"
-  }
  },
  {
   "title": "WP - 2026-08-25 - Romain Baeriswyl: Yesterday’s controversies for tomorrow's money",
@@ -20658,107 +19832,6 @@
   }
  },
  {
-  "title": "(BOJ Review) Expanding and Revising the Application of Hedonic Quality Adjustment in the Corporate Goods Price Index",
-  "link": "http://www.boj.or.jp/en/research/wps_rev/rev_2026/rev26e11.htm",
-  "abstract": "",
-  "authors": "",
-  "date": "2026-08-28T05:00:00+00:00",
-  "ptype": "Release",
-  "src_id": "boj",
-  "org": "BoJ",
-  "org_cn": "日本银行",
-  "group": "cb",
-  "key": "bojreviewexpandingandrevisingtheapplicationofhedonicqualityadjustmentinthecorporategoodspr",
-  "first_seen": "2026-08-31T12:11:17.183571+00:00",
-  "meta": {
-   "topics": [],
-   "score": 8,
-   "data": [],
-   "method": [],
-   "ctx": [],
-   "question": "",
-   "finding": "",
-   "lead": "日本银行「Release」。"
-  }
- },
- {
-  "title": "Speech by Deputy Governor HIMINO in Saitama (Japan's Economy and Monetary Policy)",
-  "link": "http://www.boj.or.jp/en/about/press/koen_2026/ko260827a.htm",
-  "abstract": "",
-  "authors": "",
-  "date": "2026-08-27T01:35:00+00:00",
-  "ptype": "Release",
-  "src_id": "boj",
-  "org": "BoJ",
-  "org_cn": "日本银行",
-  "group": "cb",
-  "key": "speechbydeputygovernorhiminoinsaitamajapanseconomyandmonetarypolicy",
-  "first_seen": "2026-08-31T12:11:17.183571+00:00",
-  "meta": {
-   "topics": [],
-   "score": 8,
-   "data": [],
-   "method": [],
-   "ctx": [
-    "货币政策传导"
-   ],
-   "question": "",
-   "finding": "",
-   "lead": "日本银行「Release」，切入货币政策传导。"
-  }
- },
- {
-  "title": "Services Producer Price Index (July)",
-  "link": "http://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2607.pdf",
-  "abstract": "",
-  "authors": "",
-  "date": "2026-08-25T23:50:00+00:00",
-  "ptype": "Release",
-  "src_id": "boj",
-  "org": "BoJ",
-  "org_cn": "日本银行",
-  "group": "cb",
-  "key": "servicesproducerpriceindexjuly",
-  "first_seen": "2026-08-31T12:11:17.183571+00:00",
-  "meta": {
-   "topics": [],
-   "score": 8,
-   "data": [],
-   "method": [],
-   "ctx": [],
-   "question": "",
-   "finding": "",
-   "lead": "日本银行「Release」。"
-  }
- },
- {
-  "title": "Import tariff transmission in a production network | Makram Khalil, Pierre M. Rouillard, Felix Strobel",
-  "link": "https://www.bundesbank.de/en/publications/research/discussion-papers/import-tariff-transmission-in-a-production-network-920638",
-  "abstract": "",
-  "authors": "",
-  "date": "2026-08-28T08:00:00+00:00",
-  "ptype": "Discussion Paper",
-  "src_id": "buba",
-  "org": "Bundesbank",
-  "org_cn": "德国央行",
-  "group": "cb",
-  "key": "importtarifftransmissioninaproductionnetworkmakramkhalilpierremrouillardfelixstrobel",
-  "first_seen": "2026-08-31T12:11:17.183571+00:00",
-  "meta": {
-   "topics": [],
-   "score": 11,
-   "data": [],
-   "method": [],
-   "ctx": [
-    "货币政策传导",
-    "系统性风险传染"
-   ],
-   "question": "",
-   "finding": "",
-   "lead": "德国央行「Discussion Paper」，切入货币政策传导、系统性风险传染。"
-  }
- },
- {
   "title": "FSB Chair warns of risks arising from frontier Artificial Intelligence (AI) models",
   "link": "https://www.fsb.org/2026/08/fsb-chair-warns-of-risks-arising-from-frontier-artificial-intelligence-ai-models/",
   "abstract": "Press enquiries: +41 61 280 8477 press@fsb.org Ref: 10/2026 The Financial Stability Board (FSB) today published a letter from its Chair, Andrew Bailey, to G20 Finance Ministers and Central Bank Governors ahead of their meeting in Asheville, North Carolina. Mr Bailey notes that the Middle East conflict has exacerbated energy-driven inflationary pressures. Markets remain vulnerable to… Source",
@@ -20812,30 +19885,6 @@
    "question": "This letter was submitted to G20 Finance Ministers and Central Bank Governors (FMCBG) ahead of their meetings on 31 August and 1 September 2026.",
    "finding": "Against the backdrop of the ongoing Middle East conflict, FSB Chair, Andrew Bailey warns that markets remain vulnerable to a potentially disorderly correction that could spread across borders, particularly given fragilities in sovereign debt markets… Source",
    "lead": "金融稳定理事会「Publication」。"
-  }
- },
- {
-  "title": "What’s Behind the Declining Trend Unemployment Rate?",
-  "link": "https://www.frbsf.org/research-and-insights/publications/economic-letter/2026/08/whats-behind-declining-trend-unemployment-rate/",
-  "abstract": "The U.S. unemployment rate has trended down for decades. Estimates after removing business cycle fluctuations show that the trend rate fell from 7.8% in 1976 to 4.8% in 2024. This decline reflects in part a more-educated and older workforce—that is, a shift in composition towards demographic groups with traditionally lower unemployment rates. It also reflects newer cohorts entering the labor force with lower unemployment rates. Projections suggest that future demographic changes will gradually lower trend unemployment about 0.4 percentage point further over the next 20 years.",
-  "authors": "\"Greeshma Avaradi\", \"Andreas Hornstein\", \"Taerin Kim\", \"Marianna Kudlyak\"",
-  "date": "2026-08-25T00:00:00+00:00",
-  "ptype": "Economic Letter",
-  "src_id": "sffed",
-  "org": "SF Fed",
-  "org_cn": "旧金山联储",
-  "group": "cb",
-  "key": "whatsbehindthedecliningtrendunemploymentrate",
-  "first_seen": "2026-08-31T12:11:17.183571+00:00",
-  "meta": {
-   "topics": [],
-   "score": 10,
-   "data": [],
-   "method": [],
-   "ctx": [],
-   "question": "The U.S. unemployment rate has trended down for decades.",
-   "finding": "Projections suggest that future demographic changes will gradually lower trend unemployment about 0.4 percentage point further over the next 20 years.",
-   "lead": "旧金山联储「Economic Letter」。"
   }
  },
  {
@@ -21638,7 +20687,16 @@
    "question": "Professionals routinely make consequential decisions for others without systematically observing how those decisions turn out.",
    "finding": "Whether such decisions reflect accurate forecasting or systematically distorted beliefs has important implications for equality of opportunity.",
    "lead": "美国国民经济研究局「Working Paper」，主题为加密资产。"
-  }
+  },
+  "cn": {
+   "一句话": "研究教师分配教育机会的决策偏误及其对机会不平等的影响",
+   "问题": "教师对学生作出的分流或推荐决策，究竟是基于准确预测还是系统性偏误，并由此如何影响机会平等？",
+   "数据": "摘要未提供",
+   "方法": "摘要未提供",
+   "发现": "英文摘要不完整；依据标题可推断，研究考察教师在没有系统跟踪决策结果的情况下所作的判断，是否会系统性地扭曲教育机会的配置并加剧机会不平等",
+   "含义": "对金融稳定不直接相关，但提示教育机会配置政策应识别并纠正教师判断中的系统性偏误"
+  },
+  "cn_model": "deepseek-flash"
  },
  {
   "title": "Rational Inattention to Discrete Choices with Stable Priors",
@@ -22268,7 +21326,16 @@
    "question": "We examine whether expanded legal access to the contraceptive pill for minors generated health benefits for subsequent generations.",
    "finding": "We use data from the restricted-use Natality files from 1970-2020, linking mothers to the level of access to the pill in their state and year of birth and the extent to",
    "lead": "美国国民经济研究局「Working Paper」，主题为加密资产。"
-  }
+  },
+  "cn": {
+   "一句话": "考察未成年期避孕药合法可及性扩大是否改善下一代的婴儿健康",
+   "问题": "未成年女性合法获得避孕药（\"避孕药\"口服避孕药）的扩大是否给下一代带来健康收益",
+   "数据": "美国1970—2020年限制性使用的出生（Natality）文件微观数据，将母亲与其出生州和出生年份的避孕药合法可及程度相匹配",
+   "方法": "利用各州和年份未成年避孕药合法可及性的差异，把母亲出生时的政策环境与其子代出生结局相链接；摘要在此处截断，识别策略细节未说明",
+   "发现": "摘要正文截断，未报告具体结论；从标题推断，未成年期避孕药合法可及性的扩大对下一代婴儿健康具有跨代正向影响，具体数量级摘要未给出",
+   "含义": "若上述跨代健康收益成立，放宽青少年避孕药获取渠道具有超出个体自身的代际公共卫生与人力资本收益"
+  },
+  "cn_model": "deepseek-flash"
  },
  {
   "title": "IFDP Paper: Exchange Rate Transmission through Multinational Firms: Evidence from Japan",
@@ -28465,7 +27532,16 @@
    "question": "Do stimulus checks — one-off, deficit-financed lump-sum payments to households — boost the economy?",
    "finding": "A version with imperfect expectations — with households underreacting on impact but overreacting at longer horizons — can match our estimates.",
    "lead": "欧洲经济政策研究中心「Discussion Paper」，主题为加密资产，切入用户采纳与普惠、支付清算，方法上采用一般均衡 / DSGE。"
-  }
+  },
+  "cn": {
+   "一句话": "利用二战后美国退伍军人支付自然实验，检验刺激支票的宏观经济效应。",
+   "问题": "一次性、赤字融资的定额刺激支票能否提振经济？",
+   "数据": "摘要未说明具体数据来源；样本为二战后美国退伍军人，时间跨度摘要未说明。",
+   "方法": "以二战后美国退伍军人支付作为外生自然实验进行识别，并与标准异质性代理人新凯恩斯模型及不完全预期版本对照。",
+   "发现": "这类支付使转移支付暂时上升、消费持续呈驼峰型增长；转移乘数六个月达1，一年后超过2。标准HANK模型无法匹配，不完全预期版本可匹配。",
+   "含义": "刺激支票可在短期内显著提振消费，但政策评估需考虑家庭预期偏差与持续响应。"
+  },
+  "cn_model": "deepseek-flash"
  },
  {
   "title": "DP21943 Macroeconomics of War and Recovery",
@@ -30104,7 +29180,16 @@
    "question": "Speech by Mr Piero Cipollone, Member of the Executive Board of the European Central Bank, at the Deutsche Bundesbank’s Symposium on “Future of payments: trends and innovations in Germany and Europe”, Frankfurt am Main, 26 August 2026.",
    "finding": "",
    "lead": "央行行长演讲库「Speech」，主题为资产代币化，切入支付清算。"
-  }
+  },
+  "cn": {
+   "一句话": "欧洲央行执委谈欧洲代币化金融市场如何从愿景走向落地",
+   "问题": "欧洲如何推动代币化金融市场从愿景阶段进入实际交付阶段？",
+   "数据": "摘要未提供",
+   "方法": "摘要未提供",
+   "发现": "演讲围绕“从愿景到交付”展开，强调欧洲需将代币化金融从概念转向实际落地，重点推进支付与结算领域的创新应用。",
+   "含义": "推进代币化金融需在央行主导下兼顾创新与金融稳定，完善支付结算基础设施与监管框架。"
+  },
+  "cn_model": "deepseek-flash"
  },
  {
   "title": "Launch of the FinScope Eswatini 2026 Consumer Survey",
@@ -37427,7 +36512,16 @@
    "question": "Line drawing is a pervasive feature of legal systems.",
    "finding": "We characterize the economic forces that determine the optimal placement of such thresholds, both generally and in specific",
    "lead": "美国国民经济研究局「Working Paper」，主题为加密资产。"
-  }
+  },
+  "cn": {
+   "一句话": "刻画法律规则最优阈值位置的经济力量，含一般与具体应用",
+   "问题": "法律处理取决于活动是否越过阈值，最优阈值应如何设定",
+   "数据": "摘要未提供",
+   "方法": "摘要未提供（摘要仅称一般性刻画决定阈值最优位置的经济力量，原文截断）",
+   "发现": "法律待遇普遍取决于活动是否高于或低于某一阈值；最优阈值位置由一组经济力量决定，具体结论因摘要截断未给出",
+   "含义": "不直接相关"
+  },
+  "cn_model": "deepseek-flash"
  },
  {
   "title": "Aligning Platform and User Incentives in Social Media Age Restrictions",
@@ -37590,7 +36684,12 @@
    "question": "Area-level measures of economic opportunity are increasingly used to guide place-based policies.",
    "finding": "We study whether these measures predict long-run outcomes for a vulnerable population: over 12,000 refugee children quasi-randomly assigned to municipalities under Denmark's 19861998 dispersal policy.",
    "lead": "美国国民经济研究局「Working Paper」，主题为加密资产。"
-  }
+  },
+  "cn": {
+   "一句话": "借助丹麦难民分散安置的准随机分配，检验区域机会指标能否预测难民儿童长期结果",
+   "问题": "区域层面经济机会指标能否预测弱势群体"
+  },
+  "cn_model": "deepseek-flash"
  },
  {
   "title": "Labor Supply and Wages over the Life Cycle: Human Capital and Disability Benefits",
@@ -37650,7 +36749,16 @@
    "question": "Whether imposing higher taxes on business owners adversely affects business activity by constraining investment and inducing capitalist flight is a central question in the ongoing debate on how to tax the ultra wealthy.",
    "finding": "To shed new light, I exploit a series of related Norwegian reforms during",
    "lead": "美国国民经济研究局「Working Paper」，主题为加密资产，切入违法风险与操作风险。"
-  }
+  },
+  "cn": {
+   "一句话": "利用挪威2021–2025年税改，检验对企业家财富加税是否抑制企业活动",
+   "问题": "对超富人群（企业所有者）课征更高税是否会压缩投资、引发资本外流并损害企业活动",
+   "数据": "摘要未提供（英文摘要被截断，仅知样本背景为挪威2021–2025年系列税改）",
+   "方法": "摘要未提供（摘要提到以挪威一系列相互关联的改革作为识别来源，具体识别策略未披露）",
+   "发现": "摘要未提供（原文在识别策略处中断，未披露估计结果；仅从标题可知研究以挪威税改为准自然实验提供证据）",
+   "含义": "为超高净值人群税制设计中效率损失与资本外流风险之间的权衡提供证据参考"
+  },
+  "cn_model": "deepseek-flash"
  },
  {
   "title": "Physicians' Occupational Licensing and the Quantity-Quality Trade-off",
@@ -38069,7 +37177,16 @@
    "question": "This paper shows that the persistence of media sentiment depends not only on whether news is good or bad, but also on what the news is about.",
    "finding": "Using the complete Wall Street Journal archive from 1990 to 2025, we construct monthly positive and negative sentiment indices for",
    "lead": "美国国民经济研究局「Working Paper」，主题为加密资产。"
-  }
+  },
+  "cn": {
+   "一句话": "研究媒体报道中好消息与坏消息的持久性是否及如何因议题而异",
+   "问题": "媒体情绪的持续性是否不仅取决于新闻是好是坏，还取决于新闻所涉及的议题？",
+   "数据": "摘要提到华尔街日报（Wall Street Journal）1990—2025年完整档案；但其余原文已截断，样本细节未说明",
+   "方法": "摘要未提供；原文只提到按主题构建月度正面与负面情绪指数",
+   "发现": "摘要已截断，只能根据标题推断结论方向：坏消息能否“黏住”取决于其议题，情绪持续性存在主题层面的不对称，而非好坏消息之间的简单对称差异",
+   "含义": "情绪持续性因议题不同而不对称，可能影响市场对未来消息的反应；监管和沟通需要区分议题，单一总体情绪指标可能误导判断"
+  },
+  "cn_model": "deepseek-flash"
  },
  {
   "title": "A Framework for Integrating Climate Goals into Trade Agreements",
@@ -38208,7 +37325,16 @@
    "question": "Alcohol use, transactional sex, and gambling carry significant health and economic consequences.",
    "finding": "We conducted a randomized controlled trial in Kenya to assess whether these behaviors could be altered with a savings intervention that provided lottery-based interest, goal-setting support, and savings",
    "lead": "美国国民经济研究局「Working Paper」，主题为加密资产，方法上采用随机实验，数据来自IMF / 世行宏观数据库。"
-  }
+  },
+  "cn": {
+   "一句话": "肯尼亚随机对照试验检验储蓄干预能否减少饮酒等高诱惑行为",
+   "问题": "提供彩票式利息与目标设定支持的储蓄干预，能否改变饮酒、交易性性行为与赌博等高代价行为",
+   "数据": "肯尼亚随机对照试验；具体样本范围与时间跨度摘要未说明",
+   "方法": "随机对照试验，干预包含彩票式利息、目标设定支持与储蓄工具",
+   "发现": "摘要文本在干预描述处截断，未报告结果；标题提示储蓄可\"挤出\"诱惑性支出",
+   "含义": "若有效，储蓄型干预可作为抑制高风险健康行为、改善家庭财务韧性的低成本政策工具"
+  },
+  "cn_model": "deepseek-flash"
  },
  {
   "title": "Large Language Models as Voting Mechanisms",
@@ -38496,7 +37622,16 @@
    "question": "The Core Principles for Effective Deposit Insurance Systems (core principles) of the International Association of Deposit Insurers are the international standard for the design, implementation and assessment of deposit insurance systems.",
    "finding": "They provide a benchmark for jurisdictions to evaluate and enhance their deposit insurance frameworks, with the dual objectives of safeguarding depositors and promoting financial stability.",
    "lead": "BIS 与金融稳定学院「Publication」，主题为金融稳定，切入跨境与国际维度。"
-  }
+  },
+  "cn": {
+   "一句话": "概述有效存款保险体系核心原则，为制度设计与评估提供国际基准",
+   "问题": "如何设计、实施和评估有效存款保险体系以保护存款人并促进金融稳定？",
+   "数据": "摘要未提供",
+   "方法": "摘要未提供",
+   "发现": "核心原则是存款保险制度设计、实施与评估的国际标准，可作为辖区评估和完善存款保险框架的基准，兼顾保护存款人与促进金融稳定。",
+   "含义": "为各辖区完善存款保险框架、保护存款人并维护金融稳定提供国际政策基准。"
+  },
+  "cn_model": "deepseek-flash"
  },
  {
   "title": "High public debt, NBFIs and the risk of market dysfunction",
@@ -38526,7 +37661,16 @@
    "question": "Near record-high government debt levels and the growing role of non-banks have reshaped government debt markets in recent years.",
    "finding": "A large non-bank financial institution footprint heightens the risk of market dysfunction while also making very favourable liquidity conditions more likely.",
    "lead": "BIS 与金融稳定学院「Publication」，主题为金融稳定。"
-  }
+  },
+  "cn": {
+   "一句话": "研究高公共债务与非银机构对政府债务市场流动性和市场功能失调风险的影响",
+   "问题": "高政府债务与非银金融中介扩张如何影响政府债务市场流动性及市场功能失调风险？",
+   "数据": "摘要未说明",
+   "方法": "摘要未说明",
+   "发现": "政府债务高企总体会恶化未来政府债市流动性并提高市场功能失调风险；非银机构参与度高既提高功能失调风险，也使极宽松流动性条件更可能出现。",
+   "含义": "需关注高公共债务与非银机构扩张叠加对政府债市流动性和金融稳定的风险。"
+  },
+  "cn_model": "deepseek-flash"
  },
  {
   "title": "Payments in the age of AI agents",
@@ -40491,30 +39635,6 @@
   }
  },
  {
-  "title": "Industrial Policy and Capital Misallocation in Exporting",
-  "link": "https://www.atlantafed.org/research-and-data/publications/working-papers/2026/08/24/12-industrial-policy-and-capital-misallocation-in-exporting",
-  "abstract": "The authors of this working paper examine trade financing through export credit agencies, a key tool of modern industrial policy. They find that even in advanced economies with developed financial markets, industrial policy that lowers financing constraints for exporters can raise output, improve capital allocation, and generate welfare gains.",
-  "authors": "",
-  "date": "2026-08-24T18:40:00+00:00",
-  "ptype": "Working Paper",
-  "src_id": "atlfed",
-  "org": "Atlanta Fed",
-  "org_cn": "亚特兰大联储",
-  "group": "cb",
-  "key": "industrialpolicyandcapitalmisallocationinexporting",
-  "first_seen": "2026-10-05T21:14:26.846744+00:00",
-  "meta": {
-   "topics": [],
-   "score": 4,
-   "data": [],
-   "method": [],
-   "ctx": [],
-   "question": "The authors of this working paper examine trade financing through export credit agencies, a key tool of modern industrial policy.",
-   "finding": "They find that even in advanced economies with developed financial markets, industrial policy that lowers financing constraints for exporters can raise output, improve capital allocation, and generate welfare gains.",
-   "lead": "亚特兰大联储「Working Paper」。"
-  }
- },
- {
   "title": "Mortgage Lock-in: A Review of the Literature",
   "link": "https://www.atlantafed.org/research-and-data/publications/working-papers/2026/08/03/11-mortgage-lock-in-review-of-the-literature",
   "abstract": "The authors survey the growing literature on mortgage lock-in and its effects on household mobility, labor reallocation, home sales, owner-occupied prices, and spillovers into rental and commercial markets. They also discuss an array of potential policy options.",
@@ -40800,7 +39920,13 @@
    "finding": "Takeaways Our estimates reveal a fundamental trade-off at the heart of homeowner’s insurance.",
    "lead": "纽约联储「Liberty Street」，主题为加密资产 × 金融稳定，切入监管与合规、用户采纳与普惠、储备资产与抵押品，方法上采用理论建模 + 面板/回归分析。"
   },
-  "cn_model": "deepseek-flash"
+  "cn_model": "deepseek-flash",
+  "cn": {
+   "一句话": "基于数百万住宅保险合约估计道德风险成本与家庭残余风险",
+   "问题": "房主保险中道德风险成本多大、家庭需自留多少风险及谁承担残余风险",
+   "数据": "数百万份住宅保险合约，匹配房产级风险敞口、灾害风险及借款人/房产特征，来源为McDash和CoreLogic；时间跨度摘要未说明",
+   "方法": "构建"
+  }
  },
  {
   "title": "The Role of Repos in Monetary Policy Implementation",
@@ -51745,7 +50871,14 @@
    "question": "We study dynamic test design under the threat of manipulation.",
    "finding": "We show that, except at beliefs that remain unchanged in the absence of news, equilibrium tests are one-sided: they generate only passes, which trigger hiring, or only failures, which trigger firing.",
    "lead": "欧洲经济政策研究中心「Discussion Paper」，主题为加密资产。"
-  }
+  },
+  "cn": {
+   "一句话": "构建动态测试设计模型，研究操纵威胁下的试用与雇佣决策。",
+   "问题": "在委托人无法承诺未来行动且坏类型代理人可操纵证据时，如何设计动态测试以决定雇佣、解雇或继续试用。",
+   "数据": "摘要未说明",
+   "方法": "构建连续时间"
+  },
+  "cn_model": "deepseek-flash"
  },
  {
   "title": "DP22071 Entry, Exit, and Technological Progress in Markov-Perfect Duopoly",
@@ -54596,7 +53729,16 @@
    "question": "Keynote address by Mr Piero Cipollone, Member of the Executive Board of the European Central Bank, at an EU T+1 Industry Committee event on “One year to T+1”, Frankfurt am Main, 29 October 2026.",
    "finding": "",
    "lead": "央行行长演讲库「Speech」，主题为资产代币化，切入支付清算。"
-  }
+  },
+  "cn": {
+   "一句话": "欧洲央行执委就落实T+1证券结算、推进代币化与欧洲金融基础设施转型发表主旨演讲",
+   "问题": "欧洲如何在一年内完成向次日（T+1）证券结算的迁移，并通过代币化改造其金融基础设施",
+   "数据": "摘要未提供",
+   "方法": "摘要未提供",
+   "发现": "演讲围绕“距离T+1还有一年”的行业节点，强调按路线图如期缩短证券结算周期，并将代币化（包括代币化存款、批发型央行货币等）视为提升欧洲证券结算与金融基础设施效率、韧性和战略自主的关键方向",
+   "含义": "如期实现T+1结算并有序推进代币化，有助于降低结算风险、增强欧洲金融市场基础设施的韧性与竞争力，需要央行、监管与行业协调推进"
+  },
+  "cn_model": "deepseek-flash"
  },
  {
   "title": "AI adoption in Europe",
@@ -55738,7 +54880,16 @@
    "question": "Pricing firms environmental risk is central to ensuring that capital is efficiently allocated.",
    "finding": "We examine whether an increase in the salience of pollution information affects the beliefs and perceived valuations of financially sophisticated agentsfinancial analystsregarding the environmental risks",
    "lead": "美国国民经济研究局「Working Paper」，主题为加密资产，切入能源与气候影响。"
-  }
+  },
+  "cn": {
+   "一句话": "研究污染监测信息是否改变分析师对环境风险的定价",
+   "问题": "污染信息显著性上升是否影响金融分析师对企业环境风险的判断与估值",
+   "数据": "摘要未提供",
+   "方法": "摘要未提供",
+   "发现": "摘要未提供",
+   "含义": "提高污染信息透明度有助于资本有效配置与环境风险合理定价"
+  },
+  "cn_model": "deepseek-flash"
  },
  {
   "title": "Coase Meets Negishi: Property Rights, Welfare Weights, and Distributional Consequences in Climate Economics",
@@ -58665,7 +57816,16 @@
    "question": "The literature on tariffs is mostly static and focused on tariffs on consumer goods.",
    "finding": "We show that the macroeconomic consequences of tariff policies depend crucially on the type of goods over which tariffs are levied and on the time pattern of the tariffs.",
    "lead": "欧洲经济政策研究中心「Discussion Paper」，主题为加密资产，切入用户采纳与普惠，数据来自IMF / 世行宏观数据库。"
-  }
+  },
+  "cn": {
+   "一句话": "分析关税的宏观影响如何取决于征税商品类型、时间结构与就业状态",
+   "问题": "关税政策对就业、投资和贸易平衡的影响取决于哪些条件？",
+   "数据": "摘要未说明",
+   "方法": "摘要未说明",
+   "发现": "关税后果关键取决于征税商品类型与时间结构；充分就业下内生投资时关税可改善贸易平衡但挤出投资，对中间品进口（约占全部进口50%）征税则使产出和投资下降、贸易平衡恶化；失业下影响符号取决于失业根源。",
+   "含义": "缩小贸易逆差与提高国内投资不可兼得，关税设计须区分商品类型与就业状态。"
+  },
+  "cn_model": "deepseek-flash"
  },
  {
   "title": "DP22122 On the Role and Effectiveness of Fiscal Rules and Independent Fiscal Councils",
@@ -63519,7 +62679,15 @@
    "question": "Donghoon Lee, Daniel Mangrum, Joelle W.",
    "finding": "We find that during the pandemic, an increasing share of new credit cards went to borrowers with lower incomes and credit scores, and those accounts are now showing higher levels of distress.",
    "lead": "纽约联储「Liberty Street」，主题为加密资产，切入用户采纳与普惠、储备资产与抵押品、支付清算，数据来自TRACE 债券交易数据。"
-  }
+  },
+  "cn": {
+   "一句话": "分析信用卡逾期率按社区收入分层的差异及疫情期发卡的影响",
+   "问题": "为何2022年以来信用卡逾期上升且在低收入社区更严重，疫情期宽松发卡是否相关",
+   "数据": "纽约联储消费者信用面板（基于匿名Equifax信用报告），按邮编平均收入四分位分组，覆盖2017年至2026年第三季度，含新发信用卡与逾期迁移数据",
+   "方法": "描述性分析：按邮编收入四分位计算新逾期和严重逾期迁移率，并按发卡年份分解；未采用因果识别",
+   "发现": "2022—2024年信用卡逾期显著上升，低收入社区升幅最大且与高收入社区差距扩大；疫情期新卡和额度流向最低收入"
+  },
+  "cn_model": "deepseek-flash"
  },
  {
   "title": "Instant Payments, Fraud, and Optimal Consumer Protection",
@@ -64011,7 +63179,16 @@
    "question": "Introductory statement by Mr Piero Cipollone, Member of the Executive Board of the European Central Bank, at the Committee on Economic and Monetary Affairs of the European Parliament, Brussels, 10 November 2026.",
    "finding": "",
    "lead": "央行行长演讲库「Speech」，主题为央行数字货币。"
-  }
+  },
+  "cn": {
+   "一句话": "论述现金与数字欧元互补共存、共同服务欧元区支付体系",
+   "问题": "数字欧元发行背景下，现金与数字欧元应如何定位、两者是替代还是互补关系",
+   "数据": "摘要未提供",
+   "方法": "摘要未提供",
+   "发现": "摘要仅为演讲说明、未给出实证结论；据标题，核心论点是现金与数字欧元是同一枚硬币的两面，二者互补而非相互替代，数字欧元应在现金之外提供公共支付选项",
+   "含义": "数字欧元设计需与现金并行，保障公众支付选择权与货币主权，并强化欧洲支付体系的韧性与自主性"
+  },
+  "cn_model": "deepseek-flash"
  },
  {
   "title": "The Czech National Bank’s first DLT bond and the new physics of the digital koruna",
@@ -64041,7 +63218,16 @@
    "question": "Speech by Mr Aleš Michl, Governor of the Czech National Bank, at CzechCrunch Money Maker, Prague, 10 November 2026.",
    "finding": "",
    "lead": "央行行长演讲库「Speech」，主题为加密资产。"
-  }
+  },
+  "cn": {
+   "一句话": "捷克央行行长介绍该行首只DLT债券与数字克朗的设计思路。",
+   "问题": "央行如何运用分布式账本技术发行债券，并为数字克朗（CBDC）的发行积累经验？",
+   "数据": "摘要未提供",
+   "方法": "摘要未提供",
+   "发现": "依据标题概括：捷克央行完成首只DLT债券发行，并借此探讨数字克朗的技术与制度安排；具体结论摘要未提供。",
+   "含义": "为央行探索代币化结算与CBDC、维护货币主权与金融稳定提供先行经验。"
+  },
+  "cn_model": "deepseek-flash"
  },
  {
   "title": "Opening remarks - Joint Central Bank of Kuwait and Global Finance Magazine Roundtable Discussion with Kuwait Banks",
@@ -65043,7 +64229,12 @@
    "question": "In 2020, the G20 launched the Roadmap to enhance wholesale and retail cross-border payments and remittances globally, aiming to make them cheaper, faster, more inclusive and more transparent.",
    "finding": "The international community of the FSB, Bank for International Settlement’s Committee on Payments and Market Infrastructures, and partner organisations has now largely completed the international policy… Source",
    "lead": "金融稳定理事会「Publication」，主题为支付与跨境，切入跨境与国际维度、支付清算。"
-  }
+  },
+  "cn": {
+   "一句话": "总结2020年以来G20跨境支付路线图的国际政策进展。",
+   "问题": "G20跨境支付"
+  },
+  "cn_model": "deepseek-flash"
  },
  {
   "title": "Further work by jurisdictional authorities and private sector necessary to enhance cross-border payments",
@@ -66300,7 +65491,13 @@
    "question": "Van den Heuvel and Sergio Villalvazo The stringency of bank liquidity and capital requirements should depend on their social costs and benefits.",
    "finding": "Still, optimal policy relies on both requirements to mitigate moral hazard from deposit insurance and is close to Basel III levels.",
    "lead": "美联储理事会「FEDS / IFDP」，主题为金融稳定，切入监管与合规。"
-  }
+  },
+  "cn": {
+   "一句话": "基于美国数据测算银行流动性与资本要求的福利成本及最优政策。",
+   "问题": "研究银行流动性与资本要求的社会成本收益及其最优水平。",
+   "数据": "基于美国数据；具体来源、样本范围与时间跨度摘要未说明。 方法"
+  },
+  "cn_model": "deepseek-flash"
  },
  {
   "title": "FEDS Paper: Where's The Bank? Banking Access in the Era of Branch Consolidation(Revised)",
@@ -67544,7 +66741,16 @@
    "question": "Access to financial services in Latin America has historically been constrained by high entry costs and limited competition.",
    "finding": "The paper argues that digital bank development is shaped less by individual regulatory instruments than by the complementarity between proportional licensing, data-portability frameworks, fast payment infrastructure, and market conditions.",
    "lead": "国际货币基金组织「IMF Working Papers」，主题为金融稳定 × 支付与跨境，切入监管与合规、支付清算。"
-  }
+  },
+  "cn": {
+   "一句话": "研究巴西、哥伦比亚和墨西哥数字银行进入与商业模式如何受监管和市场条件影响。",
+   "问题": "监管边界、审慎处理和公共数字基础设施如何与市场条件互动，塑造数字银行进入与商业模式。",
+   "数据": "摘要未说明具体数据来源与时间跨度；样本聚焦巴西、哥伦比亚和墨西哥。",
+   "方法": "摘要未说明具体识别策略或建模方法。",
+   "发现": "数字银行发展更多取决于比例许可、数据可携框架、快速支付基础设施与市场条件的互补性，而非单一监管工具。",
+   "含义": "政策应注重监管工具与数字基础设施、市场条件的协同，以促进数字银行发展和金融普惠。"
+  },
+  "cn_model": "deepseek-flash"
  },
  {
   "title": "Credible Stabilizing Fiscal Policy",
@@ -67978,7 +67184,15 @@
    "question": "A new wave of equity issuance, concentrated in AI-related sectors, has brought public equity financing back to the forefront of capital markets.",
    "finding": "Although these developments do not currently constitute a systemic financial stability risk, they could amplify market cyclicality and the sensitivity of equity financing to changes in sentiment.",
    "lead": "欧洲央行出版物「Publication」，主题为金融稳定，切入系统性风险传染。"
-  }
+  },
+  "cn": {
+   "一句话": "评估大型IPO与股票发行在被动投资趋势下的金融稳定风险",
+   "问题": "大型IPO和股权发行如何与被动投资趋势相互作用，并影响金融稳定？",
+   "数据": "摘要未说明",
+   "方法": "摘要未说明",
+   "发现": "一级"
+  },
+  "cn_model": "deepseek-flash"
  },
  {
   "title": "Financial stability implications of AI adoption in the financial industry and the real economy",
@@ -68012,7 +67226,16 @@
    "question": "The rapid adoption of artificial intelligence (AI) is reshaping the financial industry as well as the broader economy, creating both opportunities and risks.",
    "finding": "Policies should focus on improving the quality of data that monitor the use of AI, strengthening the oversight of critical AI providers and adapting market safeguards and supervisory capabilities to emerging risks.",
    "lead": "欧洲央行出版物「Publication」，主题为金融稳定，切入监管与合规、用户采纳与普惠、违法风险与操作风险。"
-  }
+  },
+  "cn": {
+   "一句话": "评估AI在金融业与实体经济中的金融稳定影响及政策应对",
+   "问题": "AI采用如何重塑金融中介与实体经济风险，并给欧元区金融稳定带来哪些机会与脆弱性？",
+   "数据": "摘要未说明",
+   "方法": "摘要未说明",
+   "发现": "AI可提升创新与运营效率，但依赖少数技术供应商会形成集中度和第三方依赖，放大既有脆弱性；新企业层面指标显示相当比例企业（主要集中在IT与金融部门）显著暴露于AI相关机会与风险。",
+   "含义": "政策应提升AI使用监测数据质量、加强对关键AI供应商的监管，并调整市场保障与监管能力以应对新兴风险。"
+  },
+  "cn_model": "deepseek-flash"
  },
  {
   "title": "Financial Stability Review, November 2026",
@@ -68075,7 +67298,16 @@
    "question": "Dawson, Matthew Higgins, and Chanwoo Kim Growth in the U.S. working-age population has fallen to near zero with the recent sharp drop in net immigration.",
    "finding": "Larger declines in the prime-age population than in the working-age population (note the gap in Spain) imply that a large share of the population has moved into the 55-64 age group and will drop out of the traditional working-age population over the coming decade.",
    "lead": "纽约联储「Liberty Street」，主题为加密资产，切入跨境与国际维度、储备资产与抵押品。"
-  }
+  },
+  "cn": {
+   "一句话": "用发达经济体经验评估美国劳动力供给前景",
+   "问题": "移民骤降和本土劳动年龄人口下降下，美国可用劳动力供给是否会收缩",
+   "数据": "联合国人口司、OECD劳动力统计、美国人口普查局、美国劳工统计局及中国国家统计局；2014—2025年，36个发达经济体及中国，部分人口数据截至2024年7月",
+   "方法": "描述性跨国比较工作年龄、壮年人口、劳动力及分群体劳动参与率变化，未说明因果识别",
+   "发现": "多数发达经济体工作年龄人口下降但劳动参与率上升支撑劳动力增长；美国2014—2025年劳动年龄人口增3.0%、壮年增4.0%、劳动力增9.6%，参与率增幅低于发达经济体中位数，净移民骤降使劳动年龄人口增长近零，劳动力供给可能收缩",
+   "含义": "政策需通过移民与提高劳动参与率等缓冲劳动力供给收缩对增长和通胀的压力"
+  },
+  "cn_model": "deepseek-flash"
  },
  {
   "title": "Does the Stock Market Stigmatize Banks that Borrow from the Fed?",
@@ -70659,7 +69891,16 @@
    "question": "Speech by Mr Christopher J Waller, Member of the Board of Governors of the Federal Reserve System, at The Clearing House Annual Conference 2026 “Navigating the future of banking and payments”, New York City, 17 November 2026.",
    "finding": "",
    "lead": "央行行长演讲库「Speech」，主题为资产代币化，切入储备资产与抵押品、支付清算。"
-  }
+  },
+  "cn": {
+   "一句话": "探讨支付体系与代币化市场交汇处的政策考量",
+   "问题": "支付与代币化市场日益融合的背景下，央行和监管机构应如何设计规则，以兼顾创新与金融稳定",
+   "数据": "摘要未提供",
+   "方法": "摘要未提供",
+   "发现": "摘要未提供具体结论；从标题与场合看，主要讨论代币化存款、稳定币等代币化结算资产在支付体系中的应用及其对银行与货币政策的影响",
+   "含义": "监管需为代币化结算资产建立一致的规则和保障机制，防范脱媒、结算风险与货币主权受到侵蚀"
+  },
+  "cn_model": "deepseek-flash"
  },
  {
   "title": "What does monetary policy need to know now?",
@@ -71281,30 +70522,6 @@
    "question": "",
    "finding": "",
    "lead": "瑞士央行「Working Paper」，切入货币政策传导、用户采纳与普惠。"
-  }
- },
- {
-  "title": "2026-08-25 - Yesterday's controversies for tomorrow's money",
-  "link": "https://www.snb.ch/en/publications/research/working-papers/2026/working_paper_2026_10",
-  "abstract": "",
-  "authors": "",
-  "date": "2026-08-24T22:00:00+00:00",
-  "ptype": "Working Paper",
-  "src_id": "snb",
-  "org": "SNB",
-  "org_cn": "瑞士央行",
-  "group": "cb",
-  "key": "20260825yesterdayscontroversiesfortomorrowsmoney",
-  "first_seen": "2026-11-30T23:57:31.854829+00:00",
-  "meta": {
-   "topics": [],
-   "score": 3,
-   "data": [],
-   "method": [],
-   "ctx": [],
-   "question": "",
-   "finding": "",
-   "lead": "瑞士央行「Working Paper」。"
   }
  },
  {
@@ -74121,7 +73338,15 @@
    "question": "FX derivatives markets play a key role in facilitating cross-border economic activity, supporting capital flows, managing exchange-rate risks, and meeting global funding and liquidity needs.",
    "finding": "Taken together, these elements can facilitate greater participation in central clearing and contribute to enhanced financial resilience.",
    "lead": "国际货币基金组织「IMF Working Papers」，主题为金融稳定 × 支付与跨境，切入跨境与国际维度、监管与合规、支付清算，方法上采用定量校准与反事实模拟，数据来自模型模拟/校准（非实证数据）。"
-  }
+  },
+  "cn": {
+   "一句话": "本文综述外汇衍生品中央清算安排及推广挑战。",
+   "问题": "外汇衍生品中央清算的现状、推广障碍及监管前提是什么？",
+   "数据": "摘要未说明",
+   "方法": "摘要未说明",
+   "发现": "外汇市场仍以分散的场外双边交易为主；扩大中央清算需优化交易流程、市场准入、互操作性，并"
+  },
+  "cn_model": "deepseek-flash"
  },
  {
   "title": "To Act or Not to Act",
@@ -74223,7 +73448,16 @@
    "question": "This paper examines how tax administration quality affects the relative performance, compliance costs, and perceptions of small and young firms compared with large and older firms.",
    "finding": "We find that better tax administration is associated with narrower gaps in labor productivity, productivity growth, sales growth and total factor productivity between small and large firms, and between young and older firms.",
    "lead": "国际货币基金组织「IMF Working Papers」，主题为加密资产，切入监管与合规、违法风险与操作风险、能源与气候影响，方法上采用面板/回归分析。"
-  }
+  },
+  "cn": {
+   "一句话": "研究税收管理质量如何影响小型和年轻企业的相对绩效、合规成本与观感。",
+   "问题": "更好的税收管理是否使小型和年轻企业相对大型和年长企业获益更多？",
+   "数据": "世界银行企业调查（WBES）企业层面数据，匹配多维度税收管理质量指数（TAQI）；样本范围与时间跨度摘要未说明。",
+   "方法": "基于WBES与TAQI匹配的企业层面数据估计税收管理质量对小型和年轻企业相对表现的影响；具体识别策略摘要未说明。",
+   "发现": "税收管理质量提升与小型—大型、年轻—年长企业间劳动生产率、生产率增长、销售增长和全要素生产率差距缩小相关；同时与小型和年轻企业合规成本下降及税收管理评价改善相关。",
+   "含义": "提升税收管理质量有助于改善营商环境、降低小型和年轻企业合规成本并促进公平竞争，但不直接涉及金融稳定。"
+  },
+  "cn_model": "deepseek-flash"
  },
  {
   "title": "Trend Inflation in China",
@@ -75049,7 +74283,15 @@
    "question": "The countercyclical capital buffer (CCyB) is a capital requirement on banks that authorities raise as credit risks build up.",
    "finding": "For the euro area, where increases since 2018 arrived outside booms and the aggregate estimate is a null, securities and credit registers find no shift at any margin on which the buffer could have changed lending, and show that the corporate bond stock has been held mainly outside the buffer’s scope throughout. [...]",
    "lead": "欧洲系统性风险委员会「Report」，主题为加密资产 × 金融稳定，切入系统性风险传染，方法上采用局部投影 LP + 定量校准与反事实模拟，数据来自行政管理与信贷登记数据、模型模拟/校准（非实证数据）。"
-  }
+  },
+  "cn": {
+   "一句话": "研究逆周期资本缓冲是否把信贷推向非银部门",
+   "问题": "逆周期资本缓冲上调是否会导致信贷从银行向非银行转移，从而削弱缓冲的覆盖范围？",
+   "数据": "26个欧洲国家2000—2026年信贷数据、ESRB逆周期资本缓冲公告数据库及欧元区证券与信贷登记数据；摘要未说明更具体来源。",
+   "方法": "按公布理由分类ESRB数据库中的CCyB公告，估计面板局部投影，比较周期性风险触发的反应式上调与框架式上调后的银行和非银行信贷增长，并进行替代信贷指标、事件日期、推断和样本稳健性检验。",
+   "发现": "缓冲覆盖的信贷份额在多数国家下降，欧元区企业对银行信贷占比由2003年的76%降至61%；反应式上调后，缓冲利率每提高1个百分点，未来一年非银行信贷累计增速约高出银行信贷9个百分点，约一半来自居民企业间贷款；框架式上调后无此转移且点估计"
+  },
+  "cn_model": "deepseek-flash"
  },
  {
   "title": "Unpacking the stock–bond covariance puzzle",
@@ -76809,7 +76051,15 @@
    "question": "Effective macroprudential policy relies on a well-designed institutional framework to counter inaction bias and respond promptly to systemic risks.",
    "finding": "This neutrality may be related to the negligible short-term costs and distributional impact of higher capital requirements in good times, but also to the shared competence framework between national authorities and the ECB, which has minimized institutional disparities and mitigated inaction bias without requiring the ECB to exercise its top-up powers.",
    "lead": "欧洲央行出版物「Publication」，主题为金融稳定，切入储备资产与抵押品、系统性风险传染。"
-  }
+  },
+  "cn": {
+   "一句话": "考察制度框架如何影响欧元区宏观审慎政策工具的实施。",
+   "问题": "制度框架如何影响逆周期资本缓冲和借款人措施的实施，并缓解不作为偏差？",
+   "数据": "摘要未说明具体数据来源、样本范围与时间跨度。",
+   "方法": "摘要未说明。",
+   "发现": "系统性风险指标仍是政策决策的首要"
+  },
+  "cn_model": "deepseek-flash"
  },
  {
   "title": "Letter from Piero Cipollone to Aurore Lalucq, ECON Chair, on the first progress report on the current phase of the digital euro project",
@@ -78459,7 +77709,16 @@
    "question": "Press enquiries: +41 61 280 8477 press@fsb.org Ref: 19/2026 The Financial Stability Board (FSB) today published a proposed list of metrics that would form a shared approach for authorities to identify and monitor vulnerabilities and financial stability risks related to nonbank leveraged strategies, in sovereign bond markets.",
    "finding": "The report outlines six key metrics… Source",
    "lead": "金融稳定理事会「Publication」，主题为金融稳定，切入跨境与国际维度。"
-  }
+  },
+  "cn": {
+   "一句话": "FSB就监测主权债市场非银杠杆的全球共同指标提出咨询。",
+   "问题": "如何用共同指标识别和监测主权债券市场中非银行杠杆策略的脆弱性与金融稳定风险？",
+   "数据": "摘要未提供",
+   "方法": "摘要未提供",
+   "发现": "提出六项关键指标，拟供各当局共同识别和监测非银杠杆策略相关脆弱性与金融稳定风险。",
+   "含义": "有助于统一跨境监测非银杠杆，防范主权债市场压力放大金融稳定风险。"
+  },
+  "cn_model": "deepseek-flash"
  },
  {
   "title": "Nonbank Leveraged Trading Strategies in Sovereign Bond Markets: Metrics for Financial Stability Monitoring – Consultation report",
@@ -79662,7 +78921,16 @@
    "question": "We develop a model of interbank networks with random liquidity shocks.",
    "finding": "Yet exponential networks are not pairwise stable, whereas some core–periphery networks are, rationalizing observed interbank structures and their underinsurance against crises.",
    "lead": "欧洲经济政策研究中心「Discussion Paper」，主题为金融稳定，切入储备资产与抵押品、系统性风险传染，方法上采用理论建模。"
-  }
+  },
+  "cn": {
+   "一句话": "构建随机流动性冲击下可稀释债务的银行间网络模型，分析债务稀释的系统性风险效应。",
+   "问题": "债务稀释如何影响银行间网络的风险与稳定，以及何种网络结构能实现有效风险分担且保持稳定。",
+   "数据": "摘要未说明",
+   "方法": "构建带随机流动性冲击的银行间网络理论模型，比较可稀释与不可稀释债务，并分析网络效率与配对稳定性。",
+   "发现": "可稀释债务使负债与连通性成为稳定性来源，债务稀释充当无需处置当局、触发证券或事后重组的“后门自救”；指数网络可通过普通债务实现最优或有转移但并非配对稳定，而部分核心—边缘网络是配对稳定的。",
+   "含义": "债务稀释可作为隐性自救机制影响金融稳定，监管需关注其对损失再分配及银行间危机保险不足的影响。"
+  },
+  "cn_model": "deepseek-flash"
  },
  {
   "title": "DP22340 The Equilibrium Effects of Automatic Enrollment in Health Insurance",
@@ -80110,7 +79378,16 @@
    "question": "We develop a theory of optimal tariffs based on strategic risk, defined as the risk that a foreign supplier restricts exports in response to the importer’s dependence on it.",
    "finding": "We show that the optimal tariff comprises two components: a standard terms-of-trade term that is uniform across sectors, and a strategic-risk component that targets sectors with high aggregate import dependence.",
    "lead": "欧洲经济政策研究中心「Discussion Paper」，主题为加密资产 × 金融稳定，方法上采用工具变量 IV + 定量校准与反事实模拟，数据来自模型模拟/校准（非实证数据）。"
-  }
+  },
+  "cn": {
+   "一句话": "构建战略风险最优关税理论，并校准解释美国对华关税结构。",
+   "问题": "如何用最优关税降低对潜在敌对供应方的战略依赖并解释实际关税结构？",
+   "数据": "摘要未说明具体数据来源、样本范围与时间跨度；仅称校准至美国与欧盟经济体，并对照2018年美国对华关税。",
+   "方法": "构建基于战略风险的最优关税理论模型，识别战略依赖外部性，并进行美欧经济校准与2018年美国对华关税结构比较。",
+   "发现": "最优关税由统一的贸易条件项和针对高总体进口依赖部门的战略风险项组成；战略风险项造成显著跨行业关税差异，并能解释2018年美国对华关税结构，而仅靠贸易条件难以解释。",
+   "含义": "对贸易政策而言，关税可作为降低过度战略依赖的去风险工具，但需针对高依赖行业设计。"
+  },
+  "cn_model": "deepseek-flash"
  },
  {
   "title": "DP22315 Contract Enforcement and Young Firm Capital Structure: A Global Perspective",
@@ -81456,7 +80733,16 @@
    "question": "Opening remarks by Mr Frank Elderson, Member of the Executive Board of the European Central Bank and Vice-Chair of the Supervisory Board of the European Central Bank, at the Grand Continent Summit, Aosta, 9 December 2026.",
    "finding": "",
    "lead": "央行行长演讲库「Speech」，主题为加密资产，切入监管与合规。"
-  }
+  },
+  "cn": {
+   "一句话": "概括AI时代银行韧性及密码技术新兴风险的监管演讲。",
+   "问题": "AI与密码技术新兴风险如何影响银行韧性及监管应对？",
+   "数据": "摘要未提供",
+   "方法": "摘要未提供",
+   "发现": "摘要仅含演讲信息，无法提炼具体发现；标题显示其聚焦AI时代银行韧性与密码技术风险。",
+   "含义": "监管者应前瞻评估AI与密码技术风险，以维护银行体系韧性。"
+  },
+  "cn_model": "deepseek-flash"
  },
  {
   "title": "Modernising UK financial markets - from experimentation to adoption",
@@ -82307,7 +81593,16 @@
    "question": "The energy transition implies a shift from fossil fuels to a more intense use of critical minerals.",
    "finding": "We show that markets for critical minerals are more vulnerable to disruptions than those for fossil fuels because global production, consumption, and trade are geographically more concentrated.",
    "lead": "国际货币基金组织「IMF Working Papers」，主题为加密资产，切入跨境与国际维度、能源与气候影响，方法上采用一般均衡 / DSGE。"
-  }
+  },
+  "cn": {
+   "一句话": "构建多国新凯恩斯模型评估关键矿产供应链地缘政治脆弱性",
+   "问题": "能源转型转向关键矿产是否使全球经济更易受地缘政治冲击影响？",
+   "数据": "摘要未说明",
+   "方法": "将化石燃料及钴、铜、锂、镍引入含传统与可再生能源部门的非线性多国新凯恩斯动态一般均衡模型，并模拟贸易碎片化情景",
+   "发现": "关键矿产市场因生产、消费和贸易地理集中度更高而比化石燃料市场更易受扰动；矿产贸易碎片化造成的全球GDP损失大于限制化石燃料贸易情景，能源转型可能使全球经济更易受贸易限制冲击。",
+   "含义": "政策需关注关键矿产供应链集中与贸易碎片化对全球产出和金融稳定的冲击。"
+  },
+  "cn_model": "deepseek-flash"
  },
  {
   "title": "Statement by The Managing Director: On The Independent Evaluation Office Report on IMF Engagement on Debt Issues in Low Income Countries, Executive Board Meeting, December 7, 2026",
@@ -82480,7 +81775,16 @@
    "question": "The allocation of household payment tasks (i.e. who executes or arranges specific household payments) matters for financial oversight, decision-making power and resilience, yet little is known about whether partners’ perceptions align.",
    "finding": "",
    "lead": "荷兰央行「Research Publication」，主题为加密资产，切入用户采纳与普惠、支付清算。"
-  }
+  },
+  "cn": {
+   "一句话": "考察伴侣双方对家庭支付任务分配情况的认知是否一致。",
+   "问题": "伴侣对家庭中谁执行或安排具体支付任务的认知是否一致？",
+   "数据": "摘要未提供",
+   "方法": "摘要未提供",
+   "发现": "摘要仅指出家庭支付任务分配关系到金融监管、决策权与家庭韧性，而伴侣双方对任务由谁执行的认知是否一致尚缺乏研究；据标题可知，伴侣双方的认知并不总是一致。",
+   "含义": "监管与金融机构评估家庭支付韧性和账户管控安排时，不应默认伴侣间认知一致，需关注认知错位对财务监督和风险应对的影响。"
+  },
+  "cn_model": "deepseek-flash"
  },
  {
   "title": "(Research Paper) IMES DPS: Monetary-Fiscal Nexus and Unintended Equilibria",
@@ -83001,6 +82305,1433 @@
    "question": "ESMA calls on investors to check the status of their crypto providers 15 December 2026 Digital Finance and Innovation Warnings and publications for investors The European Securities and Markets Authority (ESMA), the EU regulator and supervisor, is calling on consumers to verify whether their crypto-asset service provider is authorised in the European Union and to take action if it is not.",
    "finding": "Further information: Cristina Bonillo Olivares Senior Communications Officer Contact for press 15/12/2026 ESMA74-1505669079-10896 Statement warning consumers of risks of using unauthorised crypto providers",
    "lead": "欧洲证券与市场管理局「Publication」，主题为加密资产，切入挤兑与赎回、监管与合规、用户采纳与普惠。"
+  }
+ },
+ {
+  "title": "DP22357 Immigration, Labor Markets, and the Scale of Economic Activity: Evidence from the Spanish Soccer League",
+  "link": "https://cepr.org/publications/dp22357",
+  "abstract": "This chapter provides a framework and empirical evidence to study the effects of immigration on labor markets. It develops a two-type labor-demand model in which immigration increases output but redistributes income among native workers. Under CES production and perfect substitution between natives and immigrants within each type, immigration in one type lowers that type’s wage and raises the wage of the complementary type. The model characterizes the associated output and native-income changes, the allocation of immigrants when admissions are capped, and extensions with productivity externalities. I then use professional football as a descriptive application, comparing FC Barcelona’s recruitment of foreign-born players with Athletic Club’s Basque eligibility policy. Evidence on player positions, birthplaces, league wins, titles and urban population documents differences across the clubs that are in line with the model’s predictions.",
+  "authors": "Joan Monras",
+  "date": "2026-12-28T00:00:00+00:00",
+  "ptype": "Discussion Paper",
+  "src_id": "cepr-dp",
+  "org": "CEPR",
+  "org_cn": "欧洲经济政策研究中心",
+  "group": "core",
+  "key": "dp22357immigrationlabormarketsandthescaleofeconomicactivityevidencefromthespanishsoccerlea",
+  "first_seen": "2026-12-28T21:24:34.777133+00:00",
+  "meta": {
+   "topics": [],
+   "score": 13,
+   "data": [],
+   "method": [
+    "描述性/政策梳理"
+   ],
+   "ctx": [],
+   "question": "This chapter provides a framework and empirical evidence to study the effects of immigration on labor markets.",
+   "finding": "Evidence on player positions, birthplaces, league wins, titles and urban population documents differences across the clubs that are in line with the model’s predictions.",
+   "lead": "欧洲经济政策研究中心「Discussion Paper」，方法上采用描述性/政策梳理。"
+  }
+ },
+ {
+  "title": "DP22355 Hard Facts or Cheap Talk? Strategic Communication and Policy Change in Regulatory Rulemaking",
+  "link": "https://cepr.org/publications/dp22355",
+  "abstract": "This paper presents a theory and an empirical investigation of strategic communication between stakeholders and policymakers in rulemaking, the process through which government agencies make regulations. It highlights the different empirical implications of hard (verifiable) and soft (cheap talk) information in shaping agency policy. Using thousands of rules and millions of pages of public comments directed at US federal regulatory agencies, we show that theories based on purely hard or purely soft information fail to match key moments in the data. Hybrid theories, based on combinations of hard and soft information, show promise.",
+  "authors": "Bradley Hackinen, Giuseppe Carenini, Jean Tirole, Francesco Trebbi",
+  "date": "2026-12-26T00:00:00+00:00",
+  "ptype": "Discussion Paper",
+  "src_id": "cepr-dp",
+  "org": "CEPR",
+  "org_cn": "欧洲经济政策研究中心",
+  "group": "core",
+  "key": "dp22355hardfactsorcheaptalkstrategiccommunicationandpolicychangeinregulatoryrulemaking",
+  "first_seen": "2026-12-28T21:24:34.777133+00:00",
+  "meta": {
+   "topics": [],
+   "score": 13,
+   "data": [],
+   "method": [],
+   "ctx": [
+    "监管与合规"
+   ],
+   "question": "This paper presents a theory and an empirical investigation of strategic communication between stakeholders and policymakers in rulemaking, the process through which government agencies make regulations.",
+   "finding": "Using thousands of rules and millions of pages of public comments directed at US federal regulatory agencies, we show that theories based on purely hard or purely soft information fail to match key moments in the data.",
+   "lead": "欧洲经济政策研究中心「Discussion Paper」，切入监管与合规。"
+  }
+ },
+ {
+  "title": "DP22353 Which Errors to Commit? Approval Regulation with Self-Selection",
+  "link": "https://cepr.org/publications/dp22353",
+  "abstract": "A proposer privately observes a signal of project quality before deciding whether to incur the evaluation cost. Participation gives the evaluator a second signal, the assessment. Without commitment, a higher anticipated approval cutoff improves the pool and lowers the evaluator's preferred cutoff. An error is a decision the evaluator would reverse if free to choose given the assessment and the induced pool. Any rule combining approval and rejection errors is strictly suboptimal. With excessive participation, raising the cutoff suffices. With insufficient participation, promising approval after a poor assessment sometimes provides the same incentive as approving a near miss, with fewer errors. A cutoff is optimal for every prior, participation cost, and assessment technology if and only if the proposer's signal satisfies hazard subproportionality in losses. A lottery over two cutoffs suffices under monotonicity. If the best lottery beats every cutoff, a nonmonotone rule does better with the same participants.",
+  "authors": "Nenad Kos, Marco Ottaviani",
+  "date": "2026-12-26T00:00:00+00:00",
+  "ptype": "Discussion Paper",
+  "src_id": "cepr-dp",
+  "org": "CEPR",
+  "org_cn": "欧洲经济政策研究中心",
+  "group": "core",
+  "key": "dp22353whicherrorstocommitapprovalregulationwithselfselection",
+  "first_seen": "2026-12-28T21:24:34.777133+00:00",
+  "meta": {
+   "topics": [
+    {
+     "id": "crypto",
+     "label": "加密资产",
+     "cls": "t-crypto"
+    }
+   ],
+   "score": 21,
+   "data": [],
+   "method": [],
+   "ctx": [
+    "监管与合规"
+   ],
+   "question": "A proposer privately observes a signal of project quality before deciding whether to incur the evaluation cost.",
+   "finding": "If the best lottery beats every cutoff, a nonmonotone rule does better with the same participants.",
+   "lead": "欧洲经济政策研究中心「Discussion Paper」，主题为加密资产，切入监管与合规。"
+  }
+ },
+ {
+  "title": "DP22356 AI Personalization and Belief Confirmation",
+  "link": "https://cepr.org/publications/dp22356",
+  "abstract": "Information sources are increasingly personalized to consumers. We study the effects of personalization on beliefs in the context of AI-generated information. We run an experiment in which 1,000 US participants forecast Donald Trump's approval ratings with no AI, with an AI that has memory of a previous conversation with them, or with an AI without this memory. Memory causes the AI to provide predictions slanted toward users' priors, but it has a null effect on users' posterior beliefs. This null masks two countervailing effects: On the one hand, users who acquire information neglect the correlation between these predictions and their own prior beliefs, leading to more prior-confirming predictions conditional on acquisition. On the other hand, people are significantly more likely to use AI with memory, and usage is strongly associated with belief moderation. These effects approximately cancel out, leading to an overall null effect on beliefs. These results demonstrate the importance of considering endogenous information acquisition when measuring the impact of personalization.",
+  "authors": "Michael Thaler, Ze Wang",
+  "date": "2026-12-26T00:00:00+00:00",
+  "ptype": "Discussion Paper",
+  "src_id": "cepr-dp",
+  "org": "CEPR",
+  "org_cn": "欧洲经济政策研究中心",
+  "group": "core",
+  "key": "dp22356aipersonalizationandbeliefconfirmation",
+  "first_seen": "2026-12-28T21:24:34.777133+00:00",
+  "meta": {
+   "topics": [],
+   "score": 13,
+   "data": [],
+   "method": [],
+   "ctx": [
+    "用户采纳与普惠"
+   ],
+   "question": "Information sources are increasingly personalized to consumers.",
+   "finding": "These results demonstrate the importance of considering endogenous information acquisition when measuring the impact of personalization.",
+   "lead": "欧洲经济政策研究中心「Discussion Paper」，切入用户采纳与普惠。"
+  }
+ },
+ {
+  "title": "DP22354 Defense Dynamics: A Quantitative Model of War",
+  "link": "https://cepr.org/publications/dp22354",
+  "abstract": "It is hard to think of shocks more consequential in the long run than major interstate wars. Yet, while past research has documented reduced-form effects of war exposure on a series of specific dimensions, we lack an overall understanding of how all bits and pieces fit together. For gaining this big-picture understanding of the short- and long-run macroeconomic effects of interstate war, we build the first computational general-equilibrium framework of defensive war, allowing us to track and quantify the joint evolution of key macroeconomic and military variables during and after conflict. We identify an inter-temporal ``guns versus butter'' trade-off, which forces the government to sacrifice consumption by producing weapons in order to reduce wartime damage. Our model replicates the empirical evidence regarding aggregate dynamics during conflicts.",
+  "authors": "Galo Nuño, Philipp Renner, Dominic Rohner, Simon Scheidegger",
+  "date": "2026-12-26T00:00:00+00:00",
+  "ptype": "Discussion Paper",
+  "src_id": "cepr-dp",
+  "org": "CEPR",
+  "org_cn": "欧洲经济政策研究中心",
+  "group": "core",
+  "key": "dp22354defensedynamicsaquantitativemodelofwar",
+  "first_seen": "2026-12-28T21:24:34.777133+00:00",
+  "meta": {
+   "topics": [],
+   "score": 13,
+   "data": [],
+   "method": [
+    "理论建模",
+    "定量校准与反事实模拟"
+   ],
+   "ctx": [],
+   "question": "It is hard to think of shocks more consequential in the long run than major interstate wars.",
+   "finding": "Our model replicates the empirical evidence regarding aggregate dynamics during conflicts.",
+   "lead": "欧洲经济政策研究中心「Discussion Paper」，方法上采用理论建模 + 定量校准与反事实模拟。"
+  }
+ },
+ {
+  "title": "DP22352 Mind the Break-Up: When Policy Disrupts Firms’ Supply Chains",
+  "link": "https://cepr.org/publications/dp22352",
+  "abstract": "As trade integration reverses, firms face barriers to foreign sourcing. Exploiting the 2021 UK-EU Trade and Cooperation Agreement (TCA), we combine uniquely rich data to trace a supply-chain disruption through to firms and workers. Firms sourcing EU goods inputs cut imports and experience declines in employment, wage bills, and sales. By contrast, firms sourcing EU services experienced similar declines in performance but did not reduce imports. Firms jointly sourcing goods and services reduce EU goods imports by less than goods-only firms, yet experience larger employment losses. Worker-level results show adjustment concentrated among workers who switch employers, while occupational responses point to weaker demand for production-related work and stronger demand for tasks associated with domestic substitution and adaptation to the trading regime. Our findings show that limited trade responses need not imply limited economic effects, and that focusing on goods alone misses part of the costs of trade disintegration",
+  "authors": "Holger Breinlich, Elsa Leromain, Martina Magli",
+  "date": "2026-12-25T00:00:00+00:00",
+  "ptype": "Discussion Paper",
+  "src_id": "cepr-dp",
+  "org": "CEPR",
+  "org_cn": "欧洲经济政策研究中心",
+  "group": "core",
+  "key": "dp22352mindthebreakupwhenpolicydisruptsfirmssupplychains",
+  "first_seen": "2026-12-28T21:24:34.777133+00:00",
+  "meta": {
+   "topics": [],
+   "score": 13,
+   "data": [
+    "TRACE 债券交易数据"
+   ],
+   "method": [],
+   "ctx": [],
+   "question": "As trade integration reverses, firms face barriers to foreign sourcing.",
+   "finding": "Worker-level results show adjustment concentrated among workers who switch employers, while occupational responses point to weaker demand for production-related work and stronger demand for tasks associated with domestic substitution and adaptation to the trading regime.",
+   "lead": "欧洲经济政策研究中心「Discussion Paper」，数据来自TRACE 债券交易数据。"
+  }
+ },
+ {
+  "title": "DP22351 Higher-Order Perturbation in Sequence Space: the Certainty Correspondence",
+  "link": "https://cepr.org/publications/dp22351",
+  "abstract": "We show that higher-order perturbation solutions to rational expectations models can be obtained from the derivatives of the model's perfect foresight solution. This certainty correspondence result extends certainty equivalence beyond the first order. Our method delivers the same solution as pruned state-space perturbation, but for models with large idiosyncratic state spaces it is significantly faster and more practical. We apply it to solve a HANK model and a menu cost model to third order in aggregate risk, finding significant time variation in the fiscal multiplier and the responsiveness of inflation to costs. For the plausible shocks we consider, third-order perturbation performs well against nonlinear methods.",
+  "authors": "Adrien Auclert, Rodolfo Rigato, Matthew Rognlie, Ludwig Straub",
+  "date": "2026-12-24T00:00:00+00:00",
+  "ptype": "Discussion Paper",
+  "src_id": "cepr-dp",
+  "org": "CEPR",
+  "org_cn": "欧洲经济政策研究中心",
+  "group": "core",
+  "key": "dp22351higherorderperturbationinsequencespacethecertaintycorrespondence",
+  "first_seen": "2026-12-28T21:24:34.777133+00:00",
+  "meta": {
+   "topics": [],
+   "score": 13,
+   "data": [],
+   "method": [],
+   "ctx": [],
+   "question": "We show that higher-order perturbation solutions to rational expectations models can be obtained from the derivatives of the model's perfect foresight solution.",
+   "finding": "For the plausible shocks we consider, third-order perturbation performs well against nonlinear methods.",
+   "lead": "欧洲经济政策研究中心「Discussion Paper」。"
+  }
+ },
+ {
+  "title": "DP22348 Scoring Auctions with Price Exposure",
+  "link": "https://cepr.org/publications/dp22348",
+  "abstract": "We study the design of procurement auctions when firms differ both in their cost and in the value they can generate, and this value is realized through market prices only after the contract is signed. The principal can offer a menu of contracts, each specifying a technology, a score and a degree of price exposure, i.e., the share of realized market revenue passed on to the winning firm. Exposure improves selection, because it allows high-value firms to bid more aggressively, but it is costly when price risk cannot be hedged. Without exposure, a scoring auction implements the efficient technology but selects firms on cost alone. With exposure, only the high-value type is exposed to market prices, and only partially, while technologies remain efficient; still, too many low-value and too few high-value firms participate. The score and exposure are complements as selection devices: the score determines how much high-value projects are favored, and exposure ensures that only high-value firms take advantage of it. When only one instrument is available, a score without exposure is preferable if and only if risk is sufficiently costly.",
+  "authors": "Natalia Fabra, Gerard Llobet",
+  "date": "2026-12-23T00:00:00+00:00",
+  "ptype": "Discussion Paper",
+  "src_id": "cepr-dp",
+  "org": "CEPR",
+  "org_cn": "欧洲经济政策研究中心",
+  "group": "core",
+  "key": "dp22348scoringauctionswithpriceexposure",
+  "first_seen": "2026-12-28T21:24:34.777133+00:00",
+  "meta": {
+   "topics": [],
+   "score": 13,
+   "data": [],
+   "method": [],
+   "ctx": [],
+   "question": "We study the design of procurement auctions when firms differ both in their cost and in the value they can generate, and this value is realized through market prices only after the contract is signed.",
+   "finding": "When only one instrument is available, a score without exposure is preferable if and only if risk is sufficiently costly.",
+   "lead": "欧洲经济政策研究中心「Discussion Paper」。"
+  }
+ },
+ {
+  "title": "DP22349 War Accounting",
+  "link": "https://cepr.org/publications/dp22349",
+  "abstract": "Wars are economic disasters and their adverse effects spill over to non-belligerent countries. We perform a \"war accounting\" exercise in an international business cycle model in which war manifests itself through several wedges. We quantify their role by matching the evidence for the war site documented by Federle et al. (2026a) and validate the model against evidence on spillovers. In the war site, declining productivity drives the initial contraction, while lower labor supply, capital destruction, and trade disruptions contribute to its persistence. In non-belligerent countries, by contrast, war's economic costs largely reflect direct trade disruptions extending beyond bilateral trade with the war site.",
+  "authors": "Gernot Müller, Willi Mutschler",
+  "date": "2026-12-23T00:00:00+00:00",
+  "ptype": "Discussion Paper",
+  "src_id": "cepr-dp",
+  "org": "CEPR",
+  "org_cn": "欧洲经济政策研究中心",
+  "group": "core",
+  "key": "dp22349waraccounting",
+  "first_seen": "2026-12-28T21:24:34.777133+00:00",
+  "meta": {
+   "topics": [
+    {
+     "id": "fs",
+     "label": "金融稳定",
+     "cls": "t-fs"
+    }
+   ],
+   "score": 15,
+   "data": [],
+   "method": [],
+   "ctx": [
+    "跨境与国际维度",
+    "系统性风险传染"
+   ],
+   "question": "Wars are economic disasters and their adverse effects spill over to non-belligerent countries.",
+   "finding": "In non-belligerent countries, by contrast, war's economic costs largely reflect direct trade disruptions extending beyond bilateral trade with the war site.",
+   "lead": "欧洲经济政策研究中心「Discussion Paper」，主题为金融稳定，切入跨境与国际维度、系统性风险传染。"
+  }
+ },
+ {
+  "title": "DP22347 The Anatomy of Anticompetitive Agreements",
+  "link": "https://cepr.org/publications/dp22347",
+  "abstract": "Competition authorities describe at length how anticompetitive agreements were organised. This paper is the first step of a project that uses large language models to turn those accounts into data, starting with the cartel decisions of the European Commission. The models build a record of 26,799 statements about 205 arrangements in 135 decisions, each tied to its source passages, so that measures can be redefined without a new reading. Some first findings emerge: what the firms watched went with what they had promised one another. Among the 170 arrangements that fix prices, a rule of monitoring calls for the members’ sales figures in 47 of the 81 that also agree a quota or share and in 1 of the 89 that do not. A blind reading by further model readers upholds 150 of 153 findings on the release’s measures, and the record largely agrees with facts that people compiled by hand. We release the data and plan to extend them to other jurisdictions and to other kinds of agreement.",
+  "authors": "Guillem Gordo i Bach, Flavio Toxvaerd, Haokai Zhang",
+  "date": "2026-12-23T00:00:00+00:00",
+  "ptype": "Discussion Paper",
+  "src_id": "cepr-dp",
+  "org": "CEPR",
+  "org_cn": "欧洲经济政策研究中心",
+  "group": "core",
+  "key": "dp22347theanatomyofanticompetitiveagreements",
+  "first_seen": "2026-12-28T21:24:34.777133+00:00",
+  "meta": {
+   "topics": [
+    {
+     "id": "crypto",
+     "label": "加密资产",
+     "cls": "t-crypto"
+    }
+   ],
+   "score": 21,
+   "data": [],
+   "method": [
+    "机器学习 / 文本分析"
+   ],
+   "ctx": [],
+   "question": "Competition authorities describe at length how anticompetitive agreements were organised.",
+   "finding": "We release the data and plan to extend them to other jurisdictions and to other kinds of agreement.",
+   "lead": "欧洲经济政策研究中心「Discussion Paper」，主题为加密资产，方法上采用机器学习 / 文本分析。"
+  },
+  "cn": {
+   "一句话": "用大模型把欧盟卡特尔决定转为可追溯数据，刻画反竞争协议组织特征。",
+   "问题": "如何将竞争执法中的反竞争协议叙述转化为结构化、可追溯数据并刻画其组织方式？",
+   "数据": "欧盟委员会卡特尔决定"
+  },
+  "cn_model": "deepseek-flash"
+ },
+ {
+  "title": "DP22350 Overlapping Geopolitical Shocks: Monetary Policy in the Fog of War",
+  "link": "https://cepr.org/publications/dp22350",
+  "abstract": "Geopolitical shocks are disinflationary when they act as demand shocks and inflationary when they act as supply shocks. Using a large language model, we construct news-based demand and supply geopolitical risk (GPR) indices for the euro area. We show that geopolitical events often generate overlapping demand- and supply-side pressures with offsetting effects on inflation, so even large GPR shocks may generate only moderate interest rate responses. We also find an asymmetry: supply shocks are consistently followed by rising demand-side pressures, but not vice versa. Overall, this complicates the assessment of the inflation outlook and, consequently, the conduct of monetary policy.",
+  "authors": "Simone Ferretti, Vivien Lewis, Yves Schüler",
+  "date": "2026-12-23T00:00:00+00:00",
+  "ptype": "Discussion Paper",
+  "src_id": "cepr-dp",
+  "org": "CEPR",
+  "org_cn": "欧洲经济政策研究中心",
+  "group": "core",
+  "key": "dp22350overlappinggeopoliticalshocksmonetarypolicyinthefogofwar",
+  "first_seen": "2026-12-28T21:24:34.777133+00:00",
+  "meta": {
+   "topics": [],
+   "score": 13,
+   "data": [],
+   "method": [
+    "机器学习 / 文本分析"
+   ],
+   "ctx": [
+    "货币政策传导"
+   ],
+   "question": "Geopolitical shocks are disinflationary when they act as demand shocks and inflationary when they act as supply shocks.",
+   "finding": "We show that geopolitical events often generate overlapping demand- and supply-side pressures with offsetting effects on inflation, so even large GPR shocks may generate only moderate interest rate responses.",
+   "lead": "欧洲经济政策研究中心「Discussion Paper」，切入货币政策传导，方法上采用机器学习 / 文本分析。"
+  }
+ },
+ {
+  "title": "DP22343 Inflation at Work: Greasing the Wheels or Throwing Sand in the Gears?",
+  "link": "https://cepr.org/publications/dp22343",
+  "abstract": "When does inflation grease the wheels of the labor market? We develop a search model in which changing pay on an existing job requires mutual agreement and unemployed workers seek starting wages based on imperfect information. An inflation surprise can avert layoffs before workers and firms agree on a wage cut. It can also encourage hiring by lowering real starting wages. We calibrate the model to wage changes within and across jobs in Argentine administrative data. It accounts for much of the rise and fall in unemployment around the 2002 inflation surge. The deeper the recession, the more jobs a given surge saves. As the surge grows, fewer layoffs remain to avert, and more workers quit. Inflation can also throw sand in the gears. Holding the realized surge fixed, welfare gains disappear when workers and firms expect inflation to persist.",
+  "authors": "Jafet Baca, Isaac Baley, Andres Blanco, Andres Drenik",
+  "date": "2026-12-22T00:00:00+00:00",
+  "ptype": "Discussion Paper",
+  "src_id": "cepr-dp",
+  "org": "CEPR",
+  "org_cn": "欧洲经济政策研究中心",
+  "group": "core",
+  "key": "dp22343inflationatworkgreasingthewheelsorthrowingsandinthegears",
+  "first_seen": "2026-12-28T21:24:34.777133+00:00",
+  "meta": {
+   "topics": [],
+   "score": 13,
+   "data": [
+    "行政管理与信贷登记数据",
+    "模型模拟/校准（非实证数据）"
+   ],
+   "method": [
+    "定量校准与反事实模拟"
+   ],
+   "ctx": [],
+   "question": "When does inflation grease the wheels of the labor market?",
+   "finding": "Holding the realized surge fixed, welfare gains disappear when workers and firms expect inflation to persist.",
+   "lead": "欧洲经济政策研究中心「Discussion Paper」，方法上采用定量校准与反事实模拟，数据来自行政管理与信贷登记数据、模型模拟/校准（非实证数据）。"
+  }
+ },
+ {
+  "title": "DP22345 Skill Scarcity and the Price of Artificial Intelligence",
+  "link": "https://cepr.org/publications/dp22345",
+  "abstract": "Can generative AI alleviate skill shortages in developing countries? Suppose AI allows less-skilled workers to perform tasks otherwise assigned to college graduates. At a given less-skilled wage, a higher college wage premium raises firms’ willingness to pay for AI. Yet in poorer countries, skilled labor is expensive in relative terms but cheap in absolute terms. Across 164 countries, subscription prices vary little in dollars but substantially in purchasing power and hours of skilled labor. Holding less-skilled hours fixed, the productivity gain required to cover the fee is nearly twelve times as large in the median low-income country as in the median high-income country.",
+  "authors": "Francesco Amodio",
+  "date": "2026-12-22T00:00:00+00:00",
+  "ptype": "Discussion Paper",
+  "src_id": "cepr-dp",
+  "org": "CEPR",
+  "org_cn": "欧洲经济政策研究中心",
+  "group": "core",
+  "key": "dp22345skillscarcityandthepriceofartificialintelligence",
+  "first_seen": "2026-12-28T21:24:34.777133+00:00",
+  "meta": {
+   "topics": [],
+   "score": 13,
+   "data": [],
+   "method": [],
+   "ctx": [],
+   "question": "Can generative AI alleviate skill shortages in developing countries?",
+   "finding": "Holding less-skilled hours fixed, the productivity gain required to cover the fee is nearly twelve times as large in the median low-income country as in the median high-income country.",
+   "lead": "欧洲经济政策研究中心「Discussion Paper」。"
+  }
+ },
+ {
+  "title": "DP22346 Mainstreaming Tokenized Finance: How Money Market Funds are Going Digital",
+  "link": "https://cepr.org/publications/dp22346",
+  "abstract": "Tokenized money market funds (TMMFs) are blockchain-native claims on conventional funds, combining on-chain settlement with off-chain short-term safe assets. We study their role in digital finance using wallet-level data on the TMMF and stablecoin holdings of about 2,100 wallets. Following identified negative shocks to cryptocurrency markets, TMMF holdings rise within wallets, while stablecoin balances show no persistent response. Stablecoin positions are held for much shorter periods than TMMF positions and turn over faster after shocks, consistent with their role as a medium of exchange. TMMF holdings also rise after stablecoin depeg episodes, and the response persists when we control for the yield differential between TMMFs and stablecoin lending. These results suggest that TMMFs increasingly serve as a store of value within digital finance, to which investors turn when crypto markets are under stress.",
+  "authors": "Matteo Aquilina, Alfred Lehar, Federico Ravenna, Lorenzo Schönleber",
+  "date": "2026-12-22T00:00:00+00:00",
+  "ptype": "Discussion Paper",
+  "src_id": "cepr-dp",
+  "org": "CEPR",
+  "org_cn": "欧洲经济政策研究中心",
+  "group": "core",
+  "key": "dp22346mainstreamingtokenizedfinancehowmoneymarketfundsaregoingdigital",
+  "first_seen": "2026-12-28T21:24:34.777133+00:00",
+  "meta": {
+   "topics": [
+    {
+     "id": "stable",
+     "label": "稳定币",
+     "cls": "t-stable"
+    },
+    {
+     "id": "token",
+     "label": "资产代币化",
+     "cls": "t-token"
+    },
+    {
+     "id": "crypto",
+     "label": "加密资产",
+     "cls": "t-crypto"
+    },
+    {
+     "id": "fs",
+     "label": "金融稳定",
+     "cls": "t-fs"
+    }
+   ],
+   "score": 59,
+   "data": [
+    "链上交易数据"
+   ],
+   "method": [],
+   "ctx": [
+    "储备资产与抵押品",
+    "支付清算"
+   ],
+   "question": "Tokenized money market funds (TMMFs) are blockchain-native claims on conventional funds, combining on-chain settlement with off-chain short-term safe assets.",
+   "finding": "These results suggest that TMMFs increasingly serve as a store of value within digital finance, to which investors turn when crypto markets are under stress.",
+   "lead": "欧洲经济政策研究中心「Discussion Paper」，主题为稳定币 × 资产代币化 × 加密资产 × 金融稳定，切入储备资产与抵押品、支付清算，数据来自链上交易数据。"
+  }
+ },
+ {
+  "title": "DP22344 The Innovation Engel Curve",
+  "link": "https://cepr.org/publications/dp22344",
+  "abstract": "Linking U.S. household purchases to firms’ sales and patent records, we find that firms deriving a disproportionate share of their revenue from affluent households are less innovation-intensive than firms serving broader markets. We incorporate this pattern into a general equilibrium model to quantify how income concentration affects growth and welfare. When artificial intelligence raises research productivity but concentrates income gains at the top, weaker demand for mass-market products can offset or reverse the growth gains from higher research productivity. Even when g",
+  "authors": "Vasco Carvalho, Nir Jaimovich, Sergio Rebelo",
+  "date": "2026-12-22T00:00:00+00:00",
+  "ptype": "Discussion Paper",
+  "src_id": "cepr-dp",
+  "org": "CEPR",
+  "org_cn": "欧洲经济政策研究中心",
+  "group": "core",
+  "key": "dp22344theinnovationengelcurve",
+  "first_seen": "2026-12-28T21:24:34.777133+00:00",
+  "meta": {
+   "topics": [],
+   "score": 13,
+   "data": [],
+   "method": [
+    "一般均衡 / DSGE"
+   ],
+   "ctx": [
+    "用户采纳与普惠"
+   ],
+   "question": "Linking U.S. household purchases to firms’ sales and patent records, we find that firms deriving a disproportionate share of their revenue from affluent households are less innovation-intensive than firms serving broader markets.",
+   "finding": "When artificial intelligence raises research productivity but concentrates income gains at the top, weaker demand for mass-market products can offset or reverse the growth gains from higher research productivity.",
+   "lead": "欧洲经济政策研究中心「Discussion Paper」，切入用户采纳与普惠，方法上采用一般均衡 / DSGE。"
+  }
+ },
+ {
+  "title": "DP22342 The Price of Luck: Cultural Superstitions and Price Setting",
+  "link": "https://cepr.org/publications/dp22342",
+  "abstract": "Using data from online shopping platforms in China, the United States, and the United Kingdom, we explore how price digits affect price-setting behavior. The estimates for the Chinese sample reveal novel evidence of superstitious price-setting. Chinese sellers frequently use the lucky number 8 in price endings. This pricing point introduces various frictions. Prices with the lucky 8 digits are about 1–4 percentage points less likely to be adjusted. The size of negative price changes to lucky prices is larger and adjustments are more likely to include 8, indicating lucky prices are used to gain extra demand and higher margin. Depending on the price level, lucky pricing can generate profit gains of about 0.1% to 2.0%. We find no evidence of superstitious pricing or significant impacts of numerology on pricing patterns in the U.S. or U.K. Our findings document a novel source of behavioral frictions in price setting.",
+  "authors": "Yuriy Gorodnichenko, Oleksandr Talavera, Zhuangchen Wu",
+  "date": "2026-12-22T00:00:00+00:00",
+  "ptype": "Discussion Paper",
+  "src_id": "cepr-dp",
+  "org": "CEPR",
+  "org_cn": "欧洲经济政策研究中心",
+  "group": "core",
+  "key": "dp22342thepriceofluckculturalsuperstitionsandpricesetting",
+  "first_seen": "2026-12-28T21:24:34.777133+00:00",
+  "meta": {
+   "topics": [],
+   "score": 13,
+   "data": [],
+   "method": [],
+   "ctx": [],
+   "question": "Using data from online shopping platforms in China, the United States, and the United Kingdom, we explore how price digits affect price-setting behavior.",
+   "finding": "We find no evidence of superstitious pricing or significant impacts of numerology on pricing patterns in the U.S. or U.K.",
+   "lead": "欧洲经济政策研究中心「Discussion Paper」。"
+  }
+ },
+ {
+  "title": "Building a Single European Labour Market",
+  "link": "https://cepr.org/multimedia/building-single-european-labour-market",
+  "abstract": "Europeans have had the right to live and work anywhere in the EU for decades. Only about 4% live outside their country of birth. In comparison, more than a third of Americans live outside their state of birth. Nicola Fuchs-Schündeln (WZB Berlin, Goethe University Frankfurt, CEPR) finds three big hurdles: occupational licensing, social security rights that stall at the border, and a credit history that doesn't travel with you. Europe fixed problems like this when it created a common standard for university degrees. Can it do the same for plumbers? The fourth of five VoxTalks Economics episodes on Europe 2050, recorded at the CEPR Annual Symposium in Paris.",
+  "authors": "",
+  "date": "2026-12-28T00:00:00+00:00",
+  "ptype": "Column",
+  "src_id": "cepr-vox",
+  "org": "VoxEU",
+  "org_cn": "CEPR 政策评论",
+  "group": "core",
+  "key": "buildingasingleeuropeanlabourmarket",
+  "first_seen": "2026-12-28T21:24:34.777133+00:00",
+  "meta": {
+   "topics": [],
+   "score": 10,
+   "data": [],
+   "method": [],
+   "ctx": [
+    "监管与合规"
+   ],
+   "question": "Europeans have had the right to live and work anywhere in the EU for decades.",
+   "finding": "The fourth of five VoxTalks Economics episodes on Europe 2050, recorded at the CEPR Annual Symposium in Paris.",
+   "lead": "CEPR 政策评论「Column」，切入监管与合规。"
+  }
+ },
+ {
+  "title": "Vox's holiday break",
+  "link": "https://cepr.org/voxeu/columns/voxs-holiday-break-4",
+  "abstract": "The Editors wish to thank all our readers and wish them a healthful and restful holiday break. Vox will start posting again on 2 January 2027.",
+  "authors": "The Editors",
+  "date": "2026-12-25T00:00:00+00:00",
+  "ptype": "Column",
+  "src_id": "cepr-vox",
+  "org": "VoxEU",
+  "org_cn": "CEPR 政策评论",
+  "group": "core",
+  "key": "voxsholidaybreak",
+  "first_seen": "2026-12-28T21:24:34.777133+00:00",
+  "meta": {
+   "topics": [],
+   "score": 8,
+   "data": [],
+   "method": [],
+   "ctx": [],
+   "question": "The Editors wish to thank all our readers and wish them a healthful and restful holiday break.",
+   "finding": "Vox will start posting again on 2 January 2027.",
+   "lead": "CEPR 政策评论「Column」。"
+  }
+ },
+ {
+  "title": "How central bank communication can affect bond yields amid geopolitical uncertainty",
+  "link": "https://cepr.org/voxeu/columns/how-central-bank-communication-can-affect-bond-yields-amid-geopolitical-uncertainty",
+  "abstract": "Geopolitical shocks can spread to financial markets by making the outlook for the economy and monetary policy uncertain, and by raising the compensation investors require for bearing risk. In an environment of geopolitical uncertainty, the question of central bank communication has yet again come to the fore. Drawing on evidence from the Brexit episode, this column argues that central banks can influence how geopolitical uncertainty transmits through financial markets to the macroeconomy.",
+  "authors": "Jagjit S Chadha, Corrado Macchiarelli, Satyam Goel, Arno Hantzsche, Sathya Mellina",
+  "date": "2026-12-24T00:00:00+00:00",
+  "ptype": "Column",
+  "src_id": "cepr-vox",
+  "org": "VoxEU",
+  "org_cn": "CEPR 政策评论",
+  "group": "core",
+  "key": "howcentralbankcommunicationcanaffectbondyieldsamidgeopoliticaluncertainty",
+  "first_seen": "2026-12-28T21:24:34.777133+00:00",
+  "meta": {
+   "topics": [],
+   "score": 10,
+   "data": [],
+   "method": [],
+   "ctx": [
+    "货币政策传导",
+    "能源与气候影响"
+   ],
+   "question": "Geopolitical shocks can spread to financial markets by making the outlook for the economy and monetary policy uncertain, and by raising the compensation investors require for bearing risk.",
+   "finding": "Drawing on evidence from the Brexit episode, this column argues that central banks can influence how geopolitical uncertainty transmits through financial markets to the macroeconomy.",
+   "lead": "CEPR 政策评论「Column」，切入货币政策传导、能源与气候影响。"
+  }
+ },
+ {
+  "title": "Lower minimum capital requirements can encourage business creation",
+  "link": "https://cepr.org/voxeu/columns/lower-minimum-capital-requirements-can-encourage-business-creation",
+  "abstract": "Firm entry has declined across many OECD economies. This column uses a new dataset covering 43 OECD and EU countries from 1991 to 2025 to examine whether reforms to one barrier to entry, the minimum capital founders must contribute at incorporation, helped soften that decline. Four years after countries abolished the requirement or reduced it to a token amount, new company registrations were around 18% higher than they would have been without reform.",
+  "authors": "Theresa Burget, Ozan Öcal, Sébastien Turban",
+  "date": "2026-12-24T00:00:00+00:00",
+  "ptype": "Column",
+  "src_id": "cepr-vox",
+  "org": "VoxEU",
+  "org_cn": "CEPR 政策评论",
+  "group": "core",
+  "key": "lowerminimumcapitalrequirementscanencouragebusinesscreation",
+  "first_seen": "2026-12-28T21:24:34.777133+00:00",
+  "meta": {
+   "topics": [
+    {
+     "id": "crypto",
+     "label": "加密资产",
+     "cls": "t-crypto"
+    },
+    {
+     "id": "fs",
+     "label": "金融稳定",
+     "cls": "t-fs"
+    }
+   ],
+   "score": 33,
+   "data": [],
+   "method": [],
+   "ctx": [],
+   "question": "Firm entry has declined across many OECD economies.",
+   "finding": "Four years after countries abolished the requirement or reduced it to a token amount, new company registrations were around 18% higher than they would have been without reform.",
+   "lead": "CEPR 政策评论「Column」，主题为加密资产 × 金融稳定。"
+  },
+  "cn": {
+   "一句话": "利用43国新数据评估降低公司设立最低资本要求对企业注册的影响",
+   "问题": "降低公司设立最低资本要求能否缓解OECD经济体企业进入下降",
+   "数据": "覆盖43个OECD和欧盟国家1991—2025年的新数据集；具体来源摘要未说明",
+   "方法": "摘要未说明",
+   "发现": "改革废止或将最低资本要求降至象征性金额四年后，新公司注册数较未改革情形高约18%",
+   "含义": "降低公司设立最低资本要求可作为促进企业进入的政策工具"
+  },
+  "cn_model": "deepseek-flash"
+ },
+ {
+  "title": "Labour market tightness and wage inequality: Lessons from Germany’s remarkable reversal",
+  "link": "https://cepr.org/voxeu/columns/labour-market-tightness-and-wage-inequality-lessons-germanys-remarkable-reversal",
+  "abstract": "Germany experienced a sharp rise in wage inequality in the decades preceding the global financial crisis. Around 2010, this trend reversed, well before the introduction of the statutory minimum wage. This column argues that the reversal was largely driven by increasing labour market tightness, itself supported by strong domestic demand. Greater job-to-job mobility, improved access to higher-paying firms, a declining skill premium, and weaker employer monopsony power all contributed to wage compression. Germany’s experience illustrates how changes in the macroeconomic environment can have profound effects on the distribution of wages.",
+  "authors": "Christian Dustmann, Martin Friedrich, Carl Gergs, Uta Schönberg",
+  "date": "2026-12-23T00:00:00+00:00",
+  "ptype": "Column",
+  "src_id": "cepr-vox",
+  "org": "VoxEU",
+  "org_cn": "CEPR 政策评论",
+  "group": "core",
+  "key": "labourmarkettightnessandwageinequalitylessonsfromgermanysremarkablereversal",
+  "first_seen": "2026-12-28T21:24:34.777133+00:00",
+  "meta": {
+   "topics": [
+    {
+     "id": "fs",
+     "label": "金融稳定",
+     "cls": "t-fs"
+    }
+   ],
+   "score": 12,
+   "data": [],
+   "method": [],
+   "ctx": [
+    "跨境与国际维度",
+    "能源与气候影响"
+   ],
+   "question": "Germany experienced a sharp rise in wage inequality in the decades preceding the global financial crisis.",
+   "finding": "Germany’s experience illustrates how changes in the macroeconomic environment can have profound effects on the distribution of wages.",
+   "lead": "CEPR 政策评论「Column」，主题为金融稳定，切入跨境与国际维度、能源与气候影响。"
+  }
+ },
+ {
+  "title": "Unravelling the cobweb of global imbalances: Drivers and vulnerabilities",
+  "link": "https://cepr.org/voxeu/columns/unravelling-cobweb-global-imbalances-drivers-and-vulnerabilities",
+  "abstract": "Global imbalances have grown in recent years, with increasing attention paid to trade and current account balances. This column argues that policymakers should also monitor stock-based net international investment positions. On this measure, imbalances have nearly quadrupled since 1980, with the US now accounting for almost half. Financial factors matter more than trade for the recent widening, making imbalances more sensitive to swings in risky asset prices and exchange rates. To maintain financial stability and prevent contagion, policymakers need to identify how shocks can propagate through the cobweb of international exposures.",
+  "authors": "Stefan Avdjiev, Kristin Forbes, Tsvetelina Nenova, Marjorie Santos",
+  "date": "2026-12-23T00:00:00+00:00",
+  "ptype": "Column",
+  "src_id": "cepr-vox",
+  "org": "VoxEU",
+  "org_cn": "CEPR 政策评论",
+  "group": "core",
+  "key": "unravellingthecobwebofglobalimbalancesdriversandvulnerabilities",
+  "first_seen": "2026-12-28T21:24:34.777133+00:00",
+  "meta": {
+   "topics": [
+    {
+     "id": "fs",
+     "label": "金融稳定",
+     "cls": "t-fs"
+    }
+   ],
+   "score": 21,
+   "data": [],
+   "method": [],
+   "ctx": [
+    "跨境与国际维度",
+    "系统性风险传染"
+   ],
+   "question": "Global imbalances have grown in recent years, with increasing attention paid to trade and current account balances.",
+   "finding": "To maintain financial stability and prevent contagion, policymakers need to identify how shocks can propagate through the cobweb of international exposures.",
+   "lead": "CEPR 政策评论「Column」，主题为金融稳定，切入跨境与国际维度、系统性风险传染。"
+  },
+  "cn": {
+   "一句话": "分析全球失衡的存量驱动因素与金融脆弱性，强调应关注净国际投资头寸",
+   "问题": "全球失衡近期扩大的驱动因素是什么，为何仅看贸易与经常账户不足，以及存量失衡如何带来金融稳定风险",
+   "数据": "摘要未说明",
+   "方法": "摘要未说明",
+   "发现": "以净国际投资头寸衡量的失衡自1980年以来已扩大近四倍，美国目前占近一半；近期失衡扩大中金融因素比贸易更重要，使其对风险资产价格与汇率波动更为敏感",
+   "含义": "政策制定者应监测净国际投资头寸，并识别冲击如何沿国际敞口交织的网络传染，以维护金融稳定"
+  },
+  "cn_model": "deepseek-flash"
+ },
+ {
+  "title": "Who owns growth: Household portfolios and political support for AI",
+  "link": "https://cepr.org/voxeu/columns/who-owns-growth-household-portfolios-and-political-support-ai",
+  "abstract": "Artificial intelligence promises substantial productivity gains, yet the public remains sceptical. This column argues they have a point. In the authors’ general equilibrium model of automation and portfolio choice that generates the distribution of wealth observed in the data, an AI boom that raises GDP by 10% leaves 61% of Americans and 68% of Europeans worse off. Wages take decades to recover and gains accrue to the few pre-existing owners of productive capital; plus, in Europe, AI profits flow elsewhere. Taxing machine use to finance cash transfers wins wide majorities.",
+  "authors": "Luigi Maria Briglia, Ralph Luetticke, Lukasz Rachel",
+  "date": "2026-12-22T00:00:00+00:00",
+  "ptype": "Column",
+  "src_id": "cepr-vox",
+  "org": "VoxEU",
+  "org_cn": "CEPR 政策评论",
+  "group": "core",
+  "key": "whoownsgrowthhouseholdportfoliosandpoliticalsupportforai",
+  "first_seen": "2026-12-28T21:24:34.777133+00:00",
+  "meta": {
+   "topics": [],
+   "score": 10,
+   "data": [],
+   "method": [
+    "一般均衡 / DSGE",
+    "理论建模"
+   ],
+   "ctx": [
+    "用户采纳与普惠",
+    "违法风险与操作风险"
+   ],
+   "question": "Artificial intelligence promises substantial productivity gains, yet the public remains sceptical.",
+   "finding": "Taxing machine use to finance cash transfers wins wide majorities.",
+   "lead": "CEPR 政策评论「Column」，切入用户采纳与普惠、违法风险与操作风险，方法上采用一般均衡 / DSGE + 理论建模。"
+  }
+ },
+ {
+  "title": "The rising concentration of award-winning economists",
+  "link": "https://cepr.org/voxeu/columns/rising-concentration-award-winning-economists",
+  "abstract": "Economics is the only field in which the concentration of major prizewinners in high-prestige universities has risen since 1960. This column documents this pattern and explores the reasons behind it. Prizes in economics reward a lifetime of work more than a single finding, so institutional affiliation signals value. Economics papers are also more alike in their methods and less alike in their subjects, indicating the application of similar thinking to a wider set of topics, which may discourage new approaches. The implications for scientific progress remain to be explored.",
+  "authors": "Richard Freeman, Danxia Xie, Hanzhe Zhang, Hanzhang Zhou",
+  "date": "2026-12-22T00:00:00+00:00",
+  "ptype": "Column",
+  "src_id": "cepr-vox",
+  "org": "VoxEU",
+  "org_cn": "CEPR 政策评论",
+  "group": "core",
+  "key": "therisingconcentrationofawardwinningeconomists",
+  "first_seen": "2026-12-28T21:24:34.777133+00:00",
+  "meta": {
+   "topics": [],
+   "score": 10,
+   "data": [],
+   "method": [],
+   "ctx": [],
+   "question": "Economics is the only field in which the concentration of major prizewinners in high-prestige universities has risen since 1960.",
+   "finding": "The implications for scientific progress remain to be explored.",
+   "lead": "CEPR 政策评论「Column」。"
+  }
+ },
+ {
+  "title": "FEDS Paper: When Stimulus Shows Up: Measurement and the Micro-Macro Consumption Puzzle",
+  "link": "https://www.federalreserve.gov/econres/feds/when-stimulus-shows-up-measurement-and-the-micro-macro-consumption-puzzle.htm",
+  "abstract": "Edmund Crawley , William L. Gamber , and William Goodwin We assess whether aggregate spending following major U.S. fiscal stimulus events is consistent with micro-based estimates of the marginal propensity to consume (MPC). While existing work interprets 2001 and 2008 data as implying that micro MPCs are too large, we argue that the associated fiscal stimulus was too small relative to ordinary spending volatility to clearly distinguish large from small MPCs. However, the 2021 stimulus was substantially larger, and the response shows up clearly in the aggregate data. High-frequency data confirm the timing and incidence of the spending response, and the MPC path implied by the aggregate dynamics sits comfortably within the range of existing micro estimates: in short, there is no micro-macro consumption puzzle.",
+  "authors": "",
+  "date": "2026-12-28T14:15:00+00:00",
+  "ptype": "FEDS / IFDP",
+  "src_id": "fed-wp",
+  "org": "Fed Board",
+  "org_cn": "美联储理事会",
+  "group": "cb",
+  "key": "fedspaperwhenstimulusshowsupmeasurementandthemicromacroconsumptionpuzzle",
+  "first_seen": "2026-12-28T21:24:34.777133+00:00",
+  "meta": {
+   "topics": [
+    {
+     "id": "crypto",
+     "label": "加密资产",
+     "cls": "t-crypto"
+    }
+   ],
+   "score": 18,
+   "data": [],
+   "method": [],
+   "ctx": [
+    "市场微观结构与定价"
+   ],
+   "question": "Gamber , and William Goodwin We assess whether aggregate spending following major U.S. fiscal stimulus events is consistent with micro-based estimates of the marginal propensity to consume (MPC).",
+   "finding": "High-frequency data confirm the timing and incidence of the spending response, and the MPC path implied by the aggregate dynamics sits comfortably within the range of existing micro estimates: in short, there is no micro-macro consumption puzzle.",
+   "lead": "美联储理事会「FEDS / IFDP」，主题为加密资产，切入市场微观结构与定价。"
+  }
+ },
+ {
+  "title": "IFDP Paper: Fiscal Inflation in a Currency Union",
+  "link": "https://www.federalreserve.gov/econres/ifdp/fiscal-inflation-in-a-currency-union.htm",
+  "abstract": "Momo Komatsu , David Murakami, and Ivan Shchapov Funding determines how fiscal expansions propagate within a currency union. Unfunded expansions erode debt through prices and raise inflation and lower real rates across the union; funded expansions raise the home debt without creating substantial spillovers. French government spending shocks propagate like unfunded ones and German shocks like funded ones. Estimating a four-country euro area model, we find that unfunded shocks account for a third of the fluctuations in euro area inflation and a sixth of those in the real rate. The European Central Bank responds actively to inflation, but around a model-implied target that has been above 2 percent since mid-2023.",
+  "authors": "",
+  "date": "2026-12-22T19:39:00+00:00",
+  "ptype": "FEDS / IFDP",
+  "src_id": "fed-wp",
+  "org": "Fed Board",
+  "org_cn": "美联储理事会",
+  "group": "cb",
+  "key": "ifdppaperfiscalinflationinacurrencyunion",
+  "first_seen": "2026-12-28T21:24:34.777133+00:00",
+  "meta": {
+   "topics": [
+    {
+     "id": "fs",
+     "label": "金融稳定",
+     "cls": "t-fs"
+    }
+   ],
+   "score": 12,
+   "data": [],
+   "method": [],
+   "ctx": [
+    "系统性风险传染"
+   ],
+   "question": "Momo Komatsu , David Murakami, and Ivan Shchapov Funding determines how fiscal expansions propagate within a currency union.",
+   "finding": "Estimating a four-country euro area model, we find that unfunded shocks account for a third of the fluctuations in euro area inflation and a sixth of those in the real rate.",
+   "lead": "美联储理事会「FEDS / IFDP」，主题为金融稳定，切入系统性风险传染。"
+  }
+ },
+ {
+  "title": "IFDP Paper: The Information Value of Artificial Intelligence: Evidence from Firm Growth and Labor Allocation",
+  "link": "https://www.federalreserve.gov/econres/ifdp/the-information-value-of-artificial-intelligence-evidence-from-firm-growth-and-labor-allocation.htm",
+  "abstract": "Boyan Jovanovic and Sai Ma We develop an assignment model in which AI raises firm productivity through two channels: a novel information channel that provides better information for business decisions and a more conventional production channel that makes task execution more efficient. Empirically, we use earnings-call transcripts dated before ChatGPT's November 2022 release to measure each firm's predetermined exposure to both channels. From 2023 to 2025, firms one standard deviation higher in information channel exposure show a 1.62-percentage-point larger decline in management revenue-guidance error, about 20% of its pre-2023 mean. Disagreement among analysts about future earnings also declines more for these firms. They shift hiring toward information roles, such as data scientists and research analysts, and offer higher wages for these positions on H-1B applications. Their annual sales-per-worker growth is 2.1 percentage points higher. Greater production channel exposure also predicts faster growth in sales per worker, largely through slower employment growth, with little change in guidance accuracy. The estimated model reproduces the shift toward information hiring and the faster growth in sales per worker among firms with greater information exposure, without targeting either response. Under the baseline calibration, the information channel accounts for 57 percent of the model-implied increase in sales per worker by the end of 2025.",
+  "authors": "",
+  "date": "2026-12-22T18:34:00+00:00",
+  "ptype": "FEDS / IFDP",
+  "src_id": "fed-wp",
+  "org": "Fed Board",
+  "org_cn": "美联储理事会",
+  "group": "cb",
+  "key": "ifdppapertheinformationvalueofartificialintelligenceevidencefromfirmgrowthandlaborallocati",
+  "first_seen": "2026-12-28T21:24:34.777133+00:00",
+  "meta": {
+   "topics": [],
+   "score": 10,
+   "data": [
+    "模型模拟/校准（非实证数据）"
+   ],
+   "method": [
+    "定量校准与反事实模拟"
+   ],
+   "ctx": [
+    "监管与合规"
+   ],
+   "question": "Boyan Jovanovic and Sai Ma We develop an assignment model in which AI raises firm productivity through two channels: a novel information channel that provides better information for business decisions and a more conventional production channel that makes task execution more efficient.",
+   "finding": "Under the baseline calibration, the information channel accounts for 57 percent of the model-implied increase in sales per worker by the end of 2025.",
+   "lead": "美联储理事会「FEDS / IFDP」，切入监管与合规，方法上采用定量校准与反事实模拟，数据来自模型模拟/校准（非实证数据）。"
+  }
+ },
+ {
+  "title": "IFDP Paper: Did Foreigners Pay America's Tariffs? Quantity Discounts, Buyer Welfare, and Incomplete Pass-Through",
+  "link": "https://www.federalreserve.gov/econres/ifdp/did-foreigners-pay-americas-tariffs-quantity-discounts-buyer-welfare-and-incomplete-pass-through.htm",
+  "abstract": "Sharat Ganapati, Colin J. Hottman The 2018–2019 U.S. tariffs more than doubled customs duties collected, and the prices paid by U.S. importers rose one-for-one with them. This does not mean that U.S. buyers bore all the incidence of the tariffs. For a buyer who purchases along a price schedule, where unit prices fall with order size, an envelope argument shows that her first-order welfare loss depends on the shift in the price schedule she faces, not on the total realized price change. Using administrative transaction-level data on the universe of U.S. imports, we document that such schedules are pervasive. The price schedule U.S. importers faced shifted up by 60 percent of the tariff, not 100 percent. U.S. buyer surplus fell by about $19 billion per year against about $29 billion per year in incremental tariff revenue: domestic buyers bore about 64 cents of each tariff dollar collected, and foreign exporters bore the rest.",
+  "authors": "",
+  "date": "2026-12-21T20:30:00+00:00",
+  "ptype": "FEDS / IFDP",
+  "src_id": "fed-wp",
+  "org": "Fed Board",
+  "org_cn": "美联储理事会",
+  "group": "cb",
+  "key": "ifdppaperdidforeignerspayamericastariffsquantitydiscountsbuyerwelfareandincompletepassthro",
+  "first_seen": "2026-12-28T21:24:34.777133+00:00",
+  "meta": {
+   "topics": [],
+   "score": 6,
+   "data": [
+    "微观交易/账户级数据"
+   ],
+   "method": [
+    "描述性/政策梳理"
+   ],
+   "ctx": [],
+   "question": "Hottman The 2018–2019 U.S. tariffs more than doubled customs duties collected, and the prices paid by U.S. importers rose one-for-one with them.",
+   "finding": "Using administrative transaction-level data on the universe of U.S. imports, we document that such schedules are pervasive.",
+   "lead": "美联储理事会「FEDS / IFDP」，方法上采用描述性/政策梳理，数据来自微观交易/账户级数据。"
+  }
+ },
+ {
+  "title": "FEDS Note: Cushion, Not Spree? Stock Market Wealth and Household Spending",
+  "link": "https://www.federalreserve.gov/econres/notes/feds-notes/cushion-not-spree-stock-market-wealth-and-household-spending-20261223.html",
+  "abstract": "Sinem Hacıoğlu Hoke The recent resilience of US consumers' spending has received a lot of attention, and some discussions have focused on whether the strong stock market is supporting it. In this note, I ask whether families with more stock wealth spend more than similar families and whether their spending has picked up after recent stock market gains.",
+  "authors": "",
+  "date": "2026-12-23T20:35:00+00:00",
+  "ptype": "FEDS Note",
+  "src_id": "fed-notes",
+  "org": "Fed Board",
+  "org_cn": "美联储 FEDS Notes",
+  "group": "cb",
+  "key": "fedsnotecushionnotspreestockmarketwealthandhouseholdspending",
+  "first_seen": "2026-12-28T21:24:34.777133+00:00",
+  "meta": {
+   "topics": [
+    {
+     "id": "crypto",
+     "label": "加密资产",
+     "cls": "t-crypto"
+    }
+   ],
+   "score": 16,
+   "data": [],
+   "method": [],
+   "ctx": [
+    "用户采纳与普惠"
+   ],
+   "question": "Sinem Hacıoğlu Hoke The recent resilience of US consumers' spending has received a lot of attention, and some discussions have focused on whether the strong stock market is supporting it.",
+   "finding": "In this note, I ask whether families with more stock wealth spend more than similar families and whether their spending has picked up after recent stock market gains.",
+   "lead": "美联储 FEDS Notes「FEDS Note」，主题为加密资产，切入用户采纳与普惠。"
+  }
+ },
+ {
+  "title": "FEDS Note: Dealers' Treasury Market Activity and eSLR Rule Modification",
+  "link": "https://www.federalreserve.gov/econres/notes/feds-notes/dealers-treasury-market-activity-and-eslr-rule-modification-20261222.html",
+  "abstract": "Atman Mohanty, Lubomir Petrasek , Zack Saravay , and Martin Waibel The enhanced supplementary leverage ratio (eSLR) has been cited as one of the main constraints on dealers' capacity to intermediate in Treasury markets. In November 2025, federal banking agencies approved a rule modifying the eSLR standards for U.S. global systemically important banks (GSIBs) to ensure that the regulation serves as a backstop to risk-based capital requirements rather than as a binding constraint.",
+  "authors": "",
+  "date": "2026-12-22T19:30:00+00:00",
+  "ptype": "FEDS Note",
+  "src_id": "fed-notes",
+  "org": "Fed Board",
+  "org_cn": "美联储 FEDS Notes",
+  "group": "cb",
+  "key": "fedsnotedealerstreasurymarketactivityandeslrrulemodification",
+  "first_seen": "2026-12-28T21:24:34.777133+00:00",
+  "meta": {
+   "topics": [
+    {
+     "id": "fs",
+     "label": "金融稳定",
+     "cls": "t-fs"
+    }
+   ],
+   "score": 14,
+   "data": [],
+   "method": [],
+   "ctx": [
+    "跨境与国际维度",
+    "监管与合规",
+    "系统性风险传染"
+   ],
+   "question": "Atman Mohanty, Lubomir Petrasek , Zack Saravay , and Martin Waibel The enhanced supplementary leverage ratio (eSLR) has been cited as one of the main constraints on dealers' capacity to intermediate in Treasury markets.",
+   "finding": "In November 2025, federal banking agencies approved a rule modifying the eSLR standards for U.S. global systemically important banks (GSIBs) to ensure that the regulation serves as a backstop to risk-based capital requirements rather than as a binding constraint.",
+   "lead": "美联储 FEDS Notes「FEDS Note」，主题为金融稳定，切入跨境与国际维度、监管与合规、系统性风险传染。"
+  }
+ },
+ {
+  "title": "2026-12-28 - Beyond post-quantum cryptography: How to issue central bank quantum currency (CBQC)",
+  "link": "https://www.snb.ch/en/publications/research/working-papers/2026/working_paper_2026_15",
+  "abstract": "",
+  "authors": "",
+  "date": "2026-12-27T23:00:00+00:00",
+  "ptype": "Working Paper",
+  "src_id": "snb",
+  "org": "SNB",
+  "org_cn": "瑞士央行",
+  "group": "cb",
+  "key": "20261228beyondpostquantumcryptographyhowtoissuecentralbankquantumcurrencycbqc",
+  "first_seen": "2026-12-28T21:24:34.777133+00:00",
+  "meta": {
+   "topics": [
+    {
+     "id": "crypto",
+     "label": "加密资产",
+     "cls": "t-crypto"
+    }
+   ],
+   "score": 24,
+   "data": [],
+   "method": [],
+   "ctx": [],
+   "question": "",
+   "finding": "",
+   "lead": "瑞士央行「Working Paper」，主题为加密资产。"
+  },
+  "cn": {
+   "一句话": "探讨在后量子密码之外如何发行央行量子货币（CBQC）。",
+   "问题": "除后量子密码算法外，央行应如何在货币发行层面设计与部署量子货币？",
+   "数据": "摘要未提供",
+   "方法": "摘要未提供",
+   "发现": "本文认为，仅靠后量子密码不足以应对量子计算对货币体系的冲击，需要从央行货币发行架构层面提出CBQC的发行方案。",
+   "含义": "为央行在量子时代维护货币主权与支付系统安全提供前瞻性制度与发行框架。"
+  },
+  "cn_model": "deepseek-flash"
+ },
+ {
+  "title": "Corporate Bond Issuance and the Repricing of Sovereign Debt",
+  "link": "https://doi.org/10.5089/9798229069779.001",
+  "abstract": "Corporate bond issuances have grown larger recently, most visibly in borrowing to fund AI infrastructure. This paper studies how corporate bond issuance shocks affect US Treasury yields. We identify these shocks from high-frequency Treasury futures returns around corporate bond launches. The shocks raise Treasury yields across maturities, and the increase persists for months. Expected short rates rise early, consistent with issuance revealing news about aggregate demand and shifting expectations for monetary policy. Term premia increase more persistently, consistent with investors facing limited risk-bearing capacity and requiring higher compensation to absorb additional duration.",
+  "authors": "Natasha Che, Gabriel Hegab, Marcos Poplawski Ribeiro, Jianding Zhang",
+  "date": "2026-12-21T21:05:06Z",
+  "ptype": "IMF Working Papers",
+  "doi": "10.5089/9798229069779.001",
+  "src_id": "imf",
+  "org": "IMF",
+  "org_cn": "国际货币基金组织",
+  "group": "core",
+  "key": "corporatebondissuanceandtherepricingofsovereigndebt",
+  "first_seen": "2026-12-28T21:24:34.777133+00:00",
+  "meta": {
+   "topics": [],
+   "score": 9,
+   "data": [],
+   "method": [],
+   "ctx": [
+    "货币政策传导"
+   ],
+   "question": "Corporate bond issuances have grown larger recently, most visibly in borrowing to fund AI infrastructure.",
+   "finding": "Term premia increase more persistently, consistent with investors facing limited risk-bearing capacity and requiring higher compensation to absorb additional duration.",
+   "lead": "国际货币基金组织「IMF Working Papers」，切入货币政策传导。"
+  }
+ },
+ {
+  "title": "Investment Now, Productivity Later",
+  "link": "https://doi.org/10.5089/9798229068437.001",
+  "abstract": "How do central banks assess artificial intelligence (AI) in light of their mandates, and how do they use it themselves? We identify every passage in which 164 central banks discuss AI in their publications of 2017–2026 and use large language models to record the effects each passage states, with their direction, timing and certainty. The paper adds what central banks expect from AI to the research that models its effects, covers monetary policy publications, financial stability reports, annual reports and speeches, and extends text measures of central bank communication from counts and tone to stated mechanisms. Central banks see AI as an investment boom today and a productivity gain later. In monetary policy, the discussion turned from jobs to investment and demand, and the fall in inflation that central banks expected from productivity was joined in 2026 by a near-term rise from investment. In 2026, AI is the second most cited driver of the natural rate of interest, after productivity and growth, and most central banks that relate AI to the natural rate expect it to raise the rate. Few central banks draw a conclusion for the policy rate, and most of them state it only through individual policymakers, not in a report of the institution. In financial stability, the concern turned from the models that financial firms use to the valuation of AI assets and the debt that finances the buildout. Central banks cite rules for the use of AI in finance. For valuations and debt, they monitor exposures and test whether banks would withstand a fall in AI asset prices, and almost none cites a rule that would limit the exposures. In their own work, the use of AI spread from models for analysis and supervision to tools for all staff, and central banks describe the same outcomes of AI more favorably for their own use than for the firms they supervise.",
+  "authors": "Thiago Christiano Silva, Kei Moriya, Romain Veyrune",
+  "date": "2026-12-21T20:40:07Z",
+  "ptype": "IMF Working Papers",
+  "doi": "10.5089/9798229068437.001",
+  "src_id": "imf",
+  "org": "IMF",
+  "org_cn": "国际货币基金组织",
+  "group": "core",
+  "key": "investmentnowproductivitylater",
+  "first_seen": "2026-12-28T21:24:34.777133+00:00",
+  "meta": {
+   "topics": [
+    {
+     "id": "crypto",
+     "label": "加密资产",
+     "cls": "t-crypto"
+    },
+    {
+     "id": "fs",
+     "label": "金融稳定",
+     "cls": "t-fs"
+    }
+   ],
+   "score": 27,
+   "data": [],
+   "method": [
+    "机器学习 / 文本分析"
+   ],
+   "ctx": [
+    "货币政策传导",
+    "监管与合规"
+   ],
+   "question": "How do central banks assess artificial intelligence (AI) in light of their mandates, and how do they use it themselves?",
+   "finding": "In their own work, the use of AI spread from models for analysis and supervision to tools for all staff, and central banks describe the same outcomes of AI more favorably for their own use than for the firms they supervise.",
+   "lead": "国际货币基金组织「IMF Working Papers」，主题为加密资产 × 金融稳定，切入货币政策传导、监管与合规，方法上采用机器学习 / 文本分析。"
+  }
+ },
+ {
+  "title": "Endogenous (in)attention and the post-2021 inflation episode",
+  "link": "https://www.norges-bank.no/en/news-events/publications/Working-Papers/2026/wp-142026-endogenous-inattention/",
+  "abstract": "",
+  "authors": "",
+  "date": "2026-12-23T11:10:00+00:00",
+  "ptype": "Working Paper",
+  "src_id": "norges",
+  "org": "Norges Bank",
+  "org_cn": "挪威央行",
+  "group": "cb",
+  "key": "endogenousinattentionandthepost2021inflationepisode",
+  "first_seen": "2026-12-28T21:24:34.777133+00:00",
+  "meta": {
+   "topics": [],
+   "score": 11,
+   "data": [],
+   "method": [],
+   "ctx": [],
+   "question": "",
+   "finding": "",
+   "lead": "挪威央行「Working Paper」。"
+  }
+ },
+ {
+  "title": "HANKSSON",
+  "link": "https://www.norges-bank.no/en/news-events/publications/Working-Papers/2026/wp-122026-hanksson/",
+  "abstract": "",
+  "authors": "",
+  "date": "2026-12-22T11:50:00+00:00",
+  "ptype": "Working Paper",
+  "src_id": "norges",
+  "org": "Norges Bank",
+  "org_cn": "挪威央行",
+  "group": "cb",
+  "key": "hanksson",
+  "first_seen": "2026-12-28T21:24:34.777133+00:00",
+  "meta": {
+   "topics": [],
+   "score": 11,
+   "data": [],
+   "method": [],
+   "ctx": [],
+   "question": "",
+   "finding": "",
+   "lead": "挪威央行「Working Paper」。"
+  }
+ },
+ {
+  "title": "Sticky prices, slippery margins: The time-varying anatomy of price adjustments",
+  "link": "https://www.norges-bank.no/en/news-events/publications/Working-Papers/2026/wp-132026-sticky-prices/",
+  "abstract": "",
+  "authors": "",
+  "date": "2026-12-22T11:50:00+00:00",
+  "ptype": "Working Paper",
+  "src_id": "norges",
+  "org": "Norges Bank",
+  "org_cn": "挪威央行",
+  "group": "cb",
+  "key": "stickypricesslipperymarginsthetimevaryinganatomyofpriceadjustments",
+  "first_seen": "2026-12-28T21:24:34.777133+00:00",
+  "meta": {
+   "topics": [],
+   "score": 11,
+   "data": [],
+   "method": [],
+   "ctx": [],
+   "question": "",
+   "finding": "",
+   "lead": "挪威央行「Working Paper」。"
+  }
+ },
+ {
+  "title": "Droughts and Flooding Rains: Rare Disasters in a Multisector E-DSGE Model",
+  "link": "https://www.rba.gov.au/publications/rdp/2026/2026-08.html",
+  "abstract": "Natural disasters are projected to have larger effects on the Australian and global economy in the coming decades, destroying physical capital and having adverse effects on productivity (CSIRO and BOM 2024). To understand the implications of large disasters on the Australian economy and monetary policy environment I develop an environmental-dynamic stochastic general equilibrium (E-DSGE) model that incorporates rare disasters and sectoral heterogeneity on the basis of differential exposure to disasters. Consistent with other literature, I show disaster shocks have both demand and supply-side effects – with realised disaster shocks appearing as supply shocks while disaster risk and exposure shocks are more dominated by the demand side. I also find that increased perceptions of disaster frequency and severity put downward pressure on the real neutral interest rate. This compresses monetary policy space by increasing precautionary saving and having negative effects on intangible capital which effectively hamper productivity growth. Results further suggest increased sectoral exposure to disasters depresses the neutral rate, while there is also a significant, nonlinear relationship between exposure and the aggregate risk premium. More broadly, sectoral heterogeneity attenuates the effects of disaster shocks and introduces a mechanism for households to reallocate resources between sectors to insulate against risk – though adjustments are costly. Finally, welfare analysis indicates inflation targeting delivers similar outcomes to mandates focused on inflation and output growth targets, though inflation targeting delivers marginally higher levels of welfare over shorter horizons.",
+  "authors": "",
+  "date": "2026-12-24T00:30:00+00:00",
+  "ptype": "Research Discussion Paper",
+  "src_id": "rba",
+  "org": "RBA",
+  "org_cn": "澳洲联储",
+  "group": "cb",
+  "key": "droughtsandfloodingrainsraredisastersinamultisectoredsgemodel",
+  "first_seen": "2026-12-28T21:24:34.777133+00:00",
+  "meta": {
+   "topics": [],
+   "score": 13,
+   "data": [],
+   "method": [
+    "一般均衡 / DSGE"
+   ],
+   "ctx": [
+    "货币政策传导",
+    "跨境与国际维度",
+    "用户采纳与普惠"
+   ],
+   "question": "Natural disasters are projected to have larger effects on the Australian and global economy in the coming decades, destroying physical capital and having adverse effects on productivity (CSIRO and BOM 2024).",
+   "finding": "Finally, welfare analysis indicates inflation targeting delivers similar outcomes to mandates focused on inflation and output growth targets, though inflation targeting delivers marginally higher levels of welfare over shorter horizons.",
+   "lead": "澳洲联储「Research Discussion Paper」，切入货币政策传导、跨境与国际维度、用户采纳与普惠，方法上采用一般均衡 / DSGE。"
+  }
+ },
+ {
+  "title": "Summary of Opinions at the Monetary Policy Meeting on December 17 and 18, 2026",
+  "link": "http://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
+  "abstract": "",
+  "authors": "",
+  "date": "2026-12-27T23:50:00+00:00",
+  "ptype": "Release",
+  "src_id": "boj",
+  "org": "BoJ",
+  "org_cn": "日本银行",
+  "group": "cb",
+  "key": "summaryofopinionsatthemonetarypolicymeetingondecember17and182026",
+  "first_seen": "2026-12-28T21:24:34.777133+00:00",
+  "meta": {
+   "topics": [],
+   "score": 8,
+   "data": [],
+   "method": [],
+   "ctx": [
+    "货币政策传导"
+   ],
+   "question": "",
+   "finding": "",
+   "lead": "日本银行「Release」，切入货币政策传导。"
+  }
+ },
+ {
+  "title": "Quarterly Schedule of Outright Purchases of Japanese Government Bonds (Competitive Auction Method) (January-March 2027)",
+  "link": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261225a.pdf",
+  "abstract": "",
+  "authors": "",
+  "date": "2026-12-25T08:00:00+00:00",
+  "ptype": "Release",
+  "src_id": "boj",
+  "org": "BoJ",
+  "org_cn": "日本银行",
+  "group": "cb",
+  "key": "quarterlyscheduleofoutrightpurchasesofjapanesegovernmentbondscompetitiveauctionmethodjanua",
+  "first_seen": "2026-12-28T21:24:34.777133+00:00",
+  "meta": {
+   "topics": [],
+   "score": 8,
+   "data": [],
+   "method": [],
+   "ctx": [],
+   "question": "",
+   "finding": "",
+   "lead": "日本银行「Release」。"
+  }
+ },
+ {
+  "title": "Liquidity Indicators in the JGB Markets (November)",
+  "link": "http://www.boj.or.jp/en/paym/bond/ryudo.pdf",
+  "abstract": "",
+  "authors": "",
+  "date": "2026-12-25T07:00:00+00:00",
+  "ptype": "Release",
+  "src_id": "boj",
+  "org": "BoJ",
+  "org_cn": "日本银行",
+  "group": "cb",
+  "key": "liquidityindicatorsinthejgbmarketsnovember",
+  "first_seen": "2026-12-28T21:24:34.777133+00:00",
+  "meta": {
+   "topics": [],
+   "score": 8,
+   "data": [],
+   "method": [],
+   "ctx": [],
+   "question": "",
+   "finding": "",
+   "lead": "日本银行「Release」。"
+  }
+ },
+ {
+  "title": "Minutes of the Twenty-fifth Round of the \"Bond Market Group\" Meetings (December 7-8, 2026)",
+  "link": "http://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf",
+  "abstract": "",
+  "authors": "",
+  "date": "2026-12-24T07:00:00+00:00",
+  "ptype": "Release",
+  "src_id": "boj",
+  "org": "BoJ",
+  "org_cn": "日本银行",
+  "group": "cb",
+  "key": "minutesofthetwentyfifthroundofthebondmarketgroupmeetingsdecember782026",
+  "first_seen": "2026-12-28T21:24:34.777133+00:00",
+  "meta": {
+   "topics": [],
+   "score": 8,
+   "data": [],
+   "method": [],
+   "ctx": [],
+   "question": "",
+   "finding": "",
+   "lead": "日本银行「Release」。"
+  }
+ },
+ {
+  "title": "Speech by Governor UEDA at the Meeting of Councillors of Keidanren (AI and Japan's Economy)",
+  "link": "http://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm",
+  "abstract": "",
+  "authors": "",
+  "date": "2026-12-24T03:47:00+00:00",
+  "ptype": "Release",
+  "src_id": "boj",
+  "org": "BoJ",
+  "org_cn": "日本银行",
+  "group": "cb",
+  "key": "speechbygovernoruedaatthemeetingofcouncillorsofkeidanrenaiandjapanseconomy",
+  "first_seen": "2026-12-28T21:24:34.777133+00:00",
+  "meta": {
+   "topics": [],
+   "score": 8,
+   "data": [],
+   "method": [],
+   "ctx": [],
+   "question": "",
+   "finding": "",
+   "lead": "日本银行「Release」。"
+  }
+ },
+ {
+  "title": "Services Producer Price Index (Nov.)",
+  "link": "http://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
+  "abstract": "",
+  "authors": "",
+  "date": "2026-12-23T23:50:00+00:00",
+  "ptype": "Release",
+  "src_id": "boj",
+  "org": "BoJ",
+  "org_cn": "日本银行",
+  "group": "cb",
+  "key": "servicesproducerpriceindexnov",
+  "first_seen": "2026-12-28T21:24:34.777133+00:00",
+  "meta": {
+   "topics": [],
+   "score": 8,
+   "data": [],
+   "method": [],
+   "ctx": [],
+   "question": "",
+   "finding": "",
+   "lead": "日本银行「Release」。"
+  }
+ },
+ {
+  "title": "Minutes of the Monetary Policy Meeting on October 29 and 30, 2026",
+  "link": "http://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf",
+  "abstract": "",
+  "authors": "",
+  "date": "2026-12-22T23:50:00+00:00",
+  "ptype": "Release",
+  "src_id": "boj",
+  "org": "BoJ",
+  "org_cn": "日本银行",
+  "group": "cb",
+  "key": "minutesofthemonetarypolicymeetingonoctober29and302026",
+  "first_seen": "2026-12-28T21:24:34.777133+00:00",
+  "meta": {
+   "topics": [],
+   "score": 8,
+   "data": [],
+   "method": [],
+   "ctx": [
+    "货币政策传导"
+   ],
+   "question": "",
+   "finding": "",
+   "lead": "日本银行「Release」，切入货币政策传导。"
+  }
+ },
+ {
+  "title": "Bank of Japan Accounts (December 20)",
+  "link": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261220.htm",
+  "abstract": "",
+  "authors": "",
+  "date": "2026-12-22T01:00:00+00:00",
+  "ptype": "Release",
+  "src_id": "boj",
+  "org": "BoJ",
+  "org_cn": "日本银行",
+  "group": "cb",
+  "key": "bankofjapanaccountsdecember20",
+  "first_seen": "2026-12-28T21:24:34.777133+00:00",
+  "meta": {
+   "topics": [],
+   "score": 8,
+   "data": [],
+   "method": [],
+   "ctx": [],
+   "question": "",
+   "finding": "",
+   "lead": "日本银行「Release」。"
+  }
+ },
+ {
+  "title": "Digital Connectivity, Digital Trade Provisions, and Merchandise Trade Integration in Asia-Pacific Economies (PDF File, 1.4 MB)",
+  "link": "https://www.hkma.gov.hk/media/eng/publication-and-research/research/research-memorandums/2026/RM12.pdf",
+  "abstract": "",
+  "authors": "",
+  "date": "2026-12-22T16:00:00+00:00",
+  "ptype": "Research",
+  "src_id": "hkma",
+  "org": "HKMA",
+  "org_cn": "香港金管局",
+  "group": "cb",
+  "key": "digitalconnectivitydigitaltradeprovisionsandmerchandisetradeintegrationinasiapacificeconom",
+  "first_seen": "2026-12-28T21:24:34.777133+00:00",
+  "meta": {
+   "topics": [],
+   "score": 11,
+   "data": [],
+   "method": [],
+   "ctx": [],
+   "question": "",
+   "finding": "",
+   "lead": "香港金管局「Research」。"
+  }
+ },
+ {
+  "title": "ESMA’s latest Spotlight on Markets newsletter brings 2026 to a close",
+  "link": "https://www.esma.europa.eu/press-news/esma-news/esmas-latest-spotlight-markets-newsletter-brings-2026-close",
+  "abstract": "ESMA’s latest Spotlight on Markets newsletter brings 2026 to a close 23 December 2026 ESMA newsletter The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator and supervisor, has published today the latest edition of its Spotlight on Markets newsletter , covering key activities and publications from November and December 2026. This edition opens with a seasonal message from ESMA and highlights the appointment of Jimmy Kvarnström as ESMA’s Vice-Chair . Mr Kvarnström, Executive Director of Markets at the Swedish Financial Supervisory Authority, began his two-and-a-half-year term on 16 December 2026. Top news highlights include the authorisation of fairCT as the Consolidated Tape Provider for bonds , marking an important step towards more efficient and integrated EU capital markets; ESMA’s work to strengthen risk-based supervision , supporting simplification and more proportionate supervision across the EU; and the designation of 19 critical ICT third-party service providers under the 2026 Digital Operational Resilience Act (DORA) designation process. Other key publications featured in this edition include: ESMA’s assessment of the structure of EU equity markets , the launch of a Common Supervisory Action on the use of artificial intelligence in investment services , ESMA’s call for investors to verify the authorisation status of their crypto-asset service providers , and updated guidance on MiFIR transparency requirements . Other updates include a Memorandum of Understanding with the International Financial Services Centres Authority (IFSCA ), ESMA’s consultation on the effectiveness of the Active Account Requirement , and the publication of a new EU-wide repository of financial education initiatives , alongside the latest supervisory and regulatory developments. The Spotlight on Markets newsletter is published regularly and is available in the dedicated section . For regular updates, follow ESMA on LinkedIn , X and Instagram . 23/12/2026 ESMA newsletter Newsletter November and December 2026",
+  "authors": "",
+  "date": null,
+  "ptype": "Publication",
+  "src_id": "esma",
+  "org": "ESMA",
+  "org_cn": "欧洲证券与市场管理局",
+  "group": "intl",
+  "key": "esmaslatestspotlightonmarketsnewsletterbrings2026toaclose",
+  "first_seen": "2026-12-28T21:24:34.777133+00:00",
+  "meta": {
+   "topics": [
+    {
+     "id": "crypto",
+     "label": "加密资产",
+     "cls": "t-crypto"
+    }
+   ],
+   "score": 12,
+   "data": [],
+   "method": [
+    "随机实验"
+   ],
+   "ctx": [
+    "跨境与国际维度",
+    "监管与合规"
+   ],
+   "question": "ESMA’s latest Spotlight on Markets newsletter brings 2026 to a close 23 December 2026 ESMA newsletter The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator and supervisor, has published today the latest edition of its Spotlight on Markets newsletter , covering key activities and publications from November and December 2026.",
+   "finding": "For regular updates, follow ESMA on LinkedIn , X and Instagram . 23/12/2026 ESMA newsletter Newsletter November and December 2026",
+   "lead": "欧洲证券与市场管理局「Publication」，主题为加密资产，切入跨境与国际维度、监管与合规，方法上采用随机实验。"
+  }
+ },
+ {
+  "title": "Joint Board of Appeal dismisses InterXion HeadQuarters B.V.’s appeal against the ESAs on DORA designation",
+  "link": "https://www.esma.europa.eu/press-news/esma-news/joint-board-appeal-dismisses-interxion-headquarters-bvs-appeal-against-esas",
+  "abstract": "Joint Board of Appeal dismisses InterXion HeadQuarters B.V.’s appeal against the ESAs on DORA designation 22 December 2026 Board of Appeal The Joint Board of Appeal of the European Supervisory Authorities (EBA, EIOPA and ESMA, the ESAs) has dismissed an appeal brought by InterXion HeadQuarters B.V. (‘InterXion’ – part of Digital Realty Group), acting on behalf of itself and its subsidiaries (DLR). This is the first case where a joint ESAs decision is challenged and reviewed by the Board of Appeal. The appeal concerned the ESAs’ decision of 11 November 2025 to designate InterXion as a critical ICT third-party service provider for financial entities in the EU, under the Digital Operational Resilience Act (DORA). InterXion challenged its designation on several grounds, including the classification of its data centre and colocation services as ICT services under DORA, the information used to assess its criticality, and the ESAs’ calculation methodology. The Board of Appeal rejected all the grounds unanimously and upheld the ESAs’ decision in its entirety. It confirmed that Appellant’s services qualify as ICT services within the meaning of DORA, as it provides and continuously operates an essential component of the integrated systems through which ICT services are supplied. In addition, it confirmed that the ESAs correctly used the Registers of information as the primary and mandatory source of information to perform the criticality assessment and that InterXion met the relevant thresholds, even under alternative calculations. Background The Board of Appeal is a joint body of the European Supervisory Authorities composed of independent members. It reviews appeals against certain decisions taken by the European Banking Authority (EBA), the European Insurance and Occupational Pensions Authority (EIOPA) and the European Securities and Markets Authority (ESMA), in accordance with the relevant Regulations. Further information: Tayfun Yilmaz Communications Officer Contact for press 22/12/2026 BoA-D-2026-3 Decision by the ESAs Board of Appeal on the designation of InterXion HeadQuarters B.V. as critical ICT third-party service provider",
+  "authors": "",
+  "date": null,
+  "ptype": "Publication",
+  "src_id": "esma",
+  "org": "ESMA",
+  "org_cn": "欧洲证券与市场管理局",
+  "group": "intl",
+  "key": "jointboardofappealdismissesinterxionheadquartersbvsappealagainsttheesasondoradesignation",
+  "first_seen": "2026-12-28T21:24:34.777133+00:00",
+  "meta": {
+   "topics": [],
+   "score": 2,
+   "data": [],
+   "method": [],
+   "ctx": [
+    "监管与合规"
+   ],
+   "question": "Joint Board of Appeal dismisses InterXion HeadQuarters B.V.’s appeal against the ESAs on DORA designation 22 December 2026 Board of Appeal The Joint Board of Appeal of the European Supervisory Authorities (EBA, EIOPA and ESMA, the ESAs) has dismissed an appeal brought by InterXion HeadQuarters B.V.",
+   "finding": "Further information: Tayfun Yilmaz Communications Officer Contact for press 22/12/2026 BoA-D-2026-3 Decision by the ESAs Board of Appeal on the designation of InterXion HeadQuarters B.V. as critical ICT third-party service provider",
+   "lead": "欧洲证券与市场管理局「Publication」，切入监管与合规。"
+  }
+ },
+ {
+  "title": "Who Pays, Who Gains: Our Top Five Posts of 2026",
+  "link": "https://libertystreeteconomics.newyorkfed.org/2026/12/who-pays-who-gains-our-top-five-posts-of-2026/",
+  "abstract": "Anna Snider In 2026, the most-read posts on Liberty Street Economics shared a common theme: who bears the costs, and who reaps the rewards, in a changing U.S. economy? Two of our top posts examined the tariffs introduced in 2025-26 and found that U.S. importers and consumers, not foreign exporters, were paying about 90 percent of the cost, with the effects passing through to consumer prices. Others looked at how the gains and burdens of recent economic shifts are unevenly shared: younger workers face higher unemployment as remote jobs rise, higher-income households are seeing stronger growth in measures like spending and wealth relative to those at lower incomes in a “K-shaped” economy, and workers are receiving a historically small share of national income. Together, these posts take a closer look at the forces shaping prices, paychecks, and job opportunities, and at how unevenly their effects are being felt. We present the top five posts. Mary Amiti, Chris Flanagan, Sebastian Heise, and David E. Weinstein Our most-read post of the year found that U.S. firms and consumers picked up nearly all the cost of the new and expanded tariffs on U.S. imports in 2025. The authors showed that foreign exporters weren’t lowering their prices much at all in response and that the tariffs were passing through almost wholly to import prices paid by U.S. buyers. From January to August 2025, they estimated the U.S. importers bore 94 percent of the tariff burden, with that percentage waning to 92 percent in September-October and 86 percent in November. Global supply chains also shifted in response to the higher tariffs, the authors wrote, with China’s share of U.S. imports falling to below 10 percent in 2025 (compared with 25 percent in 2017) and Mexico and Vietnam gaining market share. ( February 12 ) Natalia Emanuel, Emma Harrington, and Amanda Pallais At number two is a post investigating how remote work—which has risen four-fold since the COVID-19 pandemic—may be contributing to an increase in unemployment for younger workers. The authors found that an age gap in unemployment between younger and older workers in “remotable” jobs rose significantly as more jobs went remote after 2020 and that gap remains elevated. By contrast, the unemployment rate for younger workers in “non-remotable” jobs increased at the onset of the pandemic but soon returned to baseline. These labor market changes predate the spread of AI in the workplace, the authors said, and were better explained as a consequence of it being harder to train and manage inexperienced workers in remote jobs. “Employers may not want to hire fresh graduates … because it is more difficult to teach them requisite skills from afar,” they wrote. ( June 1 ) Mary Amiti, Sebastian Heise, and David E. Weinstein In this post, our bloggers updated the estimates of the effect of the new and expanded 2025-26 tariffs on import prices using the same approach as in our most-read post , but using data through February 2026. They found the same result—the tariffs were passing through nearly one for one to import prices. Their analysis extended to look at the pass-through of tariffs into consumer prices, both through direct effects on import prices and indirect effects on U.S. producer prices. Those forces together contributed 2.9 percentage points to the price inflation of goods by February 2026, while without tariffs goods prices would have fallen slightly, they estimated. Looking ahead through September 2027, they showed that tariffs would leave price levels higher, but their effect on inflation would fade. ( October 6 ) Rajashri Chakrabarti, Thu Pham, Beck Pierce, and Maxim L. Pinkovskiy In two posts in May, our economists described new research identifying a “K-shaped” pattern in household spending growth since 2023 in which high-income households saw faster and more consistent growth than those in middle- and lower-income groups. One post looked broadly at spending by income level; a companion post (which ranked as the third-most read of 2026) delved further into how changes in wages and wealth for the high-, middle- and low-income groups and the disparate impact of inflation across incomes contributed to the pattern. ( May 1 ) Richard Audoly, Miles Guerin, Srinidhi Narayanan, and Rachel Schuh The authors of this post asked whether the post-COVID drop in the U.S. labor share of income can be traced to a new set of dynamics or whether it follows a pattern similar to those of other recessionary episodes. The labor share measures the fraction of economic output paid to workers as wages and salaries. Their analysis found that, in terms of trajectory, the dynamics resemble pre-2000 recessions, when the labor share rose sharply during economic downturns, declined modestly during recovery, and then flattened out in the expansion. In those earlier cycles, typically the labor share eventually rebounded later in the expansion, but a longer timeframe post COVID would be needed to see that. American workers are now receiving the smallest share of the nation’s economic output since the federal government began tracking the data after World War II—about 54 percent. “A declining labor share means that even when the economy grows, workers aren’t seeing that growth in their paychecks,” said coauthor Rachel Schuh in a companion video linked in the blog post. “The money is going somewhere else.” ( June 24 ) Anna Snider is a senior editor in the Federal Reserve Bank of New York’s Research and Statistics Group. How to cite this post: Anna Snider, “Who Pays, Who Gains: Our Top Five Posts of 2026,” Federal Reserve Bank of New York Liberty Street Economics , December 23, 2026, https://libertystreeteconomics.newyorkfed.org/2026/12/who-pays-who-gains-our-top-five-posts-of-2026/ BibTeX: View | Download @article{AnnaSnider2026, author={Anna Snider}, title={Who Pays, Who Gains: Our Top Five Posts of 2026}, journal={Liberty Street Economics}, note={Liberty Street Economics Blog}, number={December 23}, year={2026}, url={https://libertystreeteconomics.newyorkfed.org/2026/12/who-pays-who-gains-our-top-five-posts-of-2026/} } You may also be interested in: Tariffs, Trade, and Tumbling Credit Scores: The Top 5 LSE Posts of 2025 Every Dollar Counts: The Top 5 Liberty Street Economics Posts of 2024 Where Is R‑Star and the End of the Refi Boom: The Top 5 Posts of 2023 Disclaimer The views expressed in this post are those of the author(s) and do not necessarily reflect the position of the Federal Reserve Bank of New York or the Federal Reserve System. Any errors or omissions are the responsibility of the author(s).",
+  "authors": "Anna Snider",
+  "date": "2026-12-23T12:00:00+00:00",
+  "ptype": "Liberty Street",
+  "src_id": "nyfed-lse",
+  "org": "NY Fed",
+  "org_cn": "纽约联储",
+  "group": "cb",
+  "key": "whopayswhogainsourtopfivepostsof2026",
+  "first_seen": "2026-12-28T21:24:34.777133+00:00",
+  "meta": {
+   "topics": [
+    {
+     "id": "crypto",
+     "label": "加密资产",
+     "cls": "t-crypto"
+    }
+   ],
+   "score": 18,
+   "data": [],
+   "method": [],
+   "ctx": [
+    "跨境与国际维度",
+    "监管与合规",
+    "用户采纳与普惠"
+   ],
+   "question": "Anna Snider In 2026, the most-read posts on Liberty Street Economics shared a common theme: who bears the costs, and who reaps the rewards, in a changing U.S. economy?",
+   "finding": "Any errors or omissions are the responsibility of the author(s).",
+   "lead": "纽约联储「Liberty Street」，主题为加密资产，切入跨境与国际维度、监管与合规、用户采纳与普惠。"
   }
  }
 ]
